@@ -6,9 +6,9 @@
     "localTime": "09:00",
     "cronUtc": "0 6 * * *"
   },
-  "status": "complete",
-  "lastAttemptAt": "2026-11-28T15:06:15Z",
-  "finishedAt": "2026-11-28T15:06:36Z",
+  "status": "failed",
+  "lastAttemptAt": "2026-11-29T15:07:59Z",
+  "finishedAt": "2026-11-29T15:08:27Z",
   "lastSuccessfulRun": {
     "finishedAt": "2026-11-28T15:06:36Z",
     "window": {
@@ -28,466 +28,45 @@
     }
   },
   "window": {
-    "from": "2026-11-26T15:06:15Z",
-    "to": "2026-11-28T15:06:15Z",
-    "fromMoscow": "2026-11-26 18:06",
-    "toMoscow": "2026-11-28 18:06"
+    "from": "2026-11-27T15:07:59Z",
+    "to": "2026-11-29T15:07:59Z",
+    "fromMoscow": "2026-11-27 18:07",
+    "toMoscow": "2026-11-29 18:07"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-11-26+before%3A2026-11-29&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-11-28T15:06:15Z",
-      "status": "ok",
-      "httpStatus": 200,
-      "count": 100,
-      "error": null
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-11-27+before%3A2026-11-30&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-11-29T15:07:59Z",
+      "status": "http_error",
+      "httpStatus": 503,
+      "count": 0,
+      "error": "http_error"
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-11-26+before%3A2026-11-29&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-28T15:06:16Z",
-      "status": "ok",
-      "httpStatus": 200,
-      "count": 57,
-      "error": null
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-11-27+before%3A2026-11-30&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-11-29T15:08:12Z",
+      "status": "http_error",
+      "httpStatus": 503,
+      "count": 0,
+      "error": "http_error"
     }
   ],
   "counts": {
-    "discovered": 157,
-    "eligible": 118,
-    "excluded": 39,
-    "checked": 16,
-    "available": 12,
+    "discovered": 0,
+    "eligible": 0,
+    "excluded": 0,
+    "checked": 0,
+    "available": 0,
     "unresolved": 0,
-    "omittedByLimit": 102
+    "omittedByLimit": 0
   },
-  "items": [
-    {
-      "publisher": "Живая Кубань",
-      "publishedAt": "2026-11-28T14:32:21Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWGpJcmwzSzNRa3JQVzdjaWE4S0xXNHQyVG9xNWNlVXMxclRwZkstZThhdjY2dXpPUmRGcnlqZTQzODFNcGsyR28tcXk3RHFDSTBsdXFsM0YySGNPUDU2R2ZwSl9UODM2STNIN3BweEc1aFJsaWp6RjNPN1JKb2d2ZEo2SGpXLVRKSFFFUHVHNzJJWU1YNUsweERaaHBFeTlBWFR5d1lCQWNsMTZmVFd3RjhoWVRaekFKRkhKdW13NWdFUHQxQ3BkN2hRcFJfT1djamxuSXFaVk91aFZDT2xZ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.livekuban.ru/news/proisshestviya/posle-ocherednoy-ataki-vrazheskikh-bpla-zapylal-slavyanskiy-npz-na-territorii-proizoshel-razliv-nefti",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:17Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:17Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.livekuban.ru/news/proisshestviya/posle-ocherednoy-ataki-vrazheskikh-bpla-zapylal-slavyanskiy-npz-na-territorii-proizoshel-razliv-nefti"
-      },
-      "id": "7502791960983ff969d4"
-    },
-    {
-      "publisher": "ukranews",
-      "publishedAt": "2026-11-28T14:13:00Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdWdBVnRrYWt2NGhWSnhxTFpPWDBKbFJOUlZKTFN0azVjUGJockJFUWxDWlNHVWJ1dnZZYjU2Qm0tanhFeHlvUVZTSkpwaVRSTGoxejJkMnpYVUNXZ3dPS0RaX0JSclIzMlhXQngyREhmV3FjZXhFSWlBdTdtcWFQSVBiRXRXTElNTV9XbXhXYlBfNWg2VUhSUWZocE00NnVMcUtnQm1wc0VNWWFGcFBqU2pLdGQzLVJQMzFTQTY4bl9obHYyeGgxbkZtNE54QV9vRGfSAdcBQVVfeXFMT1lkN3ZNanFDZDl0QXNxTk5oMHhkOHlMRzk3dlYyQ2VOVUwzUXdySWNlbHVQVUNOVnRoR2dISXlGTkNVZ2lHTFNvSVBDM2djcElJcnNQZWpWYUVaeXlTb2JsWFhqcjR4MnhvTGRrMHZZaDBFa2pXdE5TRHk1SUc3Sjl5R2ZpUFVhSVFfX2dYOXpxN3pOdVZKZ0Nmank3TXdnMFpoWHZBZ2I3SjdwZVVrQTAweEgyamZRM25BTjhwR3RlcHdYZWplMXlOSVVTLUM0S3JuYzMySXM?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ukranews.com/en/news/1190664-in-russia-the-oil-refinery-in-novoshakhtinsk-and-the-samara-oil-terminal-have-been-attacked-and-are",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:18Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-11-28T15:06:18Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "601f9060f821bf385cf1"
-    },
-    {
-      "publisher": "South China Morning Post",
-      "publishedAt": "2026-11-28T14:09:55Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVF5NVp3b0lpWFk1aXBodldtTDcyZ0Nodm9FcW1DSXBYZnBzYUpubHh5OTJ0cWthZ3I0X2ZXQUF2eFpUbVduTFpvaVRUWGU3XzN5d1BnQ0dxT05hNWZnWlR3ZG1Mb056YXI4MjhJSVRYRlA4a1oxNlNOaGpaMldPaFlYSWJhSjBUTU1OT0E0UmlKa0lkbzVkekMxcmRIV0hUeUYwSUNZbG5WaVJmT0tfdWJwc09QaHZuUEJGb2tnLUxITVpyYl9GNHpycDJlU00?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:20Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-11-28T15:06:20Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "fee5e37a89528277680c"
-    },
-    {
-      "publisher": "SSBCrack",
-      "publishedAt": "2026-11-28T13:14:09Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUZvbXBDYjVDSmlnMDJ1RVhPSGE5TkdSQlM4NG54ZWRtRERtUHNzbE44Q1BJZlgyMC1NblBFWEpzTzNnbHZfU3p5cHVDeVhycmlwVm16UGhNaTZnWjlqTzFSWDlOakNhblBTQl9Qa1NLZDVlNHlCMnJKMDI0TGV1anlWVEJNdGVReVZqcUZUVDE5N3RfMGltb0s2S2dMRlc1R0RDNUFR?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://news.ssbcrack.com/ukraine-reportedly-strikes-near-novoshakhtinsk-oil-refinery-in-rostov-oblast/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:21Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:21Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://news.ssbcrack.com/ukraine-reportedly-strikes-near-novoshakhtinsk-oil-refinery-in-rostov-oblast/"
-      },
-      "id": "2d91439ce209e2519f12"
-    },
-    {
-      "publisher": "Demokratis.co.id",
-      "publishedAt": "2026-11-28T12:54:11Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE54NjFFMzE0S1NieXNER0V0LTV6WDluTHlEWC1wUzY4SnVxczAyRC1jTUkzaHNlYm4ta2xlQnZ3bnU1dTJESWw3XzBWVi1QSnR1LWRlZEF2T185Vlp3RjF5RThmbUg0TUVsWVhhVFRxWmE1Zw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://demokratis.co.id/en/russian-oil-facilities-drone-strikes",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:22Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:22Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://demokratis.co.id/en/russian-oil-facilities-drone-strikes"
-      },
-      "id": "1f3f85bd4bb8dd426393"
-    },
-    {
-      "publisher": "Around Prague",
-      "publishedAt": "2026-11-28T12:50:32Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUcwcDJKRjRZLVBkczhnTGNjNXpkbnhDam15RWI5SjdkdGFnbGl4QTl6U3V0aGdFdGVkTXlRb3ROT3pWcEg5Q0g2eUpYVlhLS3gyMzNPRi1nVlNkbGFaSTZJLW9hcUVteE1WOTJ2MHNUdDUxVjFJZkhqZTRGYkRPZWhGU3UwWmkwWU9MOGsxbW9EUGU4WEJIU2VnQ2xjMjl5S090SmhnWkJBTEdCMjVOMUpfVG5tZ3lkdEI3bVVKVi1Tdw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://aroundprague.cz/en/news/war-in-ukraine/drones-attack-novoshakhtinsk-oil-refinery-in-rostov-region-engulfed-in-flames",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:23Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-11-28T15:06:23Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "4884a7582c77eabfd98a"
-    },
-    {
-      "publisher": "BB.LV",
-      "publishedAt": "2026-11-28T12:46:31Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzJyeHRXbjVvd29tTi0zUTVxQ19CSUI4d2UxX09SazF2QzdrVmF0bzJJMGhwTWQzM1U0N0EwR1VoRXBac2d5YWdoTXVwaVFabl9QcTRDNGZrRFhqUkxlOG5yelEtbDBDWGtJM3VoSUxpRGZtSWhxOTY4VDZTNlhDUGNCNDcwQmg2OXRUV2hTNzY3QTE0ZlhuMVdQbmUxaDA4RWhITU4zMVVnc0pkYzdwTm41OU1QdTlyVnd5NDRINnBqRDcwYl81NTkzVEdac2Rzc2ZqQzNtUdIB3AFBVV95cUxNQ21sNkMtam04b09RUDRDenl0c1BXYWFJdnphWWh0Z1RrcmVlSVByQXFXUXJKaWVNd2dNZkVGc3VXcTJTUkVHcEFuVWttNUpldXp2NWt0c1ZlT0YwaHZtclpqZ3ZZbnN4ZFVOY3FTZ21iNG41bXp0R0hScWtJcE43VkhhSU5fLXFzZy1DZnZ6c3B0Q1NwaDVjMjZsVkNwdEw0NWN6QXBtclFORElMeUhlV05CTkRpc2kyLWJYWjl6dmhqOWx3c3RlZkhPdDFZQ005cDdGV3M5MXpROVRk?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://bb.lv/statja/v-mire/2026/11/28/dve-oblasti-rossii-snova-pod-udarom-atakovany-neftepererabatyvaiushhii-zavod-i-krupnyi-neftianoi-uzel",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:24Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:24Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://bb.lv/statja/v-mire/2026/11/28/dve-oblasti-rossii-snova-pod-udarom-atakovany-neftepererabatyvaiushhii-zavod-i-krupnyi-neftianoi-uzel"
-      },
-      "id": "fa4733c218fd5ff0209c"
-    },
-    {
-      "publisher": "MAX",
-      "publishedAt": "2026-11-28T11:34:34Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0ycEJWSWwyNkF6WkF0blhLdHU3Y1B6aEVRYUhSeEhvMXpxQnhXTDZEdm52V0h2TGVhc3FLVHlYbzlvTndOTzlGUw?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://max.ru/chp_rf/AaIh74NsVXk",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:25Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:25Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://max.ru/chp_rf/AaIh74NsVXk"
-      },
-      "id": "3ef4fe79427accee2f23"
-    },
-    {
-      "publisher": "The New Voice of Ukraine",
-      "publishedAt": "2026-11-28T10:05:00Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXlIN2ZFVFBMMjJkNlpVSzJvMU1PaHBxMHU2bUMzT3FTcm5Hd1J6bzlBSE9YLTJPOU9qLUVnQWM2bXRabjE5UkQ2NzJrX1l6QXBTX0FOTjEzZnFGRzFXRjdlbHZnRDNCN0xxVklzeC1xc1VPX0NoQlBja3FYVlB1MUNTSm0zQW1QUUJHN0J0Ymk5Z0pxcWEzNkZaMzhZWXdPQzlnd0Z2VVF3VzZRMGVjdlBaTGplbjVCNE5NS29hZEc1V1hCOENiQ0dxNFNQZ9IBygFBVV95cUxNTXExUEpnWWFIUk5ydkhqUnNBcWxsRWtNejJpVFdjZFhIM3JHTGpnZXdyMFJfTFR0S2VraVIwMVVWTEVjRVBFUTlXSFhpTWtrV0dCbm9JZkJ2M0JZTFBfWUlsRE8wc3hxYjVaVFJKcDF3TkxWdTN0UFAwTlI2bnBmTl9HV2lfY2hmT0hPazFSOUZkZzZxeE0tbTRDNmNGc0hNWHZqUVlWampYQTFib2dBSTdYYWhkdHA4QzBkMmJRMWRvb2tUcExQdF9B?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://english.nv.ua/nation/novoshakhtinsk-oil-refinery-hit-again-as-fire-breaks-out-after-explosions-in-rostov-oblast-50663344.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:27Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:27Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://english.nv.ua/nation/novoshakhtinsk-oil-refinery-hit-again-as-fire-breaks-out-after-explosions-in-rostov-oblast-50663344.html"
-      },
-      "id": "12b59ff70dedeb88fbe0"
-    },
-    {
-      "publisher": "UNITED24 Media",
-      "publishedAt": "2026-11-28T09:38:32Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0ZwVmVRXzh2eGlQRFRrYUpYVGpUYUVJX24weUZVczJFLVF2MkY3S1B4R0p0RU9vVW5acFFIS0tZUzYyUzJ4ZUxCNG1pYzA2eFNGZWtBV2hYZGtnREo3Mmo5eFhGZkJGZ1YzNTBtUXY1T2pfejZtNEg4TDRwZ3piVkdScUtQaXlnRTZTZzJyVmszbHNGZmd1Ui1BUUhKcGowTzRLSFZ4bGZHS1FzS1BrNFVKN0dvUjRMZHV1eXdTdk93RDA?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://united24media.com/war-in-ukraine/ukraine-sets-europes-largest-oil-storage-hub-and-russian-refinery-ablaze-again-24795",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:28Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:28Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://united24media.com/war-in-ukraine/ukraine-sets-europes-largest-oil-storage-hub-and-russian-refinery-ablaze-again-24795"
-      },
-      "id": "f8c6dae38e61844c6791"
-    },
-    {
-      "publisher": "UA.NEWS",
-      "publishedAt": "2026-11-28T09:37:20Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaTI3R24wMTVrVEgxX0tnUmxtNDlLZl9DQXYyRll6aXlkc0stWlZYM28xbTZCRFRLa3F6d0FfZmEtTU5fMlppM3VvU3Fob1BxV1I5UzhfNHlUajhaZ0JwQmYzTWx6RFRWbHExME9lQUZ0d2xDblZMVExpUUE5c1oyWGFWN3p4aExaMXdmcEdfMnNGRUNnb2huQW1LM21YMDd2eW1UelFmMA?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ua.news/en/war-vs-rf/v-rf-pislia-ataki-droniv-goriat-novoshakhtinskii-npz-i-naftovii-khab-samara",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:29Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:29Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ua.news/en/war-vs-rf/v-rf-pislia-ataki-droniv-goriat-novoshakhtinskii-npz-i-naftovii-khab-samara"
-      },
-      "id": "4365810b078a148714bb"
-    },
-    {
-      "publisher": "UA.NEWS",
-      "publishedAt": "2026-11-28T09:33:34Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaGE2VWJNc2pEX1R0MXQtRnNIYU9mUVNCdjdqQ0RWN29oOHVrTjdrejNFTmtieHJMSFoya0ZYbl9PYTlUSGFnY09rbTViZDh1d3JFQ3AtTXphN1VGSHJvVUVydjFZTXFIV1RKWG5nOVphX0h6Q3c5cGV1YXZsTEhRZlpWS1hUMFhWeEVsMUlDT3A3MWwxWGV4LTFTMVdwRXZhY2p0LVJ1Zw?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ua.news/ru/war-vs-rf/v-rf-pislia-ataki-droniv-goriat-novoshakhtinskii-npz-i-naftovii-khab-samara",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:31Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:31Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ua.news/ru/war-vs-rf/v-rf-pislia-ataki-droniv-goriat-novoshakhtinskii-npz-i-naftovii-khab-samara"
-      },
-      "id": "f7c35275b4aa978e588f"
-    },
-    {
-      "publisher": "Настоящее Время",
-      "publishedAt": "2026-11-28T09:14:07Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwSEtBVXVvdzZ4eWR3TnFtVWV0ank1R1hvcWRmam5KN25tS1lWMjlZTTZqNDFkTldzbUV6NUxIaC1fWk0tSVRGOWhVamF4S3g4ejlsaEQzN2FfNEN2MmNYR08ySnFEck9XWEZsdkRlYXQxdkJXekVv0gF6QVVfeXFMTlZheVBxZ29EYW1DQkswWjZhQ3lZekhmWHI5R1ZTTHJ4Wjh2Y0ljWWdYVi04aG9nUDNKendDMXcwSC1ab3YzUjlzaV84cFFVbjNwZmVxNUVIelRweWhnT1BBNnVQTlRsckNHcmVkQTdnNVpieU0xc1RFWmc?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.currenttime.tv/a/novoshakhtinsk-and-samara/33907470.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:32Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:32Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.currenttime.tv/a/novoshakhtinsk-and-samara/33907470.html"
-      },
-      "id": "a2bafa2168cc502b52a0"
-    },
-    {
-      "publisher": "Rubryka",
-      "publishedAt": "2026-11-28T09:04:57Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2LXc4eEVnZU1YS2lUWl9rRTlrX0w5NzlYU0x4NDh2SFFKSXhrREp0YTM4VFJDdkM2RlpCRlpacVc5QjE2OWhZVnd1a2xMQmxsbnhNT2pRRzFmWFk?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://rubryka.com/ru/2026/11/28/udary-po-npz/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:33Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:33Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://rubryka.com/ru/2026/11/28/udary-po-npz/"
-      },
-      "id": "4415379d681c44ae18bc"
-    },
-    {
-      "publisher": "Радио Свобода",
-      "publishedAt": "2026-11-28T08:48:53Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa0dRcWFzdUlHTUQtZ1BvbG5ESDVvRFZYUXotdVJxay0yUTV3WVpXU1JlNGQtaXBvNXNBZUFtYzh4V3JaNjl1LXBGeDdvbmJtWkpOYlVuUE9OblQ3WU9xVndCbGJKZU9ERktyZTJ0S1V1cVRvbWxrTDZPcWYzckpmeUc1VXZ2X2lMVlI3UTRPeFprd0N5blZiSGZQUW9Uckg0MTQ0Qkh5SGdZbzlJVFR5bnlmOG5RaC1yQVhDQtIBvAFBVV95cUxPa0dRcWFzdUlHTUQtZ1BvbG5ESDVvRFZYUXotdVJxay0yUTV3WVpXU1JlNGQtaXBvNXNBZUFtYzh4V3JaNjl1LXBGeDdvbmJtWkpOYlVuUE9OblQ3WU9xVndCbGJKZU9ERktyZTJ0S1V1cVRvbWxrTDZPcWYzckpmeUc1VXZ2X2lMVlI3UTRPeFprd0N5blZiSGZQUW9Uckg0MTQ0Qkh5SGdZbzlJVFR5bnlmOG5RaC1yQVhDQg?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.svoboda.org/amp/na-novoshahtinskom-npz-vtoroy-raz-za-nedelyu-nachalsya-pozhar-posle-ataki-bpla/33907461.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:34Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-11-28T15:06:34Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.svoboda.org/amp/na-novoshahtinskom-npz-vtoroy-raz-za-nedelyu-nachalsya-pozhar-posle-ataki-bpla/33907461.html"
-      },
-      "id": "3a88a6c089ca7adf2107"
-    },
-    {
-      "publisher": "Demócrata",
-      "publishedAt": "2026-11-28T08:46:43Z",
-      "publishedOnMoscow": "2026-11-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUc0VThSRWdfeHRMVGIxbzV3a093Qm9tUHJMN0NMNFVaN3RCWkNodlZXTHB5UUx0Q09TVDIzN1hoRnRWV21WNVpMMVdkVlRZSzFSdDdMUHFfdk1DNk9VVUdlZ2k3RjNwVlVBYjM5cVIzYWRRSjlRX1VjRWtxaFFlV1E1NVhZUHVNWGp0dkpCYjJ5Sm1leWpQNmVkbXcteGpzUFdBWWhIMU9vSV80RGlMUVZKNEZFZEd30gG-AUFVX3lxTFBVX2dHNE1OWkZwN2N3b3RoT3dGUzU4RTg5UzhjRmp3eXJaT2ZPaDlVOFdrSHVOUFhnYXBISDRnWm9NY3pCS01HRGlpYm1hNC1CMVhqdWc0TVZQUzFGLUhlRGlIb0RsRXMyR1JibEl0dnU3bV84VjdWNExFZE4xT2YwV1FfQ182X3JkZFpaZEtrOC0yVTlRSHNjSjg2NS1RV3FkS191X2hUWi1ib3FnS2otc0NzY2NRRXlTT2hOa1E?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.democrata.es/en/international/fire-near-a-russian-refinery-in-rostov-after-an-attack-by-ukrainian-drones/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-11-28T15:06:35Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-11-28T15:06:35Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "b1444ba8f6986c63511c"
-    }
-  ],
+  "items": [],
   "limitations": [
     "Автоматический сбор ссылок не является проверкой происшествий или их последствий.",
     "Даты публикаций получены из RSS и требуют сверки с оригиналами; это не даты событий.",
