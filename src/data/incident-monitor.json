@@ -7,488 +7,491 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-03T06:20:29Z",
-  "finishedAt": "2026-12-03T06:20:57Z",
+  "lastAttemptAt": "2026-12-04T14:22:30Z",
+  "finishedAt": "2026-12-04T14:22:59Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-03T06:20:57Z",
+    "finishedAt": "2026-12-04T14:22:59Z",
     "window": {
-      "from": "2026-12-01T06:20:29Z",
-      "to": "2026-12-03T06:20:29Z",
-      "fromMoscow": "2026-12-01 09:20",
-      "toMoscow": "2026-12-03 09:20"
+      "from": "2026-12-02T14:22:30Z",
+      "to": "2026-12-04T14:22:30Z",
+      "fromMoscow": "2026-12-02 17:22",
+      "toMoscow": "2026-12-04 17:22"
     },
     "counts": {
-      "discovered": 60,
-      "eligible": 60,
-      "excluded": 0,
+      "discovered": 90,
+      "eligible": 83,
+      "excluded": 7,
       "checked": 16,
       "available": 13,
       "unresolved": 0,
-      "omittedByLimit": 44
+      "omittedByLimit": 67
     }
   },
   "window": {
-    "from": "2026-12-01T06:20:29Z",
-    "to": "2026-12-03T06:20:29Z",
-    "fromMoscow": "2026-12-01 09:20",
-    "toMoscow": "2026-12-03 09:20"
+    "from": "2026-12-02T14:22:30Z",
+    "to": "2026-12-04T14:22:30Z",
+    "fromMoscow": "2026-12-02 17:22",
+    "toMoscow": "2026-12-04 17:22"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-01+before%3A2026-12-04&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-03T06:20:29Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-02+before%3A2026-12-05&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-04T14:22:30Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 37,
+      "count": 43,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-01+before%3A2026-12-04&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-03T06:20:30Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-02+before%3A2026-12-05&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-04T14:22:32Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 23,
+      "count": 47,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 60,
-    "eligible": 60,
-    "excluded": 0,
+    "discovered": 90,
+    "eligible": 83,
+    "excluded": 7,
     "checked": 16,
     "available": 13,
     "unresolved": 0,
-    "omittedByLimit": 44
+    "omittedByLimit": 67
   },
   "items": [
     {
-      "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-03T06:13:22Z",
-      "publishedOnMoscow": "2026-12-03",
+      "publisher": "Русская служба The Moscow Times",
+      "publishedAt": "2026-12-04T13:21:04Z",
+      "publishedOnMoscow": "2026-12-04",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGowMXpFa3BzR1N4WTAyNVphbXlER0hhYTdxYURUbzRQOUkwNF9BMFJJbkZHOF9rZWNPRjN1VmZfOHhCSlREaDlOc1laUm5SZ01naGI2MERya2h4ZndfODZLM0ZQM3pnc21JNlJvMzlQckhnemVzREJOU0hsVDVpNjNxb2JkbE1UZEs4ZmdhbUtZUXdPZ0NvZzNTaFZ0dkFWWWIxMnVTaVZmdXphWWtvSjNtVXQ4RmFaelNROEhJUVhOVU0?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdlh0UDBhNmY4YTdHck5LVWpzRnNZR2hQdGtyYWtvYkI1QjhfRXZ5RWs3Q2lRRHNwU2lmN0hmYzdUY09rVkRhSXRybnk3ZXZVS3B6SXdTM1ZLOElxLWNIOU5jVUlNcnIxam1hd09YZ0xsNUlSVTJwdnFVRnRFZWlpMC1Qb0ZBOEdGM1BPR2Y1eWJoT0hEZHZuWTdaLWVXRFptNFp1eHlBS0ZaTndKUWZKRThjWkFyTHF4U29ZRkd0SXpycWdn?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7217261/gubernator-rasskazal-o-povregdeniyah-v-rostovskoj-oblasti-posle-ataki-bespilotnikov.html",
+      "url": "https://ru.themoscowtimes.com/2026/12/04/pravitelstvo-vyplatilo-neftyanym-kompaniyam-3-4-trilliona-rubley-iz-byudzheta-a813661",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:30Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-03T06:20:30Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "8c38d744470d18ff2139"
-    },
-    {
-      "publisher": "From-UA",
-      "publishedAt": "2026-12-03T06:05:52Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNW1xWTZIekFCcmJDSjdwUlZGUXBsUkFVR3RXY3ZwRHBMQVladG9Xd1gtOV95bU80MC05aGE3WHQ0N2s0cGdYaWlNWFZzSXZtd3ItWWk4Z0NtNVE4SmFNcDhDdTFpS3JwM2l2UTBLeGVfUXJub3l1SE9CZDhLVXFEQnF2VDFvd2Q1NUVJME5hbHF1ZTJoZ0pyNlJBeEJSVUJTemFnT2JVSUdXQlc0TXpyVkxiclpLU2o5eXVKN9IBwgFBVV95cUxQWW9TaGNyWUtLZmxkN282ZVAtdWRMbDFYMjd4Si05eFR3UzhSd2NpWm9BR3R3NUtLVHRaQVlWak9YVU1WRDFSYlJ6N3RlcXpRUEZkaHpyVE5GVkczeVhxY3lRUGxhWERjZWxneU5mNVM3emlyWUVvUy12UDlzWHZSUjVVZHRPdGxNSGpyejNkNkxBNjFkNUlKYnFBbkJ3dms2NkhNaEtqQkR6MksyVnVFbEZUWG1jVk95OWhmQzlUdFlQUQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://from-ua.org/news/709240-drony-nakryli-rossiiskii-tatarstan-i-ulianovsk-promzona-povrezdena-aviazavod-v-dymu.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:33Z",
+        "checkedAt": "2026-12-04T14:22:35Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:33Z",
+        "checkedAt": "2026-12-04T14:22:35Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://from-ua.org/news/709240-drony-nakryli-rossiiskii-tatarstan-i-ulianovsk-promzona-povrezdena-aviazavod-v-dymu.html"
+        "finalUrl": "https://ru.themoscowtimes.com/2026/12/04/pravitelstvo-vyplatilo-neftyanym-kompaniyam-3-4-trilliona-rubley-iz-byudzheta-a813661"
       },
-      "id": "2ddeca94e6352576ced4"
+      "id": "ef8ab488aef903d72b19"
     },
     {
-      "publisher": "Главред",
-      "publishedAt": "2026-12-03T06:01:00Z",
-      "publishedOnMoscow": "2026-12-03",
+      "publisher": "Dagens.com",
+      "publishedAt": "2026-12-04T07:08:01Z",
+      "publishedOnMoscow": "2026-12-04",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdG9jOFRDRmpqOGFNOW5NVGlpN1YyLVhaNFIwUWI2RzREbGxvNjBGeHB0amNQUTQ4NzZ3NVZieTY5azVNNmpyZXpPdzVYSThBVjhZX3cxVVVDazFEY1piN3drbGU3T1AxeEpTZkpGOEFuVmM3QTBXZm1BcjFGYXhlb1g3bEtheWVVZXlpa3l2dnhUYmFlc3JWV2dXWEd1XzloZXo5VC1CckxHRjJRcWszb18yOFBPakVr0gG-AUFVX3lxTFBqaXVRTGVZQ0JYTzlFaWR6Qzl3dnd0clhIMlhueS1NRkdhM0ZLV3ZhYzJlMzRzNjJWLUE3ejFjV1FGenJVZnJGbnZZQzYtRG5vS05WSzlLWW9TR19JT0RiMlpEYXNtTk55SDFaVVB5cGsyUjRxUHZsQktDN24yakhlaVZpemdXbGExRFM3U2QxeXRMMnJIejl3UmljV3RTWnJMOHdJMGRjODNuZUJLRkhxaFhZZFNjWjZtYVBwRUE?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://glavred.info/war/nichniy-nalit-droniv-na-tatarstan-pid-udarom-mig-opinitisya-npz-na-16-mln-tonn-10817642.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:36Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:36Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://glavred.info/war/nichniy-nalit-droniv-na-tatarstan-pid-udarom-mig-opinitisya-npz-na-16-mln-tonn-10817642.html"
-      },
-      "id": "1a3e4bfac0d54ff53ebe"
-    },
-    {
-      "publisher": "Operativ Məlumat Mərkəzi",
-      "publishedAt": "2026-12-03T05:43:24Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3ZmZEVUSW95c0xtY3NkaWxsVnlvVUN4NldXQWlhN0RIMzR6enhrclNNVjBWTHd4LS1IZjdrY3lYQmFGX0xnd3otNkpqdFNjVzh2cHpQRGx4QS0xWk9JNkZRUEpldnF1M0VWeXdNRXdlRVB2bFJ3WlpEZHNxclg4bFlGTkpvNUhlUVdjVXlpNmMzTUxONjlsRnYtMmtZWnc?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLTBEUWlNYUtnZUo1M0trQzNvaS1oOTRzSl9lUTg3bzRtNl9feHFZTDJLT1lfR3BMRVRUbEE2cjJLeVRQMWg3Q0d2ZU5mU2pYQ19FT21LaTgtejVZVFVGQTNNWE5JaGhHdnNYZldpQ2EwamstdEtOUHAtcE8yU0JhbjFtS1BRUGRNNm8yY0tjZ1FzMEViRFYtcnk2blluRjZMazJzTUVLd2ctNnNZUWZuRWhfdENlWGMtMWV6N2ptckc3UzBpRnA4?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://operativmm.az/en/post/novoshakhtinsk-refinerys-tank-farm-almost-completely-destroyed/90092",
+      "url": "https://www.dagens.com/war/russias-oil-refining-falls-to-1990s-levels-as-ukrainian-drones-reach-over-1000-kilometers-into-russia",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:37Z",
+        "checkedAt": "2026-12-04T14:22:36Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:37Z",
+        "checkedAt": "2026-12-04T14:22:36Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://operativmm.az/en/post/novoshakhtinsk-refinerys-tank-farm-almost-completely-destroyed/90092"
+        "finalUrl": "https://www.dagens.com/war/russias-oil-refining-falls-to-1990s-levels-as-ukrainian-drones-reach-over-1000-kilometers-into-russia"
       },
-      "id": "86b440c963c751156acb"
-    },
-    {
-      "publisher": "Прямий",
-      "publishedAt": "2026-12-03T05:35:11Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWF3X1ByTFFSQ0lZMTRJeW1sM3ZzMmpzRDRycFhTRUNLSW5VNE04bzZtX3lsUkF2SXFnY0R4M3h1TG05U0ZVR2RKN3JFbk4wenRzU2U0aGxNTVp1M01ocFNUclptaWFxUGNUQ255bWFWQU5pNWZpXy1zY1FDRmYtZzNwa0ZQeENpMEFsLXhtaDFEYnhwcWlXTFBJNmtfVXNOZ1hNWUM0VUItUVdMSFA2bFJRcw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://prm.ua/en/strike-on-russia-s-oil-industry-drones-attacked-the-taneco-plant-8220-taneco-8221-in-tatarstan/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:39Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:39Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://prm.ua/en/strike-on-russia-s-oil-industry-drones-attacked-the-taneco-plant-8220-taneco-8221-in-tatarstan/"
-      },
-      "id": "0bebb2ab4737833199d5"
-    },
-    {
-      "publisher": "Вот Так",
-      "publishedAt": "2026-12-03T05:30:00Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmhSeXBrWnBKWUI1UXNBT1kxdlE3QVpPOEQ2OVZMcGlPYnhXVmJUN0dpZ3d4dC1VVGc5blBtY0stdnVLOVdoRTd2aUJ4cWpZRFdxV0FSTjRnWmZlZ0N1VHhubW91UmdMMmpBb1hDd2YwWmJUcUVUVEdLNzlVOXF5cWZ3anNhMnlNOUJDc1ZB?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://vot-tak.tv/96846993/ataka-bpla-nizhnekamsk-taneko-nizhnekamskneftehim-taif-nk",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:40Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:40Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://vot-tak.tv/96846993/ataka-bpla-nizhnekamsk-taneko-nizhnekamskneftehim-taif-nk"
-      },
-      "id": "12a5d8ad366a6a2e2cb2"
-    },
-    {
-      "publisher": "24 Канал",
-      "publishedAt": "2026-12-03T05:16:00Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT1Z4U0ZBcTRSUUg1aW1hZUFUc2s1d25uSDZkUW1VY0kzY1JGVmFhaHBmT1VPYVpoQlJFbnlTX0h0LTRRajNfSjJIX2hIcEJvR293U1hqeEstVi1qMHBuaUs3eTZTcDdaT1N4cURyYmIzckFfc091UFVqN1FBNG9JaVhTQl9TTnZPTG9jRlJUYzdXb3RiMzBKanJQNzRmb3Iz0gGmAUFVX3lxTE56RHlpdFJKcDZBVWJEaHd2NEhKSkYxYklxRUtuYlJvYVMyeDVVQk1XZ09UUTNSMGJuTFZwSHJmal9BWThpX3N3ZVBGeEwzUEdEdVF3cnlXSWwtdGx4WkdNdTIzVDlwMXVwVjdySGlyVl9TUTZtbEZFU2F2UEc1c3NJd2kzSV9Ub1N6MTdZdHJENldrYUFLOWNId05QTnZkanJYUDBWb0E?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://24tv.ua/ru/ataka-dronov-na-npz-taneko-i-aviazavod-v-uljanovske-posledstvija-udarov_n3219127",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:43Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:43Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://24tv.ua/ru/ataka-dronov-na-npz-taneko-i-aviazavod-v-uljanovske-posledstvija-udarov_n3219127"
-      },
-      "id": "b19af954376f7136d893"
-    },
-    {
-      "publisher": "24 Канал",
-      "publishedAt": "2026-12-03T05:01:00Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFNjZm1SWExoT0otdEw3aE9ELWI3UW9DdEEybVoyMVhQQzNiVThkMmdKaFdiREFYY1ROd2llNVpmcWtQckFuUmxkX09WVGJoaHkzU3ZWaWN6MmV4MmZuXzZTT2ZkQVlBb0tyeXVPTHZxcmZGbFJBN3VJTlBEeVV5Z05GWkJBMnBMbDZKOTRtNnhJdFJW0gGaAUFVX3lxTE56Um1aX1Q3Mk5TcENRU3NEc29yZjlSTGVnWTNRVUxlZ0ZNZVpkNEllRDFBdVZDb0owSWdLUmtCWENWd09WeGFvNE9LYUc3aXFDbUhwUVg5TzJQMm9jUmhLUGRSYzFuTzFKV2lteV9INmdTY3lwOTRmSXJ4LUt4aFFaekpBYVVDWmJPR3NJMzlHZkRMRkJWZEs5b3c?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://24tv.ua/ru/udary-po-rossii-1-dekabrja-chto-izvestno-ob-atake-aviabazu-pod_n3219103",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:44Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:44Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://24tv.ua/ru/udary-po-rossii-1-dekabrja-chto-izvestno-ob-atake-aviabazu-pod_n3219103"
-      },
-      "id": "b8cf976b9162a2106d30"
-    },
-    {
-      "publisher": "Українська правда",
-      "publishedAt": "2026-12-03T04:35:00Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ZHByd0pNU1BkLUtuV2xZTU9RTzM2ajZMN2xMM3h6QXhyRU5obzFUX09QTXNkT2NiRUJRX29GRWZ2TUdIY3NOdUhSdFZqVkUyemcwQ01fY09PclFZNF9TbE9JYkPSAXBBVV95cUxNXzBIRzhKX0FhS0RkMWVRR3lJVENselFITDBsSXF2MHJRTGJMU2pSSUxSbDBUZFpCdGJRUHFTT1FKTjFsU0FHWEk0by11RzdqZ2FTM21xamFELThnSXdsdHFXeGswdFZZa2JzdnFCR0pU?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.pravda.com.ua/rus/news/2026/12/03/8065769/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:45Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:45Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.pravda.com.ua/rus/news/2026/12/03/8065769/"
-      },
-      "id": "5b9485e6bbaad3eb6c1c"
-    },
-    {
-      "publisher": "РБК-Україна",
-      "publishedAt": "2026-12-03T04:31:25Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGdNNGMzZlFvMVFBZC1ZbENNT2JONlhhLVhCSWFLaWV0cnBRUXFORDZ3UnZuV05QRjFDeHBCR3VpV0Q5Z2hOOHlwSl8tWUlRNWh4ek9CWTUxamxpTTZ0NVNad3BqbE9QN2l2ZFJpLXJlVnZKZ1FNbGYzN1lWQWNFMWxnOUZYTS1YSTBZWUFpY3dqenVh0gGUAUFVX3lxTE9QZ000YzNmUW8xUUFkLVlsQ01PYk42WGEtWEJJYUtpZXRycFFRcU5ENndSdm5XTlBGMUN4cEJHdWlXRDlnaE44eXBKXy1ZSVE1aHh6T0JZNTFqbGlNNnQ1U1p3cGpsT1A3aXZkUmktcmVWdkpnUU1sZjM3WVZBY0UxbGc5RlhNLVhJMFlZQWljd2p6dWE?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.rbc.ua/ukr/news/droni-atakuvali-rf-pid-udarom-opinilis-npz-1796272285.html/amp",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:46Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-03T06:20:46Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.rbc.ua/ukr/news/droni-atakuvali-rf-pid-udarom-opinilis-npz-1796272285.html/amp"
-      },
-      "id": "1db935eb4cd7bb9f3f20"
-    },
-    {
-      "publisher": "OBOZ.UA",
-      "publishedAt": "2026-12-03T04:28:00Z",
-      "publishedOnMoscow": "2026-12-03",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1hmWTdMU01nTHFBYVZUc24zbWc3ZTkyVEdsMWJ1bTdHS0xIc2U5bUVDVmtVY1A3TWlLSlQ1bkxaWDg4X0tsdXRMeUY5VkVHTTJkMlJ0WDRqcFl4cTNuc1dVRTZLZWFtMF96RzRCbGtaTE1uS0k4TkZLVDltN2lKNk84djlUbHhmN1AyNmc4ZG15SndFUXBfcU1oWlVVcEJqZFdoazdpZ1JERzRyQkNudXduclV1a0syaEHSAb4BQVVfeXFMTnZwOUxNUXlXaDRFM2ZGSFVxNjdOT1M5Nkk3YnJseHZibEx1OFVkOXg3dTBRR2UyVmlNekZxMExBeHQzeG5PQWlHc1YzeUNkYXpIR1FydUtVS0NxVFZfZDJrdmNFMUQyYlNPRTZUdzdYNlZWb3daY0hfalpOdWJua3JEQnFqVmxYQkxfVUU4TEpvYXpDcU15WHVYUVlMMl9nR19YUXhNanAzdHVBOHdESk1USnFJenpJb2hlcU9mdw?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://war.obozrevatel.com/section-war/news-u-rosiyskomu-nyzhnokamsku-atakovano-npz-pershi-podrobytsi-03-12-2026.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:47Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-03T06:20:47Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "d7c4f3855e281b203e56"
+      "id": "511d26a6df3d57dd7ec3"
     },
     {
       "publisher": "Arbat media",
-      "publishedAt": "2026-12-03T04:27:23Z",
-      "publishedOnMoscow": "2026-12-03",
+      "publishedAt": "2026-12-04T04:13:43Z",
+      "publishedOnMoscow": "2026-12-04",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3I5dkJvT1RSUmF5cmRPUlRHblUtV1lQOVZndzJQOGdzUm5HODd6bmR3U2VGekdnWm96QW4tSE1xWUV2WDFMdFdVTVVKdVM2azBRU0ZXTVB2ZWpvOXUtN1g3cEJaMk5VOXpwTmtfUkl6ZVlVSS1SdVZTVTZpYXpKaW1xSGtiMy1UN0ZMUjljMFVhRmZqODVSYkFOOVZOZ1M4aUVyQVNhUWtKZEXSAbABQVVfeXFMTWtaelM1bUFpbUlScGhfSzE2Rm01UldUUDRQQThuNlYtZDZnelhNcWViWlFTaVhhVTRBX2UwMTFCalhab3Q5ZHpiNHZraFRGb09PbUxaSElkNUNMRW5taUtHNnhSVXlsN0VIREZ6NFh0OVZNSUxpS04zY3JTbWpGOExiVld0S0pMLWJTZWpWVjZHMkU4a01xTHFSZ2tLVEJZekVSVkQzNE5JekVBWVdETzQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnhpQW9LQzFtYXpnVmZEbFY0cTFINHlZUDZOUFRWalQzZHo5clJOLXluMWJRRnQ3eERkcEFabUtWRmJXS09yOFZDTTd3eFo4dG95dDZYcXpLRWpQVkNGZW15SFl2VWZRWXVsbVl5VVR6eEdNRVdDMHFJUFJpWW1zQW1GTlo0dERBdi05M1d3dFpFT2NtWHZhbTI0dC1USjZWa2tyYjBuWXg3T2tGQ2RKZmduNGvSAboBQVVfeXFMUENoOUQwclpmYlNhZkRMcWNKSzB2ZEpldlh5Y1VzSUxINHc3M05JMUtfbW5iVmlSRkw1MFBfR1ZJc1hoZ0laQTc3UDRnenZJMmpfbWZjSlMtV1hoTTNRSjF3MXd5WDcwM2Frck01VVo1aGtmRFdpdkZEUE5CdUQ2bktWRGZmeUgyYlVXb2pfUmVLbVNWVW0wZlNqZEQyWWFUaXFHY2EweTFVVnpzOXBOZHZ1aFJCNUJ6ckln?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://arbatmedia.kz/exo-moskvy/niznekamsk-v-tatarstane-podvergsya-massirovannoi-atake-bespilotnikov-78262",
+      "url": "https://arbatmedia.kz/exo-moskvy/zavod-po-proizvodstvu-komponentov-dlya-raket-atakovan-v-nizegorodskoi-oblasti-937",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:48Z",
+        "checkedAt": "2026-12-04T14:22:37Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:48Z",
+        "checkedAt": "2026-12-04T14:22:37Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://arbatmedia.kz/exo-moskvy/niznekamsk-v-tatarstane-podvergsya-massirovannoi-atake-bespilotnikov-78262"
+        "finalUrl": "https://arbatmedia.kz/exo-moskvy/zavod-po-proizvodstvu-komponentov-dlya-raket-atakovan-v-nizegorodskoi-oblasti-937"
       },
-      "id": "e15d53f67548642696e5"
+      "id": "e2e4101515c97cbd40db"
     },
     {
-      "publisher": "NV",
-      "publishedAt": "2026-12-03T03:43:00Z",
+      "publisher": "uatv.ua",
+      "publishedAt": "2026-12-03T21:55:00Z",
+      "publishedOnMoscow": "2026-12-04",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzB6X2IwNDdUS3FSV0tZNThVR3g5UURsQVFtVzNrX3QzU3ZDa1FGNWtjM24wamFUcDl1bjNudFlQUEJ0R29oU09oTUhuRDJGajJCclBua2FLUjkxZmdRNkRaZWx2Y2FXclg2dmk0bjYwWndMRW50enFxS2M2Q3JhRHJUSDdVY29ZdGlWcHN4dW83Qm1RamxoWlhHUWJEMXU3dUE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://uatv.ua/en/russian-oil-refining-falls-to-1990s-levels-following-ukrainian-strikes-bloomberg/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:39Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:39Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://uatv.ua/en/russian-oil-refining-falls-to-1990s-levels-following-ukrainian-strikes-bloomberg/"
+      },
+      "id": "cc213fa7360e8a4f2faf"
+    },
+    {
+      "publisher": "Активатика",
+      "publishedAt": "2026-12-03T20:19:27Z",
       "publishedOnMoscow": "2026-12-03",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXQ2cjhzZFNFQ0tMd2UyOFd4YnJiUDM4TDJacVJjcnNCWldzZEdoSjRNU1BXVDJvUkwyeWdsb0tqdFNTc3MtVGd2TWlQalVLVEdYN2NvNzQtV2JNaGp3S2RnTllnZGtGMGxSMWpnd1Q1VjRJZ3JRSWh6YUJaSGdid3dIUkRFU1I2aXlMR1ZkajFDN1FtX1VUemdwMEFnbWgtdklrMXJPV09YeGlLeDFiNnVCRFRuaHFqSmfSAaoBQVVfeXFMUDUtUnppZDFnOXg5eUJCQ2xNLTRtdnEyR3FyTl9RSGtQczVQLUMyRDZTbXBQM0t6SlRCU2xFZ2FVUHZRcmo2RzFSYnRjUVBaOEthblgxcnNQMlFYMjVETlB1d3JUZVY0Wlo5bmhUWGV0MTkwWGlmbUVKTWFrMHktV2lrU1NhYTVtRkFUUnI5Qi1Qa0dPeWgzR09ncVp1RDAtd25fLS1KRlRaelE?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODU0UEJ4M1U1blJTb2NaWlhNNXBJRTJlb1dMTXhMR1A0UWtWal9sREdjdnY0NEttdE0yRjlESHJmdUpJVzUzUHQ4dlZtQ3JqMTlqelJOX2ZQbWtfSFFvOFFhMDJFNTdMekw4dFNKdGVQWnd1Y1dnQmJTOEk2MWRoM3hnUHkxa2QwMnA4bXFVbDBEVTNmazhQVUZNeFM1MTBCajlMazc0MVlrUC0wbEZudFBTcEtySmNYSUVDeWFMd2dCRHdJ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://nv.ua/world/countries/ataka-dronov-na-tatarstan-soobshchaetsya-o-povrezhdenii-npz-v-nizhnekamske-50664720.html",
+      "url": "https://activatica.org/content/43df301f-c47d-4b36-a846-808fa2e2e4ea/genshtab-vsu-podtverdil-vklad-chyornoy-iskry-v-udar-po-npz",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:51Z",
+        "checkedAt": "2026-12-04T14:22:41Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:51Z",
+        "checkedAt": "2026-12-04T14:22:41Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://nv.ua/world/countries/ataka-dronov-na-tatarstan-soobshchaetsya-o-povrezhdenii-npz-v-nizhnekamske-50664720.html"
+        "finalUrl": "https://activatica.org/content/43df301f-c47d-4b36-a846-808fa2e2e4ea/genshtab-vsu-podtverdil-vklad-chyornoy-iskry-v-udar-po-npz"
       },
-      "id": "c8eb9f5c920c716b2298"
+      "id": "f33d3e6dd992289a76c3"
     },
     {
-      "publisher": "cwibc.co.id",
-      "publishedAt": "2026-12-02T22:50:00Z",
+      "publisher": "The Kyiv Independent",
+      "publishedAt": "2026-12-03T19:11:12Z",
       "publishedOnMoscow": "2026-12-03",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzS0J2dHFPZ0hVZnNBeWRFX2hGVmFBN2V1OGdkRnJQekRqb0txSmpTWUxvTW9TbGhucGN1Qi05RHB2TFBGcWo1eVlZdVlfUGJSMDVtWUFhaWRHNmsxd1BCbWNVQVo1N1BYeDhUYg?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd19lUWVpblFxQ3d2a2dBZG96M01KX201YTFuQ1loSE9CdFNndmlrd3pnWGtxVXlESG1PbFlZeGszbUtkWVdxcWNiV1lvS2NJRzkxeVRtaW5HZWdhQVFndkpqS1d2c1B2Y2U0U0FTRHZXOHpaNkJ6b1ZDSjY0MnJRaXpIQVRxWVBnZmRtOU5MWHJnZS1RZm5KeVYzTE5rLVF6WEhlLWliN2M1Q0ZGVGtPS1p1ZW8taXB4b2RmNjFlSXpBRGd4dTJ0b2U2S3JSdTQ4Ri02NU50Y3duSzREUmc?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://cwibc.co.id/en/russia-fuel-shortage-refinery-strikes",
+      "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:52Z",
+        "checkedAt": "2026-12-04T14:22:43Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:52Z",
+        "checkedAt": "2026-12-04T14:22:43Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://cwibc.co.id/en/russia-fuel-shortage-refinery-strikes"
+        "finalUrl": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
       },
-      "id": "428850c277f1366721bc"
+      "id": "7331ad9a159d3fdad3c3"
     },
     {
-      "publisher": "Ukraine Business News",
-      "publishedAt": "2026-12-02T22:09:51Z",
+      "publisher": "Mezha.net",
+      "publishedAt": "2026-12-03T18:12:12Z",
       "publishedOnMoscow": "2026-12-03",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWUhEdVdSb2N6OE9xejdBejJsdVNfS0NKS3lOOXU0OUZPdTJ2ME9CTWZRcjBBcm5reUxlWHBZSDgtYWdQUjU0b2hfd2RrNFlvcUl6ejlsU3hFMnpaUXFQZUVmZVkyUjhudnhWNENpWFEyWUJTQnNDZXZGeFNmMTcydDRrS2xkLWFwUmxBTG41ZFN0VUdv0gGUAUFVX3lxTE1ZSER1V1JvY3o4T3F6N0F6Mmx1U19LQ0pLeU45dTQ5Rk91MnYwT0JNZlFyMEFybmt5TGVYcFlIOC1hZ1BSNTRvaF93ZGs0WW9xSXp6OWxTeEUyelpRcVBlRWZlWTJSOG52eFY0Q2lYUTJZQlNCc0NldkZ4U2YxNzJ0NGtLbGQtYXBSbEFMbjVkU3RVR28?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBocWg3bHFfMVpseF9nQXVzaU1aa0MzZzRGa0RGdGF5YUJ0SmszdFRvSTY0VWxjd3NuaE1WRUFQMmRpUkFPMU4tMTh3VGZrZUtXUG5JYlozbWtIai1wd2xRS1loQUdfS3J0cTNha2FIcEVpMDhvZFUtNFR4dw?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://ubn.news/ukrainian-strikes-push-russian-oil-refining-toward-late-1990s-lows/?amp=1",
+      "url": "https://mezha.net/eng/news/mezha-3812e0176949b5bb7841dd73_reports_of_a/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:53Z",
+        "checkedAt": "2026-12-04T14:22:44Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:44Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://mezha.net/eng/news/mezha-3812e0176949b5bb7841dd73_reports_of_a/"
+      },
+      "id": "12ce98c9653a26ee3b3c"
+    },
+    {
+      "publisher": "The New Voice of Ukraine",
+      "publishedAt": "2026-12-03T17:48:00Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGtGT3FNRW5HT0RqQ1Y3T09MUDI4dFZlQk1pbGhnYk9Wa3l0MUxfcW5saGo0QVdHVnRoUEYwVHhZaTBycFM3UzdtMzhZNE1ucXhTS2IyQjhrVUJVUzQyekpZNG1TRlJjUHU1ZTkyVzRYUV80SjVIMHBoa3k3MGxaNXI5dE94YXlkemM0ZHJJaVQ4SkhvZXNFVjBYQlpTNC1UT1HSAZ4BQVVfeXFMTXM2enNZaXEweXBzT3dhbmV6S20zSVJURkhXU0ZSMzItbWh0QWtLclRoZG1waFNiNXBJX29tOTJTWHNYaWVZVjBRVlNNNnlsUm4xR0RUZGlCaEVROFRHeEtQVFNwald2Z2gtVlZSUGNrVEFxb0w0UjNMVW8wTkEzcG5GT21va1NVU0JjRjJjMnpyWmwtSnphZXJtNFhPa2c?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://english.nv.ua/nation/ukraine-strikes-russia-s-taneco-oil-refinery-in-tatarstan-50664986.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:45Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:45Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://english.nv.ua/nation/ukraine-strikes-russia-s-taneco-oil-refinery-in-tatarstan-50664986.html"
+      },
+      "id": "c6de3604bae3e815e3fb"
+    },
+    {
+      "publisher": "Vietnam.vn",
+      "publishedAt": "2026-12-03T17:23:15Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmo3SUVZU2VRZ2h3czFuYTdrWmRoR2d1SW5jSWFXY1h0czNpekpnX2p2alFnRUhKaFY3OHFrTXluMXNwY3M4RUZobUgzeDJBeUstNW85UFk4azZseUZYZkcycXUyZ0ZXLUhvNlRzQjhkWGU2U1FYSURpeURKbWVUUU9Wa0FMMlpKd3BHU0FDc0dNNWdLRnd1VmRDb3d6YnBlOUM2eDRJamdXX2w0X2NTLTJ3?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.vietnam.vn/en/chien-su-ukraine-toi-3-12-nga-ra-canh-bao-cung-ran-voi-ba-lan-duc-trieu-tap-dai-su-nga",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:46Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:46Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.vietnam.vn/en/chien-su-ukraine-toi-3-12-nga-ra-canh-bao-cung-ran-voi-ba-lan-duc-trieu-tap-dai-su-nga"
+      },
+      "id": "d22e653eef004caa52a2"
+    },
+    {
+      "publisher": "Gwara Media",
+      "publishedAt": "2026-12-03T16:03:31Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGJJY1o2bnQ1UkhSSTdfNGdqZmVwZkhXM3NHQ0R0TmY4MmlJNFU2eGRpak9vY1hhQVpWNTZpX2JlVTRhX1Rqd3lpcDBnU0dxUEhEV2U1aHIybDQ1SXMtSzJtWEJOcDRNdm9vN3dfTERoOV9xMHRaQ1FQcDkwemROdEFFc3pYUEoxSmNrNHNTRDB6bDVnV3lscmY2SmMzSGw5d2dHNFNCYXItVjhfZ0NnVDg3S1U0WHJrOURhcDRfYXdBcDQt?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://gwaramedia.com/en/ukraine-attacks-one-of-russias-largest-oil-refineries-with-support-from-russian-resistance-movement/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:47Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-04T14:22:47Z",
+        "httpStatus": 200,
+        "error": "article_text_not_established",
+        "contentType": "text/html",
+        "truncated": true,
+        "finalUrl": "https://gwaramedia.com/en/ukraine-attacks-one-of-russias-largest-oil-refineries-with-support-from-russian-resistance-movement/"
+      },
+      "id": "d81f1340e54a4b2363b9"
+    },
+    {
+      "publisher": "Kyiv Post",
+      "publishedAt": "2026-12-03T14:41:20Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xdnAtZEhYdUxFMXFnMjFYSEhkYWNFS1RhTWdUTjVJRjZBMTVLRmpYRHFnVFR1LWNfZ3o5ZG1yajNtS2M1NENQTDBTTQ?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.kyivpost.com/post/91932",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:49Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:49Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.kyivpost.com/post/91932"
+      },
+      "id": "ae2f09adf2cbd06fb0af"
+    },
+    {
+      "publisher": "UNITED24 Media",
+      "publishedAt": "2026-12-03T14:32:07Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMjBOR0kwR1BVa2FPRW5OYTU0N0h4YnlWRFZhNE1NTWdheXFxZ2YzZERVM0RZRGRXQklocTZreWFIQjFtNFowbGdWREduSXBiS0tzS1RKX2UzWVI1MTZWRGhiUFJWQVdlRWtxQU1iUzJjVXphZlF3MjZCX3RJQUItZlNhR3VkQ2czRW8zUHI2R05kbGo1ZjdlQmRKS2l4RTVmZFphVWNrck1SY3RzUEYwaklvZi11UWlhUmFNQlNyM0NzdTRZUlZXSllXdVBWU3VlMFcxd2NUcDZtZ1R6V25TckJ2VGNkZw?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://united24media.com/war-in-ukraine/ukraine-and-russian-resistance-strike-one-of-russias-largest-oil-refineries-over-1000-km-from-front-line-24931",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:50Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:50Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://united24media.com/war-in-ukraine/ukraine-and-russian-resistance-strike-one-of-russias-largest-oil-refineries-over-1000-km-from-front-line-24931"
+      },
+      "id": "7fbaa482b9ef2540d872"
+    },
+    {
+      "publisher": "Internazionale",
+      "publishedAt": "2026-12-03T14:28:25Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2dQd2dMa01ValN1Y0tEZjZ3YU10QmdUNFk1SUF4XzBVcGg2bkJtM2FQcXpueVlaOUVSYXRwTHUxdlNWOXhoT1Jad3JwcUM5Q1JuVUFlcjBhSHd2VW05T2E0WlhlbDhQZGFhWGY0bFRHQVpiMm5xcFhVMElfeTVzM1FBbnBZeU1wajVZRDBrOHdpb0QySGc2clExRzh5TXdjRENjVDF6dXMyY3ZCbHFyRnp3QTJYTFladDRXaU1tX2E?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/russian-motorists-wait-in-line-as-gasoline-shortages-return",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:52Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-04T14:22:52Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/russian-motorists-wait-in-line-as-gasoline-shortages-return"
+      },
+      "id": "c98018645e673645d610"
+    },
+    {
+      "publisher": "Latest news from Azerbaijan",
+      "publishedAt": "2026-12-03T14:18:05Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUZwRl96bWszT2VBSkF5ME5RZ1c0SnZSLUFjNkV1OEJfY05CVGxTTnhVaWlyUnBpVFBNeUx2UzFWX2NRbjhYeFdOMFlXbmt3Qm5lcE15ajdCYnI4LTRlT1pleld3ZEdpNlpXWEN1ZkN1YU9pSVFjWW5EODlpU2ZQbzFWNklVMGRPLVJzc1k1LXBVWXdJQ0M2R2VMMA?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://news.az/news/ukraine-war-latest-russian-attack-hits-kyiv-shopping-mall-kills-at-least-4",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:53Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-03T06:20:53Z",
+        "checkedAt": "2026-12-04T14:22:53Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "df822a2fb8ad4019c4a4"
+      "id": "58b778580f95812fb777"
     },
     {
-      "publisher": "From-UA",
-      "publishedAt": "2026-12-02T22:01:09Z",
+      "publisher": "Today.ua",
+      "publishedAt": "2026-12-03T14:12:00Z",
       "publishedOnMoscow": "2026-12-03",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVNFMVZzT2NKYTZrbjFWTlBtdldNUFNnSG5UcDFMak5lVnpySFQ2dGZYUDBrMTN0MnU5NE14M1p6czVXOEtWZDJNMUExMWtYLTdxQmtlTmwyQUpGei1DRFJjd2l5SDdKMXlKRFR4eENncHd2bWZDZVlQU1JZd2pWcVZ0NVFGVHhtMUFuQ0EyVGFEVXN0RS1WVTh1X3RwbkluMTBJdWdnTE42aXYwRlBncjVFUlpsTmFNcWVGMU44dXpXMEhvcFFLX3NpWUdwWDFGclHSAdcBQVVfeXFMTXNteHVlN2pBdEE1VWkwZXhNeEg2MThYc01fLVFXRUVvLWZfMG9zdGZpUTdoWTgxSjYyalJ1VXo2R3EtZTJHRnBhVlJYdkpSMUViTmJTYjhTckZYRFc0TnB3Q01KQ3VYQU9ucG1YWjRVNG5jeVhDaFhtMUtkaHJGSlhianYzTUFxd3R6NXA5ckd4TkoxMFRrempWX2JTdThFTTQxbzlnZUpDb1FRNXFwZ1NVVUFsZHhia3k5bDVJQkR1c1hqT1RVUHJfc1NsbEQ4ZWlEMzNZSFk?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVVPZWxsUmdqZGV6T3EzTzRTWVplX1NPelhIbElEMFNXeHdocm03WkpKbEJMRFF0WmpfYTBsRTNIMDViY05UZ0xVVWg3NUtKWGllR0xnamZaelFIVE1ocGJLMmpHT2prRU8tckFpR0NPX2RzRE85TXZNRVlySzV0WmhDNE5uYU1NSVBHTk14SlhqZ2ZWdDNCaF9EVEJ4cUhBTHFmZE81TktrbE5QMXdwSERLTWpNU053Tk5QYVVmV1JBSGFQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://from-ua.org/news/709239-edinstvennyi-deistvuiushhii-npz-rostovskoi-oblasti-gorit-uze-piatye-sutki-posle-ataki-bespilotnikov.html",
+      "url": "https://today.ua/ru/495974-udar-u-til-na-16-miljoniv-tonn-zsu-ta-partizani-paralizuvali-robotu-odnogo-z-najbilshih-npz-rosiyi/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-03T06:20:54Z",
+        "checkedAt": "2026-12-04T14:22:54Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-03T06:20:54Z",
+        "checkedAt": "2026-12-04T14:22:54Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://from-ua.org/news/709239-edinstvennyi-deistvuiushhii-npz-rostovskoi-oblasti-gorit-uze-piatye-sutki-posle-ataki-bespilotnikov.html"
+        "finalUrl": "https://today.ua/ru/495974-udar-u-til-na-16-miljoniv-tonn-zsu-ta-partizani-paralizuvali-robotu-odnogo-z-najbilshih-npz-rosiyi/"
       },
-      "id": "3f97cfb355fad1affc13"
+      "id": "2250dd8cb293d30abcd2"
+    },
+    {
+      "publisher": "https://incidentia.ru/",
+      "publishedAt": "2026-12-03T13:46:48Z",
+      "publishedOnMoscow": "2026-12-03",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VY2FvYlJIS3doZmxvSWtDTlBQRFFQYXhMOHlscm1iMndIRnJlRkdLdmVHcmw5RG9Jd2JZNW82T0FRRmNwaVN1aXhjS2RXQWRwWU9aTGJnTFdmUElrVWRxWWN6QnhnQzZwS3V6TV94T0hzMm90SFE?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://incidentia.ru/news/na-azs-rossii-vveli-limity-na-2026-12-03",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-04T14:22:56Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-04T14:22:56Z",
+        "httpStatus": 503,
+        "error": "http_error"
+      },
+      "id": "47cf5be3d250d374769f"
     }
   ],
   "limitations": [
