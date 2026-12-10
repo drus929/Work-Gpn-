@@ -7,491 +7,491 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-09T20:00:27Z",
-  "finishedAt": "2026-12-09T20:00:47Z",
+  "lastAttemptAt": "2026-12-10T21:59:33Z",
+  "finishedAt": "2026-12-10T22:00:03Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-09T20:00:47Z",
+    "finishedAt": "2026-12-10T22:00:03Z",
     "window": {
-      "from": "2026-12-07T20:00:27Z",
-      "to": "2026-12-09T20:00:27Z",
-      "fromMoscow": "2026-12-07 23:00",
-      "toMoscow": "2026-12-09 23:00"
+      "from": "2026-12-08T21:59:33Z",
+      "to": "2026-12-10T21:59:33Z",
+      "fromMoscow": "2026-12-09 00:59",
+      "toMoscow": "2026-12-11 00:59"
     },
     "counts": {
-      "discovered": 99,
-      "eligible": 76,
-      "excluded": 23,
+      "discovered": 108,
+      "eligible": 108,
+      "excluded": 0,
       "checked": 16,
-      "available": 14,
+      "available": 13,
       "unresolved": 0,
-      "omittedByLimit": 60
+      "omittedByLimit": 92
     }
   },
   "window": {
-    "from": "2026-12-07T20:00:27Z",
-    "to": "2026-12-09T20:00:27Z",
-    "fromMoscow": "2026-12-07 23:00",
-    "toMoscow": "2026-12-09 23:00"
+    "from": "2026-12-08T21:59:33Z",
+    "to": "2026-12-10T21:59:33Z",
+    "fromMoscow": "2026-12-09 00:59",
+    "toMoscow": "2026-12-11 00:59"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-07+before%3A2026-12-10&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-09T20:00:27Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-09+before%3A2026-12-12&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-10T21:59:33Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 50,
+      "count": 48,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-07+before%3A2026-12-10&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-09T20:00:27Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-09+before%3A2026-12-12&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-10T21:59:33Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 49,
+      "count": 60,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 99,
-    "eligible": 76,
-    "excluded": 23,
+    "discovered": 108,
+    "eligible": 108,
+    "excluded": 0,
     "checked": 16,
-    "available": 14,
+    "available": 13,
     "unresolved": 0,
-    "omittedByLimit": 60
+    "omittedByLimit": 92
   },
   "items": [
     {
-      "publisher": "DW.com",
-      "publishedAt": "2026-12-09T18:09:02Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "IntelliNews",
+      "publishedAt": "2026-12-10T21:04:19Z",
+      "publishedOnMoscow": "2026-12-11",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlZxdnY3WkM1eVdTYVpoZkR2TVlGX2llUmtCa3JjampIaVhVbEVZSW1kOXhDRkFCN05CeEJvaHY3RHVuOGIxcGJyZWN6VHA1dUx6NW5YVks3QTJDUmpjME5SUmpJTm03U1NxblBWQTliY2xSNkhLWGRUQ1dDTUMtemY1di1TSWdrN3hRRE5mTTlPUVlaaUduUHNjZWhIS2xqRXdj0gGjAUFVX3lxTE5QVHZLUXhDQjd0bEtfd183Q1JfcnJjWWZzODh5Wm81WlpQbXZ0TmZhblUwSHNvUU9uaUZrZmo1V0pyQlJlOUtqY2dydkhPUFR3QjJsMWZKcEs4MTNEd0poZEVkS1BZMXdvZHlZUXVUM2RsUTYwNlJfb3BrWnBnMFgxTktIZi1TOURKbXQ4NzQ1WDdUdThua1J3VXQtTUR6dG9pNnc?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.dw.com/ru/glava-rostovskoj-oblasti-mnogocislennye-zertvy-pri-atake-na-taganrog/a-80182444",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:28Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:28Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dw.com/ru/glava-rostovskoj-oblasti-mnogocislennye-zertvy-pri-atake-na-taganrog/a-80182444"
-      },
-      "id": "f874c9c5fe0cff9baaf2"
-    },
-    {
-      "publisher": "The Kyiv Independent",
-      "publishedAt": "2026-12-09T17:19:44Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVlTaVptbDIxTFN6LTNPWkpwQVBaeFhlTmVrZlItcnp0b0FveEozOHBsNnZQSTZOZTd0WGpZSlBVc25vbXNKdURqT3ZQR1ZlQS1lc09pVFpxMFM1MGZUQVRUUDQ1QjRTMW1SMHdELUhWYlFYcFdJX2VraE4tbmxwUjUzMkNjOG1QZDN0RkdMYTJHUQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDNHbU0xQXlHcUx3d2pONHJlMm82RWRJSThlNXJDVk9NaThfdTFqNndEOW9ETHNTWU9RX0R6TEtVNmZvSDR0dS1YdlVRbkViYXR2VGxOS2xVSEFfRkpGQmRqcGdkY3F0NUlnbGFTdzV0Z204VXFBT2FNZFRCTkdLR05Fc2k2NGc1WElhVnhmOUdTVWZxTXdEcmhONXRJcjJ4eENDSU9wOWZBWno2T09JTzluUWo?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/",
+      "url": "https://www.intellinews.com/ukraine-has-most-of-russias-big-cities-in-range-as-it-hunts-moscows-missile-factories/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:30Z",
+        "checkedAt": "2026-12-10T21:59:35Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:30Z",
+        "checkedAt": "2026-12-10T21:59:35Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://kyivindependent.com/large-fire-reported-following-ukrainian-strike-on-oil-depot/"
+        "truncated": true,
+        "finalUrl": "https://www.intellinews.com/ukraine-has-most-of-russias-big-cities-in-range-as-it-hunts-moscows-missile-factories/"
       },
-      "id": "c2290dfff844671fe857"
+      "id": "2c92645455eda0738ff8"
     },
     {
-      "publisher": "Kyiv Post",
-      "publishedAt": "2026-12-09T16:12:36Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "Wisevoter",
+      "publishedAt": "2026-12-10T20:12:00Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMaV9TU09QV0x3Rk5tQjdXVmxxUXgyMW5WRkZUNWt0M2JNbHhZa3pQbm52cnR3X0NfNjV3NFQ2SFVRMkF6VVZyTmo5Zw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZEM2NGZ5YVZoQ0hXb0VfT213WHJSak96SDYxdXZzMjdmTFdGYUs3WGFvOENBVzJQSHdPSkV5ZDA5T1FWQ2pRSXNsS0RkWWx1OWV3aXV5Wk5ERjJWdVh4Ti1PQlBVcHh5S0U1UXJaMy1ZYVVORGtXNzFCRHJYeGd6YUVodGc?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.kyivpost.com/post/92509",
+      "url": "https://wisevoter.com/world/2026/12/10/nayara-energy-refined-fuel-russia-kpler",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:31Z",
+        "checkedAt": "2026-12-10T21:59:37Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:31Z",
+        "checkedAt": "2026-12-10T21:59:37Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.kyivpost.com/post/92509"
+        "finalUrl": "https://wisevoter.com/world/2026/12/10/nayara-energy-refined-fuel-russia-kpler"
       },
-      "id": "fd7a066d961028bfe8bf"
+      "id": "5e495fb631b43e88a809"
     },
     {
-      "publisher": "The New Voice of Ukraine",
-      "publishedAt": "2026-12-09T14:55:00Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "Newswav",
+      "publishedAt": "2026-12-10T20:11:18Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ0ZCRTlkemJaUWZCR0VsX3JieUJCanc4ZmRHeW1qZXhSUExPT1pjakNpajF4SHdrUDFSTG9mTjdZQWx3OTR6MjBzQ21CeUpjSDJtVUlvQVgzVVdMNVdvRzJHaWlUZDBXNVBsZXBkNXdDMkZVQ3M5cXBsd0hWRGxFLUhYckR3Wkk0dUtJOFIxb3VfNHVMSlZwaVNrZ1ZEUdIBmgFBVV95cUxNNWVJZU9DOFRYeHZ4empoSEpIbkJaWUEzTXpoUVVnM2lwRzJwNE5yVVJSTjJKRHVBZXVDWUxadUhpWUl4dFFFSVc2ZEpXckdXMzZ5Ynp6YVZCX3dYMk1SS3czMmZvV1VHT2hJSHNLY21za0dNSVNUbC1FSm82ekxlSFJDUlhsNGRKb0FEVTBicm0yTjU5Q0NsSC1n?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYi1FSkxkT2ZWN2RYS2FHQjR6c0x4QVBzQXQ5R2Q3TlFoRHd0SmotOUdtc2V2NFVMRmVMdks5eEhJdFJkV2VFM1BDUlBSVkxFS0wzeE1IcllqUFgtSEhRbjdpQ0czRHZYOGtqS2d5OEtxNm1HaVptZmRhb3ViRkM4M21vRlQzNUlHNlg1LW16dkkxN2JjYno2ZFkzX0pXM3BjVk4zSGVuUVE0aDQ1Wm40NEt3Q3VqUQ?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://english.nv.ua/nation/missile-strike-hits-russia-s-atlant-aero-defense-plant-50666600.html",
+      "url": "https://newswav.com/article/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-A2612_KojvuN",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:32Z",
+        "checkedAt": "2026-12-10T21:59:38Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:32Z",
+        "checkedAt": "2026-12-10T21:59:38Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://english.nv.ua/nation/missile-strike-hits-russia-s-atlant-aero-defense-plant-50666600.html"
+        "finalUrl": "https://newswav.com/article/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-A2612_KojvuN"
       },
-      "id": "8ef23c14376724ec5641"
+      "id": "4722fbf32fad2ca0ed59"
     },
     {
-      "publisher": "EnergyNow.com",
-      "publishedAt": "2026-12-09T13:37:01Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "National Security Journal",
+      "publishedAt": "2026-12-10T17:45:02Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnZGRWM0Yi1HUTl4dnBaVEpQYy1YQlY2SEViR3RwNE5qdjBoXzQ2RDBuX25CeFpqcXBSQk1TTjFZZFpxaXNnb2x2SjJSajZmZVU0SHpkSEJvdUdTSTROczAyTUVvcml6Uk9CZnBnc0pNLW5iajFLRnpraEt1ZUNFQzlYSUxwb0RiSlkyRFVleWw3VUFlZ0k1ZGVmMA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU0lkcXlIQ1JaeHRjTnFWNENZMVBvZ1ZXOGNVNzhFbTBYdjJtWl9UbzA0U3lpUFVpcml5N3gycVNvcFV3eWJGY194ZzNKM21uRG5pZEhGcUhBdllDWW5VaW9wUF9xWTNub1lkRS04OHFLbGRyNGpuaFlYM1puTFJRMk10aWNnUzd5YTloUlh3bHhRbG5XNkVIcUJyYU9DN2lTNHpUVjZ4bDJXZzAwNy1lRi1QQ3VxdVZ3UndnNWpka0tTTDRmOVJrbDl5R18yc0ozLXpucUFrN2dEMFNEcGY4MEl3YThNREU0U2tBSGtkakhfd28?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://energynow.com/2026/09/trumps-ukraine-energy-truce-wont-fix-global-diesel-crunch-bousso/",
+      "url": "https://nationalsecurityjournal.org/putin-just-got-handed-a-warning-at-the-pump-rosneft-is-capping-gas-sales-at-30-liters-in-russian-cities-as-fuel-lines-return/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:33Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-09T20:00:33Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "27befa00a2d61024c6c7"
-    },
-    {
-      "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-09T13:30:24Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXRUQngtbVphTm9PS2pPQ3NxTkhtX29Qa0xOclhjaXViMVFwV1Y0aHlMNzk3M0VlcEdLalAxdDlUUlZ4ZjUyVlNJNmo5cm8wRUVHaFZRdXllN0xuM2xoQ2ZRdTE3RURVakM3OTBpM0QyRFdyRHA5X3A4QWYxcUVmMTVLSDg0RTQ4WXRTbTN4T3RZWl9Ta3dDenYxckVEU1o5Z3dUNUpObFZDaGZISmpjaQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7232919/v-krasnodarskom-krae-potushili-pogar-na-predpriyatii-posle-udara-bpla.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:34Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-09T20:00:34Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "c37edcc87cab28c8f3f6"
-    },
-    {
-      "publisher": "RBC-Ukraine",
-      "publishedAt": "2026-12-09T13:00:27Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1BWakZIZ1F6dHpXZnBDRVAwYVEwRXpSY2JFRzRMRXVhNVJfWGwxUV9DNzJnOG13b24xank5UEtOX0pPRldmQlg1WFh6alh5TWdlNEQ1eG8wX24ybFV6SmZvanprclV0d2ZBWDVTbnozeEh2VEpobEoyTHpjMXBjWGw5aWRHQ2tONUpmd2xjV1BRRDZL?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://newsukraine.rbc.ua/news/key-drone-factory-in-russia-s-taganrog-may-1796820731.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:36Z",
+        "checkedAt": "2026-12-10T21:59:40Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:36Z",
+        "checkedAt": "2026-12-10T21:59:40Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://newsukraine.rbc.ua/news/key-drone-factory-in-russia-s-taganrog-may-1796820731.html"
+        "finalUrl": "https://nationalsecurityjournal.org/putin-just-got-handed-a-warning-at-the-pump-rosneft-is-capping-gas-sales-at-30-liters-in-russian-cities-as-fuel-lines-return/"
       },
-      "id": "7f9cf83b2800f0b45f89"
-    },
-    {
-      "publisher": "РБК-Україна",
-      "publishedAt": "2026-12-09T12:31:15Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTERRUEFOc3J1NHhzcFVNaVc1Mjd6eVVNZ3d3ZUxVb1p1OENnY2ZaWHNVQ29GM1N0ZkhHaHZ0UmR0ZWlBcThjNEJ0N3ZGTllqQzNRazQ0ZHVFQVprRG5MaTAxMnFRcGprNlVTTW9JOUpmbUMwaElqSDJQc2h2X09KNUd6Z2J3VEkwTGpJdHZR0gGTAUFVX3lxTFBGRGxtOENiNDFtOEktbDFZYzNCV1JZQWZtdnV3NHQ5NVROdkh1dTJ1UUc3UTNSMUF5WUJJNjRYcUgwdDg4RXhEaWpnWmNhdDdQNm5kRkVVd1YyTFhtYjl0d2tBSlJuODJ1c2hqdVFIbDdXeHJ4OHJUb0NyWTBpaW52TTYyZWJHektsaXJONG1jb2w0TQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.rbc.ua/ukr/news/taganrozi-raketi-mogli-priletiti-zavod-de-1796819475.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:37Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:37Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.rbc.ua/ukr/news/taganrozi-raketi-mogli-priletiti-zavod-de-1796819475.html"
-      },
-      "id": "7a77da527b0e077ed3ed"
-    },
-    {
-      "publisher": "The New Voice of Ukraine",
-      "publishedAt": "2026-12-09T11:49:00Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaUNWV1Z6ekQ1dHpiaXc4eWZwZWFUcjlKakFyWUl6MjJ3eGF6cXQ4RkgzcTV5OWhjZXNVWk9uMVZkS2ZFWmhIYmNCeHJiVXVrYXVYbllCWW1IR1NOSmJqM2VMMnBIRVc3d3Y5aC1OUWl6amNnM1BKS2FVNF9PX3N3WXFjY3lIR3hGem9nb21pR0E4d3dReEw2dUpIUnZRWkU1cVNIeS1EMEQzUGgtMkZTYnZBODjSAbABQVVfeXFMTkRZS2dRWENsYnlpY001dzcxNGl1bU81UmFDNjBlZ2QzY2M2WXZGOE5MWEtjdkNwamFDTG9idlpyLUx6b2dYMThONXBYZWV4SDA4SnpyVEFhYThKYm83TlU0TVZTN0dReUZDUDZrR1pkcDl4SVcwSzUwS2ZQVTNqWGYteUY4NjJzcmlFTTdaaTYyRGhaU1Z6bTVRemtUcWpkNkJucGx6WHVOckVRam1sS2E?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://english.nv.ua/nation/sbu-confirms-strike-on-rosneft-site-in-russia-s-kuban-after-blasts-fire-50666534.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:38Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:38Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://english.nv.ua/nation/sbu-confirms-strike-on-rosneft-site-in-russia-s-kuban-after-blasts-fire-50666534.html"
-      },
-      "id": "3207335a37f73c8661f0"
-    },
-    {
-      "publisher": "RBC-Ukraine",
-      "publishedAt": "2026-12-09T11:30:51Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUURQUWZGcEdFY0RtVUF5T3VKejkyTC15aDdFOURKUVR5S0M0MmU4QmwxaGowVHFBdW9LeEZhal9ocTQ5bV94X3d5WFFacXkzcVlVNVkzbFNqV3pKeFVVSXFja0F6ei1qMG5QTjVxNThQU3haVjhCclpWc2xDM1RCZDdzNGd2eDdGaHNxNkd6RUs4aERoc1E?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://newsukraine.rbc.ua/news/ukraine-s-sbu-strikes-key-russian-oil-depot-1796815851.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:39Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:39Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://newsukraine.rbc.ua/news/ukraine-s-sbu-strikes-key-russian-oil-depot-1796815851.html"
-      },
-      "id": "4fd2d175add4c7d1635b"
-    },
-    {
-      "publisher": "Слово и Дело",
-      "publishedAt": "2026-12-09T11:27:52Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEJHQ0hsdTBBRlBRTDR0VFBGWlNnVUx1REhwbmtNTW5QNHBCLUdWSmdQbHhrOFBsMUI0RXZFa0oyV0N3TGxRaFZFYnJ2VFBoRE0xWHR0QTg1UGxUR2djYjV2X3FpY2lnZDYtYlFJTUdybUxQZ19KMGpOT3FhbkNObHk4enNNbWxJTy1obW82OXRDNGZwSUZ3Sm1QcUdtS3YwUVZxRmFKWkNVNFBNdVc4eDhRdVMyejZIYldVdF85b9IBxAFBVV95cUxQbVZQRU45a3lkd2poZWFWcldjU3o0UGNFLW5tZWEtMXozRWItOVgxa3BzNFREM3g1VzFod3BjQ2IySUVya3RnT1NXTldWVi1IUDhnandsUjJFNWpnWW9rSVZJR1lGclB1QUhLU3pzTVkybndPY0UtWWFqS0VVMWtqb2pMS3ZGdzUwNmZIOGdNbXhVU1hnZXRUSjRLOU9uUVIydkNETEpBZVJ4bUxYX0VKVjZiMHZEcnpKQUpRdDBpT1o4UGxE?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ru.slovoidilo.ua/2026/12/09/novost/bezopasnost/sbu-podtverdila-porazhenie-neftebazy-rosnefti-krasnodarskom-krae-rf",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:40Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:40Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ru.slovoidilo.ua/2026/12/09/novost/bezopasnost/sbu-podtverdila-porazhenie-neftebazy-rosnefti-krasnodarskom-krae-rf"
-      },
-      "id": "436f039cbf9375b5af24"
+      "id": "792d8b996da1124e1b5f"
     },
     {
       "publisher": "Головне в Україні",
-      "publishedAt": "2026-12-09T11:05:00Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publishedAt": "2026-12-10T17:41:00Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYklPN2JKbnREdjRFYUg4QVFSNWEtR3dYSHg2WGxtWkN6LXhDcEpRWmE5SHBPSEdid2RYOGVOd3ZhRHRxZkJfZmkyQnlMallHMEZLUUtxRU5LMmRsYWxHcHExS0JiZjYwNjBINkFTb3RzVzNsRHdOY09pbjNadS1lVDdEUWcwTWowT2IwTnZYdkVVNTlSUWIzUHRBYS1FZ0xOOVN2V1N0eUNGd1BwdndveGVBNklzakJDSEwzOGF4MWlrTS01Z2hvOG41Tk7SAdIBQVVfeXFMUG1oU3BqZHFhMzZmVVMxakozQXdIR1RBMTUyWUlmSDdRT1Vaa1publVCd2g2cmRMUDNUOTl5cDhOUTBJM0JpS3lBejhfcjN5eEFGNW02UTh5MHM1QkR1dzJuUVlxRnNzcGtZUDRib000Z0k3WTZNVEp3Q2dFOXBhUmRndnlHWnJHaGJtbGdMU2JTd0psZ2s2ck9xM29XVDU2eVBjdzNiT2RTVEdUT0NiMXkyM3dfOVVlYnhmaXp6dnVSOTF5eVItb3JtcS1hRjhFV3NB?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://glavnoe.in.ua/en/news-en/ukraines-sbu-confirms-strike-on-rosneft-oil-depot-in-russias-krasnodar-region-sparking-massive-fire",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:41Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:41Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://glavnoe.in.ua/en/news-en/ukraines-sbu-confirms-strike-on-rosneft-oil-depot-in-russias-krasnodar-region-sparking-massive-fire"
-      },
-      "id": "a79dafb2c05ba958f953"
-    },
-    {
-      "publisher": "Главред",
-      "publishedAt": "2026-12-09T10:47:06Z",
-      "publishedOnMoscow": "2026-12-09",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRERfZjRGdUc1ekVxRE9rSWdfQUJEYThVZ1JKblRseXdvYUhMVGstcW5lVXZjNmxfUmJnR0tpNkk5T0FxSFBlOUVTU2V2UG40ZzREY29iYjZBankzaFVUX29qRWpBa183bHBMLVp6bF9DU1RYMzg1Znlmc2hWaDhfeVhiVTNtVmlyQ2Vnci1JVG1wbS1CUnFrVFhxQnlaNU81WGxpc1FfSVVPNXVfOEp1dXU3QU9jTnI20gG4AUFVX3lxTE1ERF9mNEZ1RzV6RXFET2tJZ19BQkRhOFVnUkpuVGx5d29hSExUay1xbmVVdmM2bF9SYmdHS2k2STlPQXFIUGU5RVNTZXZQbjRnNERjb2JiNkFqeTNoVVRfb2pFakFrXzdscEwtWnpsX0NTVFgzODVmeWZzaFZoOF95WGJVM21WaXJDZWdyLUlUbXBtLUJScWtUWHFCeVo1TzVYbGlzUV9JVU81dV84SnV1dTdBT2NOcjY?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZF9pRktRMlhIOFlpNnN0T0REYVhuSnVkdl9TZ3EwZnN2NXJseElneXItSUlZS2lXanhvZ0YxbkRfRzRCZWJvQURqOGd1dGtRMVdwLTB1Sm5FbWExZUdsWjcwOUN4U3NHV3M2UTB6UUtwUGNOMFBjUVk0X19mUW1IMXdLY1hmUElwTHhDRUxYZGhRS2FNc0VFTUJ1cGpkM3ZCdkRXRVJzaXFHS0nSAasBQVVfeXFMUGRfaUZLUTJYSDhZaTZzdE9ERGFYbkp1ZHZfU2dxMGZzdjVybHhJZ3lyLUlJWUtpV2p4b2dGMW5EX0c0QmVib0FEajhndXRrUTFXcC0wdUpuRW1hMWVHbFo3MDlDeFNzR1dzNlEwelFLcFBjTjBQY1FZNF9fZlFtSDF3S2NYZlBJcEx4Q0VMWGRoUUthTXNFRU1CdXBqZDN2QnZEV0VSc2lxR0tJ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://glavred.info/world/amp-vzryvy-i-masshtabnyy-pozhar-sbu-porazila-vazhnuyu-neftebazu-rf-na-kubani-10819478.html",
+      "url": "https://glavnoe.in.ua/ru/novosti/putyn-pryznal-defyczyt-toplyva-v-rossyy-posle-ukraynskyh-udarov-po-npz/amp",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:42Z",
+        "checkedAt": "2026-12-10T21:59:41Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:42Z",
+        "checkedAt": "2026-12-10T21:59:41Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://glavred.info/world/amp-vzryvy-i-masshtabnyy-pozhar-sbu-porazila-vazhnuyu-neftebazu-rf-na-kubani-10819478.html"
+        "finalUrl": "https://glavnoe.in.ua/ru/novosti/putyn-pryznal-defyczyt-toplyva-v-rossyy-posle-ukraynskyh-udarov-po-npz/amp"
       },
-      "id": "bd8ba5ecc494769398ef"
+      "id": "4ce890b0ddb339e3df68"
+    },
+    {
+      "publisher": "EnergyNow.com",
+      "publishedAt": "2026-12-10T17:34:58Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXV6VTJNdEs5VjRYSXFQalFFM21jYjZ1VWdINDJiV080NF83UWs5eVB0X2RjWm1DNjVha0ZVZXoxRlFHMTkyZnVPYkc4OFNxMTdQcUVqTjJWLTBJSWI5VUlHMUFtS1NLMmlKa2o0RDhRMTV4RlNhcVIzbVJuR3dLVGQ3ZkZXejdVVkoxLTFmTFk0Ry0xTk5mbGNiQ0Y0UlA1Wlp0UnMtbw?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://energynow.com/2026/03/valero-shuts-texas-refinery-after-explosion-rocks-diesel-unit-sources-say/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:42Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-10T21:59:42Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "e12bb5e5f14bb323481d"
     },
     {
       "publisher": "UA.NEWS",
-      "publishedAt": "2026-12-09T10:12:54Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publishedAt": "2026-12-10T17:34:13Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZm1hWTFhWVZxWFBCbkU0bGw0UDF6SHF5YUF3VmJmNHJRZmJERUI2LVlPSkUyMEk2cEF6NFlDMEVxMzNYTDROUDNfYkx3bTRTUm8ybFBmTnFyU0RGN3VJMGZSdjZSM0s4bFBOeGJ5ZWhVNnpKQzdobWZHNVgxbDJLc2RLQzZ0b2tkNFZSQkloRWRmWjhtTlBYd3EyejlJWklEMk9VQXdaX1M0WTlGaDlB?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTDF0cjBaMVRVQmh1MmZWRURKeEhFY3F0UUlyek1aVXFpdnU5NXBVczBtVzdFRVVLb2FNLXNfYllCaHdGY1JaQTI5Nnl3MU5IcHdfQ19KRU0xZUc2MjBXUGdKUEtEdlRUTzFWd04tbnlYVUxydTlxX0FFVU1YN3B3TjRpSnlEaWl5dXcwNFBac3o3OVdKdmpxQnVsSnBHaF9ZeXVyOHBLVQ?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://ua.news/en/war-vs-rf/u-krasnodarskomu-krayi-rf-prodovzhuie-goriti-naftobaza-dinska-pislia-ataki-droniv",
+      "url": "https://ua.news/en/war-vs-rf/u-rosiyi-fiksuiut-pereboyi-z-postachanniam-palnogo-maizhe-v-usikh-regionakh",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:44Z",
+        "checkedAt": "2026-12-10T21:59:44Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:44Z",
+        "checkedAt": "2026-12-10T21:59:44Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://ua.news/en/war-vs-rf/u-krasnodarskomu-krayi-rf-prodovzhuie-goriti-naftobaza-dinska-pislia-ataki-droniv"
+        "finalUrl": "https://ua.news/en/war-vs-rf/u-rosiyi-fiksuiut-pereboyi-z-postachanniam-palnogo-maizhe-v-usikh-regionakh"
       },
-      "id": "d997de0ca562ee31cb10"
+      "id": "6dcd1aa6c452f7f9b19c"
     },
     {
-      "publisher": "DW.com",
-      "publishedAt": "2026-12-09T09:29:00Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "NV",
+      "publishedAt": "2026-12-10T17:32:00Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTN2OEVDd003bDEyaUd2X3FuZGRnOE03NkV4bkl2XzVHczNUeHkzSzlsMERGUXFNZXNydDRldmp3Z2VLNjRfaEFCYTBiWVdOcUFSN1pZcmMxcHI5TzRDWkVPRUh2RTVRbXNrNkt2NThxdFdPUDY3dlJTNHNDcXRlb3I0ZXJJVE5JZk5uZFk5V2Q?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjU5Y3REdjFZR0dab2RDaDBxZFNDS2ZIdUoybHhzOXE4X0kzMDVUMXJNcHJmN2J4QXFHWk9NV2pzUlZQTGFRRDU5X2FWVjNxRm5iX0dYOVhXaFNlODVraW5fY0xDMlBNY01kMUJOYVVFbk4wa1Z2UWRmNjJWdkxRRGpuMUI0Q1RkU3JPMVgtMGhvMUdDYV9CT1MxSEE3S1MzRzFzN2RhcWROY2xyMWRvWjFxTHlIOGlMRHNuVkRnMHZpajV5aVpJ0gG3AUFVX3lxTE5VNEMtdDNhZlBpc3g2UDVYS25PdkVONDBLanBOQkJldzdhYl9HOUViQWlpem1RYVpGMFdCZnlpbUtZcVhIWk5XMTU1c1lGQzVuZERPQ05GWXNXWDJ1Rm9pbHJkaTFaYXdseGpENEdwYk1KaU1aUTIyMld4aDNhRDV4U1N4MkVfODRyUmEydlhWMDUyZUJwdFNraVA3TzNteTRiUktMTVY5aXJRV1lGLWx1a0NlLXFDZw?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dw.com/ru/ataki-vsu-na-npz-v-rossii-celi-udarov-i-ih-posledstvia/g-77214971",
+      "url": "https://nv.ua/world/countries/ataki-ukrainskih-dronov-po-npz-rossii-istoricheskiy-minimum-pererabotki-nefti-v-2026-50666751.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:45Z",
+        "checkedAt": "2026-12-10T21:59:45Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-09T20:00:45Z",
+        "status": "blocked",
+        "checkedAt": "2026-12-10T21:59:45Z",
         "httpStatus": 200,
-        "error": null,
+        "error": "paywall",
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.dw.com/ru/ataki-vsu-na-npz-v-rossii-celi-udarov-i-ih-posledstvia/g-77214971"
+        "finalUrl": "https://nv.ua/world/countries/ataki-ukrainskih-dronov-po-npz-rossii-istoricheskiy-minimum-pererabotki-nefti-v-2026-50666751.html"
       },
-      "id": "1ec74f521a14adcf05f0"
+      "id": "81539ba9b15f3fd20d4f"
     },
     {
-      "publisher": "Русская служба The Moscow Times",
-      "publishedAt": "2026-12-09T07:54:23Z",
-      "publishedOnMoscow": "2026-12-09",
+      "publisher": "Мой Бийск",
+      "publishedAt": "2026-12-10T16:52:11Z",
+      "publishedOnMoscow": "2026-12-10",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQzBLanB6U0NDNUp5NUhIZHI3SDFXdElicTR5VzQ0Ry1SM2tSQV9kTHhYbnRGOGVEZWpBUF91aUxpSmtfRTR6Rk80dHVXSEo2S19mY3huRlF6a3I3ekpCUHJoOEYtU2phd3lucnVLQW0tNW5LYTFjWHY5T0dVTjhaa0Fpa0txRE04dDlaSi1IV0hFNmFyMEFhSG5DaDdiUW54dUFKSnA1Zkh5OE9uMVVzN0FHc3RtcWtqSU1hRV9IVVl6SEM0OEpweg?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2ZCSElIRTlxeDNiX1o2c0o1amw2djA0VklXRGdkTGlsTlRFZGFZV2tyQTJjb2J3VWowY0hPQ2RZbmJjRktMV2ZJamc3NTIyTHpXNkV4UWpsQUZid3k0MnlDRzM4Y25GM3EwNVdndUNEN1BDX0hGLUlQRU94MFk1bHdBbDBNMFduand6NW1RUE9RbmJDZ21HVkN5UnRCZ1RTNS1oYlU5aGE4S2xTVEpIUjVjR3VoUVkw?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://ru.themoscowtimes.com/2026/12/09/vlasti-prigotovilis-uvelichit-zakupku-benzina-za-rubezhom-posle-ostanovki-pochti-a813922",
+      "url": "https://mybiysk.ru/culture/nijegorodskaia-oblast-stala-tretei-po-sprosy-na-oteli-moskvy-sredi-regionov-kyltyra-544497",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-09T20:00:47Z",
+        "checkedAt": "2026-12-10T21:59:47Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-09T20:00:47Z",
+        "checkedAt": "2026-12-10T21:59:47Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://ru.themoscowtimes.com/2026/12/09/vlasti-prigotovilis-uvelichit-zakupku-benzina-za-rubezhom-posle-ostanovki-pochti-a813922"
+        "finalUrl": "https://mybiysk.ru/culture/nijegorodskaia-oblast-stala-tretei-po-sprosy-na-oteli-moskvy-sredi-regionov-kyltyra-544497"
       },
-      "id": "2c8fb1e5fa3fc2594f33"
+      "id": "6d669f47aa88a1d2a3dc"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-10T16:52:08Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTdmd0k0MzAzVVhhOU00T0pxZUNQTTlINkdoN25MR2xMQkVHSUY4SDA5ak1SaklSemVmMFRrOFN3RXVwb2ltRFRrVElxVEE2TVdfWnpONXRWTkdnbkIyWFZhM1pFQWtjSDNTYkl6X2xIOGxkcUg1Wjk4VkhIZ1g1LW1SeldQQW05a2tXSjdPSnNvV3ZEVGd5R1BLMjVoZzVyOG90a2FlNEw5WUJrTE5VS29fanVvV2s?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7236129/otvet-rf-na-ataki-na-suda-budet-kasatsya-raznyh-akvatorij-gde-ugodno-putin.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:49Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-10T21:59:49Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "b6af32f6263a60b00607"
+    },
+    {
+      "publisher": "The Jerusalem Post",
+      "publishedAt": "2026-12-10T16:19:34Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuX0FGZE4tLU0yNmQ3VzVCamUwSWZtRGhtSEVhT3huVGJ6NVZjbDB6SVp0M3RSdlNQdjYtNV9wa3AwMEdhbHpfdG1Ycm9HeXY0WHlYRjJMWWh6cnJjeVEtQ2JEMA?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.jpost.com/defense-and-tech/article-917742",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:51Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T21:59:51Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.jpost.com/defense-and-tech/article-917742"
+      },
+      "id": "a43f649961fff1426a97"
+    },
+    {
+      "publisher": "Operativ Məlumat Mərkəzi",
+      "publishedAt": "2026-12-10T16:18:41Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmJUNFVPTGo4TmNCbW81Y0M3dldUZ1NhbkViTmZwd2p1cC1XeU5zZ1JsY214a0pobDA0eW0yREVqMlpPNS1XOFAyYU80bnFhdkFXVGtUaGxTSUROZ0lpUTdKQkc5OEE4Wm1ZZkZiMW11SlVkTFBydzVtelNXd2t6bGFheTFzdUV5YldJU1RmUDNsY0ZURlF1eWZDWQ?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://operativmm.az/en/post/russian-diesel-supplies-to-central-asia-fall-48-in-november/91543",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:52Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T21:59:52Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://operativmm.az/en/post/russian-diesel-supplies-to-central-asia-fall-48-in-november/91543"
+      },
+      "id": "087f2fb027c7a26de210"
+    },
+    {
+      "publisher": "Dagens.com",
+      "publishedAt": "2026-12-10T15:36:14Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnVmRkpLOGxfOXVDTU8wczlIY3dmV0xZYUZCRF9XQXFHMlIwLW92ZVVLUzI0TjhFX1N5WjhVWUxWUXpGRVlNcGJBcDhZcFZKckQtZW1NaHIzTFVEWVJuR0IzWFVRZWdRaXk0VWZXSWtjLXVzZE5lWmFVakZBYUlYallDTVE5SUxlOGpCMWdkU0VTd0I4QkREVEVpdDZJSGRYRlFja09JX1RpelBkM1Y3WldPMmU?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.dagens.com/news/meatpacking-cartel-under-fire-how-foreign-owned-beef-giants-are-squeezing-u-s-ranchers",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:54Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T21:59:54Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.dagens.com/news/meatpacking-cartel-under-fire-how-foreign-owned-beef-giants-are-squeezing-u-s-ranchers"
+      },
+      "id": "e22fb08b71271773f552"
+    },
+    {
+      "publisher": "Блокнот Россия",
+      "publishedAt": "2026-12-10T15:35:18Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONVJoRmE3VHlyY2VtN01ONjRHTjJJSk1EbTNGQ3c5S0lyVkVIbWJnR3pzS2l2SXFfVExLVHZ3NlhHM3VHeS1FRU13amNGa0ZEemNCSkhDZmZrYVVuLTlVRkFTeWY1SVN2V0VTQlVLN3hDMlRTYWM3X3M5dUdWRHQ1NDJlQUhZMWtxSDNLd0NnMlZSOXZMOWYzX3V2U0M0VmtaN0NqUWY5a2IwTzBjNU53T2g2eUFzMWkza0RiTHJvTEk5b21vQWpqUjEwQVR3ckpqOGVYRGQyY3lpZ1ItYlhMeUdjT0Zwd0NnMFNB?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://bloknot.ru/chp/zelenskij-udaril-raketami-po-orlovskomu-bolhovu-vo-vremya-pryamoj-linii-putina-dva-cheloveka-pogibli-eshhyo-dvoe-raneny-1554445.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T21:59:56Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T21:59:56Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://bloknot.ru/chp/zelenskij-udaril-raketami-po-orlovskomu-bolhovu-vo-vremya-pryamoj-linii-putina-dva-cheloveka-pogibli-eshhyo-dvoe-raneny-1554445.html"
+      },
+      "id": "e4bf26f255dddb5c90c8"
+    },
+    {
+      "publisher": "Internazionale",
+      "publishedAt": "2026-12-10T15:04:12Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0Uta1lPekljWm1wSHc2aE5OVWN6ZUk1OTFHQW5qUWRoSGphdjRtRjhCb2EtRkdWUE1kQ2J4U2ZCU3k1V3UyMHR6NTFlTDFSa1lYN0hjVWVhOHVsVFlWV0lRM2pmNC00bk1GVEtKNEdRNFpBbTI5WmhJbVhsZUM2M2k1Z0RtYWRxYWUwUThVNXNvMHNMYzQwRnpDa0dwZ2tBeXh3alVaSXU3OUdvSVQ5ZkF2dUhSQXpFc29vOE9jcDBOSDQzSU90Rm1nOA?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-backs-central-bank-chief-staying-on-to-handle-war-hit-economy",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T22:00:00Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T22:00:00Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/putin-backs-central-bank-chief-staying-on-to-handle-war-hit-economy"
+      },
+      "id": "a7f8e6a43093ede1c669"
+    },
+    {
+      "publisher": "UA.NEWS",
+      "publishedAt": "2026-12-10T14:53:35Z",
+      "publishedOnMoscow": "2026-12-10",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEd5QXVIUktkbl9TVVVrOVM3emRBVzRaaGpNc05nNHRNMTc4X0g1NXJtYmRJdWx0V09UTXhKVWZrUDZmNXFKcG9LOHFfTnI2M1BwWVVjTEh4OUF6VnhhTzJKM3FjTDY0TG9IUUp1cTc5MlZDOUQwX0ZqbEF0QVdoT3hDMm1zdEZUQXIxNEVlN2pnNVFIdUNsQm5aZXRYZG1CcVNuV1Y1R2s?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://ua.news/en/war-vs-rf/putin-na-priamii-liniyi-viznav-defitsit-palnogo-v-rosiyi-cherez-udari-po-npz",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-10T22:00:02Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-10T22:00:02Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://ua.news/en/war-vs-rf/putin-na-priamii-liniyi-viznav-defitsit-palnogo-v-rosiyi-cherez-udari-po-npz"
+      },
+      "id": "bc5b66f016e2b83a01b4"
     }
   ],
   "limitations": [
