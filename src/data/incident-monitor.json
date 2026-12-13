@@ -7,31 +7,31 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-12T21:38:10Z",
-  "finishedAt": "2026-12-12T21:38:34Z",
+  "lastAttemptAt": "2026-12-13T20:57:08Z",
+  "finishedAt": "2026-12-13T20:57:30Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-12T21:38:34Z",
+    "finishedAt": "2026-12-13T20:57:30Z",
     "window": {
-      "from": "2026-12-10T21:38:10Z",
-      "to": "2026-12-12T21:38:10Z",
-      "fromMoscow": "2026-12-11 00:38",
-      "toMoscow": "2026-12-13 00:38"
+      "from": "2026-12-11T20:57:08Z",
+      "to": "2026-12-13T20:57:08Z",
+      "fromMoscow": "2026-12-11 23:57",
+      "toMoscow": "2026-12-13 23:57"
     },
     "counts": {
-      "discovered": 93,
-      "eligible": 93,
-      "excluded": 0,
+      "discovered": 87,
+      "eligible": 27,
+      "excluded": 60,
       "checked": 16,
-      "available": 14,
+      "available": 12,
       "unresolved": 0,
-      "omittedByLimit": 77
+      "omittedByLimit": 11
     }
   },
   "window": {
-    "from": "2026-12-10T21:38:10Z",
-    "to": "2026-12-12T21:38:10Z",
-    "fromMoscow": "2026-12-11 00:38",
-    "toMoscow": "2026-12-13 00:38"
+    "from": "2026-12-11T20:57:08Z",
+    "to": "2026-12-13T20:57:08Z",
+    "fromMoscow": "2026-12-11 23:57",
+    "toMoscow": "2026-12-13 23:57"
   },
   "feeds": [
     {
@@ -39,10 +39,10 @@
       "label": "Google News RSS · ru",
       "language": "ru",
       "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-11+before%3A2026-12-14&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-12T21:38:10Z",
+      "checkedAt": "2026-12-13T20:57:08Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 41,
+      "count": 43,
       "error": null
     },
     {
@@ -50,23 +50,284 @@
       "label": "Google News RSS · en",
       "language": "en",
       "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-11+before%3A2026-12-14&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-12T21:38:11Z",
+      "checkedAt": "2026-12-13T20:57:09Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 52,
+      "count": 44,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 93,
-    "eligible": 93,
-    "excluded": 0,
+    "discovered": 87,
+    "eligible": 27,
+    "excluded": 60,
     "checked": 16,
-    "available": 14,
+    "available": 12,
     "unresolved": 0,
-    "omittedByLimit": 77
+    "omittedByLimit": 11
   },
   "items": [
+    {
+      "publisher": "ТСН",
+      "publishedAt": "2026-12-13T20:12:04Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamFYTUVwdHk0VGNiUHZVV0lhRDJKOW5WOWt5QkJaZF8wZENVeXVYQXBkSmV4ZmkwNHZxRmlvTHFfQ3YtUDNCRmFveGdCclRCRHdDelROM1J4VmZrVVBVTmJrQWo1c19XTzVYcVdKdUNCUWExWXROSEhlXzlNTDBqYXE2OTZTdEdlQ3B6M01GX2trNWdmanJPWjZKWHVzY08wYTNvXzBOUmljSk1LYmdIWEZBaXc5V2lQTk9pVWpRYk4xZ9IBxwFBVV95cUxQZlpTVUxnWmRydklsd2ZKZHZKTkdWSUtqdENfZU5TX2ZmOUp3NWV6cXZNTHV5YWYxeUctUTRlTmE5R1Rkd29IQ3NsalFibmhXbnIzZmltTWxiNWQ1Vll3Yy1qYWxNbG5WX01qbjhCWHZlUmJpRGJ4RzhEQlJaeHdHY3MtektlMVQyZWdMN1hYN3V2RkN4cVZPWmVSUlBva0VmOWZKejl1c1l3ZURpUnJ3RnVGa25WUmJpc3J6SkpZR25RZk5YUUtJ?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://tsn.ua/ru/ato/v-voronezhe-vspyhnul-masshtabnyy-pozhar-drony-dobralis-do-vazhnogo-himicheskogo-zavoda-rf-3243007.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:09Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:09Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://tsn.ua/ru/ato/v-voronezhe-vspyhnul-masshtabnyy-pozhar-drony-dobralis-do-vazhnogo-himicheskogo-zavoda-rf-3243007.html"
+      },
+      "id": "5d2c247dbac59b8762c1"
+    },
+    {
+      "publisher": "The New Voice of Ukraine",
+      "publishedAt": "2026-12-13T17:58:00Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0U1eWlWbk5ZVVRWSkg1SUdqNWg4Z0dJWC04S0UtOVRuZXlMbjN2eUlQOXVTQjc3aHI0MXJYU0ptUjdjdkxJRGFBNkRqeWFmRlY0TkxkdmhlQlU0d3BUYUFzNFdLazl6bVd5SVYyUGNUVlhXcmFIdWI0QUNPUVU1VXpzUkhoaTZPNDFJVWRVMDU0dy1RZzlVUjFydEY0QTN0TUV3NWhUQjZnRUkxNmtCdnVUdmVmWU1WLVVCUE5n0gG6AUFVX3lxTE90NmRLWkw4SzdISURjZmVWTXM5N0V1LWhYSVJKaVA0OW5KYVJmeEVQcGZJbG9BMmRpNlhSWmtuOGxtbDE0NGQ2OGJtbGV4OThrUFVVcGh4dVpsZnRQM01ic2IyQm15TkttdExmalB4bzRYWVp5TDZINmtPYTZtMlpZYXFkeVJjdXRLOHdya1RHUlJyNmlyS0xkZ3NIamZyVDcyOWp1MVpveHluRWZsS0J5RmZEeWxKSWNrUQ?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://english.nv.ua/nation/putin-seeks-to-destroy-ukraine-as-russian-battlefield-setbacks-mount-bloomberg-50667669.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:11Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:11Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://english.nv.ua/nation/putin-seeks-to-destroy-ukraine-as-russian-battlefield-setbacks-mount-bloomberg-50667669.html"
+      },
+      "id": "a686f8c0005673388f00"
+    },
+    {
+      "publisher": "Ukranews",
+      "publishedAt": "2026-12-13T17:51:34Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFNIOXhLWlJWd1RQOEdqTlY3NXdjWWtBZTRTdXl4Y2RuTnhQNUNrdEZrcmlhTktHbldRZHp0Y3ZtY1BCY2pYUllCbEs2amp5MlQ5Q0FzcVRKc0N4MWZxQ29CNzRFc09WVHVEMmpsVWlINUp0YThfam9wMTlOZ0hHT3lDQU9xUFhZbnJ5X1ZwV3VtOUNLcDBIUXB3aWVaMVhXWVpzSzZjc0cwYUV4QWlBYkZCdFZ4Y1ZyMk1yUE02elhVX21sanhqeVI0X0tDaDhUUFHSAdcBQVVfeXFMTzdvMlhRTko3WHNweE1IczVkV3BnWGFlc2hCRnQxdkdYcmxnN09pQ1JtTGp1Y2tuS3ViSURXWjhaTEZublloemp0OWNpRWpudVlHRVh6RHBOZ1hzanBFRm1Gd2sxUllaVGc2V3VaNm5NZHpRelhTejVmVjU0RGFQdnFuSi01UmQzeFhaRUVZZFVQWnhxcm9qQXJzeDJlV0d3RWdxN3ZlVXM0YnlTTWNSdVJMSnQ4RXU3RmpPSXBQeHFrc2RVUW5VZHhqTHU2TVQ0YXVEejlxbUE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://ukranews.com/en/news/1193861-russia-cannot-seize-donbas-let-alone-europe-as-long-as-ukrainians-are-fighting-bravely-we-have-time",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:12Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-13T20:57:12Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "b366eb1d93c9989b6ff8"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-13T16:52:25Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMGRvcnpESGdJODgtQWFrLXpnUnF3UDlnN1JaUGJXVEMyR1ZkSVZXb2ltQ3IyWVNRU1YxR1VJU1BzTDAyem1BRWZMR2h4SW52Smo3aS1XY242bVA5aXNPVGpORUVnSnFHOFdVMU9vb2pYZURRNjUybEt1RHIzcHNJV1ZUQ0VHcVZqVkE?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7243336/pogar-na-yugovostoke-moskvy-likvidirovan.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:13Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-13T20:57:13Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "7f43c5e3fa93cc632a24"
+    },
+    {
+      "publisher": "Yahoo",
+      "publishedAt": "2026-12-13T14:36:17Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS19KZlFLN2d5WndoZmR6eXhQXzFvWUs0c3Z1ajVkYWlHZlA2YnZ3SkR2c2VqeENMY2d1eVBmYmQzaElLLXFMaWRyWmVWdVRIQVhTSGIwckYyT2RIaWdUM2NwOTVtX2FHZU4taEVVREJPUkRraHdqLXJrY3Q3M29BblBldzVsbTd4czV3a0U5RjU5bGs?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-ukraine-hits-143617946.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:14Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:14Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": true,
+        "finalUrl": "https://www.yahoo.com/news/world/articles/missile-war-monitor-ukraine-hits-143617946.html"
+      },
+      "id": "e46a166d15c5f2209aa4"
+    },
+    {
+      "publisher": "The New Voice of Ukraine",
+      "publishedAt": "2026-12-13T14:13:00Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWUNjcE1zX25IR0FjRGplbU9RRlZzcFpfNXZ5RGRwZDRka3RlMzhwOUlpeGhrVHhuZWlwOGl3X01zLVExRkxBVnFHNGJOeW5iNmlvOWdtcXlkZThGSkQwN283R3pVdW1MVllRaE9jdlQwZk5Ca3JkTEk2eHpkcU5peUU3VlhFMTZpQXVfbk15OVBNMDBiSXlZSmxwMzY1NnRlN2JJc3luNEhyTkVlV0h5dnRFcFlyam9JNmt4OTJETU1HeDBUSERoUUd3Tm00YmVWVlBNTjA2UlpCTnM20gHSAUFVX3lxTE5rNjBhdjNibUFfTWR1b0VBOXRNQmJUOTdZOTc0R3dCWEpKR3FoOWtCTkluU2c0RWdzY3NBYVk5Qm10MERrRW96MlhQQ0R2Y1dLalFpMXR1U09QUEt3cjJjXzF5VldiOEEyQkV2RFNkX0UtTlRtNm4xZUtTNlFvUVN1XzluNXpHT1dLNkRMT012a0ZPeXdmckVNZkU5M2tPUVM1b29oOWM4LU1UQ3czVEQ0LXVmRWt6RkdhRTZZcjlSZmdJc0trZGJCRDAxY3Nlemc5dw?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://english.nv.ua/russian-war/atesh-reports-locomotive-sabotage-in-rostov-disrupting-russian-military-supplies-to-zaporizhzhya-50667665.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:16Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:16Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://english.nv.ua/russian-war/atesh-reports-locomotive-sabotage-in-rostov-disrupting-russian-military-supplies-to-zaporizhzhya-50667665.html"
+      },
+      "id": "662d2fc74a402e53b452"
+    },
+    {
+      "publisher": "Gorsite.ru",
+      "publishedAt": "2026-12-13T03:38:49Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVNleFVIZF9PV1R2OEg0LU1ReUUwR2w0OUFEcHAxZk5vTGhxUTlHTEFsTnpfMUJGX0dLcUZKNEpkcUJlcTZEeGJheDB4a3g5XzlaVHVZWl9ud1gzUXBXWjF1VUgzcS1SOUFUN2hBaFYyamx3amRWdHhCc2Jsd0xqcmtVZ1pEYkRBaEhKT1dqV2VPMXdfcUZESFd6ZTVYMUh4Uk1RbXJHT1JSUTV5?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://gorsite.ru/news/proisshestviia/v_novosibirske_pozharnye_spasli_pensionerku_iz_zadymlyennogo_podezda/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:17Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:17Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://gorsite.ru/news/proisshestviia/v_novosibirske_pozharnye_spasli_pensionerku_iz_zadymlyennogo_podezda/"
+      },
+      "id": "998cd55ed26749b3c718"
+    },
+    {
+      "publisher": "Сиб.фм..",
+      "publishedAt": "2026-12-13T03:34:00Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnNWN0lHdWVudkVsUUhvcjdrcWJwVjN6TS0yY3hzNFVsU3BVX2JuYWhCQXBac00xSUFOSl9IRHp6SmhlM3UyZjRtUXpJRlVQdHgtLVpic3dicXZCTjNtMVVMai1qMThLdl9KMkNlOWpkR2k5R2Z5ekduUGpUMloyNUNqU1hPeUViWXdRaWhuUV90T1VLaWllakc5N2lyR01NREZzcHZpc3J0VGRxR0440gG0AUFVX3lxTE1wSzY2SEs1UkVjcHRpUngtcVdxSW9xLXRsdllyaGNGUVBQMlNfMWRJWGM4ZWl1X2lyMnZsOHd0ZG50Ty1CbllpT3Iwb3h5UzlFS1VXU3gxZHJOZncyQ2FYbWxpekFyb204MmNuUmY2LW14ODNldVZnZURnemJYWmNsOUpPbFVlaFprel9RLUI1anY2VjlfYWthLUo2dUpNS0kydjhsbmVra1pZRHIzZ05LMzRENQ?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://sib.fm/news/2026/12/13/pozhiluyu-zhenschinu-spasli-pri-pozhare-v-dome-na-ulitse-gogolya-v-novosibirske",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:18Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:18Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://sib.fm/news/2026/12/13/pozhiluyu-zhenschinu-spasli-pri-pozhare-v-dome-na-ulitse-gogolya-v-novosibirske"
+      },
+      "id": "f6416bf4bba444ceaf24"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-13T03:13:55Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDhobHB3bEhLOXBLMjZWSTRNZmJFZUxscE1wX1RLeDc0ODJLNktVRG1jcHdBVDJpbWswNnNYUnJ1N0dVT3dWc2wyTTUzTFI2LThjUnZSbU84YkgtRTZpeXhjV0JPM3IzUVdvVUZRTzB0Q3R0V3N3b1JjUFBjSnM4dlBrYU5rUmxSbWVEbmYwd05pV3o3WEFxMg?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7242195/v-serbii-zagorelsya-vtoroj-za-sutki-oboronnyj-zavod.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:20Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-13T20:57:20Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "043e31ecee7ee3074bdb"
+    },
+    {
+      "publisher": "DW.com",
+      "publishedAt": "2026-12-12T23:57:15Z",
+      "publishedOnMoscow": "2026-12-13",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUxva21pazg1NmdIYkM3UGl3bFJPeUVTWXhvUEZ2WlNPckhDdlpOTnE3WUZFSF91amprT3VoVVZ6MERsTGJZaUR0dkNmY192bmFPdDhBZ3NRV1BybXpZMF9FbFB2R3BxRFNBLU9GVDVmRDBVaUwzbHY0SktMUGM3SWk5UktnZFNidlln?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.dw.com/ru/krupnejsaa-ataka-dronov-na-moskvu-i-ee-posledstvia/g-77623058",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-13T20:57:22Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-13T20:57:22Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.dw.com/ru/krupnejsaa-ataka-dronov-na-moskvu-i-ee-posledstvia/g-77623058"
+      },
+      "id": "e3b2f6b5f5c52beef573"
+    },
     {
       "publisher": "The New Voice of Ukraine",
       "publishedAt": "2026-12-12T16:30:00Z",
@@ -80,12 +341,12 @@
       "url": "https://english.nv.ua/nation/ukrainian-strikes-drive-russia-s-oil-refinery-output-to-a-20-year-low-nv-infographic-50667513.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:12Z",
+        "checkedAt": "2026-12-13T20:57:23Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-12T21:38:12Z",
+        "checkedAt": "2026-12-13T20:57:23Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -107,12 +368,12 @@
       "url": "https://wisevoter.com/world/2026/12/12/russia-oil-output-falls-ukrainian-attacks",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:13Z",
+        "checkedAt": "2026-12-13T20:57:24Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-12T21:38:13Z",
+        "checkedAt": "2026-12-13T20:57:24Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -134,12 +395,12 @@
       "url": "https://nationalsecurityjournal.org/putin-never-saw-this-coming-russia-is-importing-gasoline-from-egypt-and-morocco-as-ukraines-drones-knock-out-its-refineries/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:14Z",
+        "checkedAt": "2026-12-13T20:57:25Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-12T21:38:14Z",
+        "checkedAt": "2026-12-13T20:57:25Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -161,43 +422,43 @@
       "url": "https://prospect.com.ru/news/7240963/novoe-chp-na-oboronke-v-serbii-zagorelsya-vtoroj-voennyj-zavod-za-sutki.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:15Z",
+        "checkedAt": "2026-12-13T20:57:26Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-12T21:38:15Z",
+        "checkedAt": "2026-12-13T20:57:26Z",
         "httpStatus": 403,
         "error": "http_error"
       },
       "id": "08739ee784ff8b2401a1"
     },
     {
-      "publisher": "Gallinews",
-      "publishedAt": "2026-12-12T09:34:31Z",
+      "publisher": "IntelliNews",
+      "publishedAt": "2026-12-12T11:37:57Z",
       "publishedOnMoscow": "2026-12-12",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN3Qya1R4N2pBa1VGcU4ybnIzb1YwRlBnWktRYkJtQWhHZ3NkSXlQQV94MW9SUW85OWpPZ3pERWNrNkhTSU9KQ3JjNlRLVTl3REVYR0Y4cWFsZy1uXzNFQTQ3UkxlSFFyTTR2N1VQN01sM1RGX1IyX0VlRHA0TTF6cHY1Q0NRV3VaZlMxZWdoTC1Ic0NOR3JTUmI1MFMyU1NhWWFJN0k4OW5zMUdFX1VOU1U1WWZaZzN1LTFrWGFQXzIzUFVnZ1RSTEl3?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUF2U3Nybm9RTnNCR2ttYVY3SnF0UFN1M0gtUnp6R2JWTFREbTI4NHFZeHI2T05WQ2J3TVl1OEp2MGtMeC1EWFdIRVozdFB1RTlkVTN6d0hMVzB3U0NGN2g5YU9BRllTQl9KWk9DVnN2Wjk1WjNUdkk5Unh4c3RnUUZCQ180akFaQWlsVkk2V0M1LUNvblZUa29jdHNxRGZ6Ny0wdncwdUw2d2c2cmdkVUdDalh6aHhnNzBHbnpB?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://gallinews.com/trumps-major-announcement-on-russia-ukraine-war-ceasefire-during-the-holidays-and-release-of-3404-prisoners/",
+      "url": "https://www.intellinews.com/russia-in-talks-to-import-kazakh-gasoline-as-ukraines-drone-attacks-hammer-refineries-450740/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:17Z",
+        "checkedAt": "2026-12-13T20:57:28Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-12T21:38:17Z",
+        "checkedAt": "2026-12-13T20:57:28Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://gallinews.com/trumps-major-announcement-on-russia-ukraine-war-ceasefire-during-the-holidays-and-release-of-3404-prisoners/"
+        "truncated": true,
+        "finalUrl": "https://www.intellinews.com/russia-in-talks-to-import-kazakh-gasoline-as-ukraines-drone-attacks-hammer-refineries-450740/"
       },
-      "id": "e06ac6e96e039525fe61"
+      "id": "be169a953a27d43420d3"
     },
     {
       "publisher": "Настоящее Время",
@@ -212,12 +473,12 @@
       "url": "https://www.currenttime.tv/a/ukraine-hits-factory-in-novgorod/33918411.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:19Z",
+        "checkedAt": "2026-12-13T20:57:30Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-12T21:38:19Z",
+        "checkedAt": "2026-12-13T20:57:30Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -225,273 +486,6 @@
         "finalUrl": "https://www.currenttime.tv/a/ukraine-hits-factory-in-novgorod/33918411.html"
       },
       "id": "345db123b094bea39133"
-    },
-    {
-      "publisher": "The Financial Express",
-      "publishedAt": "2026-12-12T08:28:16Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVWx3bDhCdmVGbFRLdXY3QWtvVmdndFo0MTFjektqNXgtZi1hNWEyUzJnSUVJUHZtTG1EdEx1QUFvd2FQY0RWbG8tR21ncXBVVVU4Z05XUkxkcXU5TmdWN1phYmszQ1BGaWkxM195c3d2a2xPc01ObnM0bHNoeFRGTFFZVC04cWJOM3pYR3BDUms3QUpWWk0wOW15YV9kZXljNjZkOVp5WDdOcXBJS1VGekc2eEN4Mmw3QlZVb0czZ2XSAccBQVVfeXFMTWJDNGFxR0JiWnJIVWpZdEhtcGNLVEpXT3EtVGpiSk9QcWN1dkR3Z3pDd2ZGVDFaZUlzUTE0cTFCV1Vkaml6S09UalZxeGl6RFN1NjE4Q0VoN1NzYUVQR1BqZWloaDAzX1puemdNSXN1T2FvR0ZVek5pWUZNWFVQMmdSVmVuZjdyQ1JjR0pTZkpzOVFiSm1NNHJlczJpOFdtNDg3aENqdTBNb0ZGZ0tXT0hLWEV5Q3dlbVV3SlZFRV9abndMNGp3Yw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.financialexpress.com/world-news/russias-oil-crisis-what-ukrainian-attacks-on-refineries-mean-for-india/4408103/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:20Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-12T21:38:20Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "d557961647502f950006"
-    },
-    {
-      "publisher": "uatv.ua",
-      "publishedAt": "2026-12-12T07:39:47Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQl9DNmdoOG1wT2Zpa19rU0pWOV8zcVNrc19MQlEza0U0NWp5SHhBUVpwUm5pdm5LSU0zMWZKWExMV0lOV0pIU19uWmF4aFZGTk1nYUUtenZlYW9PTHdBTkxfTF9iWkJmSGhObXJEVTlfX3VQa09IY2hleUZ4YmFFTXpsMTZqNTZmSWFGUzNHWXpHSVJaeTFJOHhydTVfQQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://uatv.ua/zavod-mikroelektroniki-gorit-v-velikom-novgorode-posle-ataki-bespilotnikov-video/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:21Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:21Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://uatv.ua/zavod-mikroelektroniki-gorit-v-velikom-novgorode-posle-ataki-bespilotnikov-video/"
-      },
-      "id": "86cf87bc845ab547c73c"
-    },
-    {
-      "publisher": "From-UA",
-      "publishedAt": "2026-12-12T06:54:25Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2FkR0Fvb0liSlJiUXJfWk5Fak9TMGlKbGNBUTh4cXZMaUw1TmtUdTRvdGRVeUpmUEtMczRIdGtsVHlmQzllNGN1S003Y3pKdGF5QkRpbnhrdTVsUVRMU1c2cU5BWVpCZ3lIZlFUSWZTd3ZwT3RRRTQwTFpGNldZbERsbm1obHROVENVNWFsS1hoZWFuZlJIUUNHcno3eHNPdVRSOHdYRlJWUzJqWWgxb3dFUXJaWmtSMmdrUXBB0gHDAUFVX3lxTFBZeDVRWDlFSzZPNVl3YlRBX0trdWlDN0dGU25BYTJkS3hXWkYxNUZOVF9ieWh5ZnNlQ3lmU3lYNmFQZWNQRG9jSFpDQ3JmbkhTRi01VU10S0sxUDRzRTByZmE1bi1MUWhqNzVGNWFXREdRc0pUa0ZTYlFBVGs5TjFEdnFlZG1wa09OYVZIdGtNTDhsWFdhRmpYN0pHV3d3Y0UzLTlPcjZKOUk5YnY3azhQbEZoM3FFZ3o4VzNDMzBtUEFkOA?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://from-ua.org/news/709837-rossiiskim-tankam-grozit-golodnyi-paek-ukraincy-atakovali-toplivnyi-zavod-v-ust-luge.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:23Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:23Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://from-ua.org/news/709837-rossiiskim-tankam-grozit-golodnyi-paek-ukraincy-atakovali-toplivnyi-zavod-v-ust-luge.html"
-      },
-      "id": "3c00c679dba14aa93658"
-    },
-    {
-      "publisher": "https://www.indiagazette.com/",
-      "publishedAt": "2026-12-12T06:39:00Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmNvNkNweXFnOTdtREhoREwwNVlHZmp6QjR0aFpmVEtEb3hnRmJ5MlhldXRZak1FUWl4OUpQaE10NDdER3FPZWp4aDR2dDRINmpicDZ3NWljRlZMZTlPbmR3bVZXdm1mci1EYzJHb0FYamJ1aE11SU52bXpIQmdobHVJcFNqa2VjZ0xJb3M1UjBzZGJ1LTZmd0x1S3lOTU1zZ2YtUUh2ZjJwNVN2b2czbVJrY1VsYXY4b2xHTTVMeGZCdXJBSE9iYXotRi12X1BfSTNrRnpPeEk?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.indiagazette.com/news/279499478/kejriwal-condemns-attack-on-abhishek-banerjee-accuses-bjp-of-resorting-to-treet-level-hooliganism",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:25Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:25Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.indiagazette.com/news/279499478/kejriwal-condemns-attack-on-abhishek-banerjee-accuses-bjp-of-resorting-to-treet-level-hooliganism"
-      },
-      "id": "49b14524135813050203"
-    },
-    {
-      "publisher": "BlackSeaNews",
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0td1IzOFlMOFd1R3N0akQ1YXFmdHd2OUk4aW42SUZyZmxjN0ZadHBubGNSZVBpbnE4WFNORE85S0QxWVBoZHB6QXFLS0xSQ0R4TTdHVUlENNIBV0FVX3lxTE0td1IzOFlMOFd1R3N0akQ1YXFmdHd2OUk4aW42SUZyZmxjN0ZadHBubGNSZVBpbnE4WFNORE85S0QxWVBoZHB6QXFLS0xSQ0R4TTdHVUlENA?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.blackseanews.net/amp/read/251466",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:26Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:26Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.blackseanews.net/amp/read/251466"
-      },
-      "id": "bb641f78287b31ae4592"
-    },
-    {
-      "publisher": "ТСН",
-      "publishedAt": "2026-12-12T05:48:37Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0E5V1ZFbW5WbFItajRkUkpvUHRqdkk3NFRUNGY1OEYzdDZZQ3dqbGhhcFQtY2VXWi1fSDl3T1VJTkNIbll0b0hadURIdkNZaTBYRkpodHJ0QnI3cVRiTVVOUGE4LW41QXRhWjY3c01VX29JeFdDYkxyejUycjFVWlQySHZPY0ZVbUNraHFVYWJ4V1hmZTdjTEVDTDZhSmUwMEhkb1RMazFUd3JPcEdYVHhYd9IBuAFBVV95cUxNcnNhX1M4MGdGdVh5ZnVmYUIyX204ak01LUEwM0JYbkdfQ0RwRlEteUw0VzdMaFBZaWl1dnlESG93ejhnRHpmTzBlWm5FT3BLYlNrRDY2ME1HbXpXTDh4cFRWelZkR2c0QWtGS2hPRjVCMWJEU1h0M2dJRHZmcVJ4NzI0TDlySUxXbWRHUEJnMkU5cENqWHJST1RlbFRLMXlMOC1NYzBlOERlS254aU5UQ05QdXJMakV3?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://tsn.ua/ru/ukrayina/ukraina-menyaet-taktiku-udarov-po-npz-rossii-chto-teper-pod-pritselom-vsu-3241991.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:27Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:27Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://tsn.ua/ru/ukrayina/ukraina-menyaet-taktiku-udarov-po-npz-rossii-chto-teper-pod-pritselom-vsu-3241991.html"
-      },
-      "id": "948d6b1ead29cbe4a47f"
-    },
-    {
-      "publisher": "24 Канал",
-      "publishedAt": "2026-12-12T03:01:00Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlExUC1OaFhHaW9oaU51a3NvZGtSRzM5bC1NeXE2a3JPS2hYQnAzaGNXdV9sWUFMNGZXUzR2OWM4dWh5RHFWV2NwQlE2WTVuS1NfTjJrX2Rkc3pfYXM3Z3FnNWxJNWRCNnNkQXZYTWJwaUROcjFZRWQ5bjI4cTlCQ0FXZmU0Ty1jT2dQa09vQTNRNWvSAZgBQVVfeXFMTS1XWmV2NFU0OWRDNmZmZ1lLZG9ZaVpja1RRdl9pSnE4NUM3dVNCdk14QTdmc2N0eVJSeTZDc0NaakFaRGoyUUxfS0dVclpqMG45b2pUX3ZfY3ZVbDZKZWxNVVhSY19wMzY3QlRIVy0tUmZwUnQ1Z2FfUWRNQnlncEVXblJlRkFTel85ajFuSmJEN01qbk5iMFk?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://24tv.ua/ru/udary-po-npz-rossii-romanenko-objasnil-pochemu-ih-kolichestvo_n3224957",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:29Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:29Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://24tv.ua/ru/udary-po-npz-rossii-romanenko-objasnil-pochemu-ih-kolichestvo_n3224957"
-      },
-      "id": "0e522b74b684608b7949"
-    },
-    {
-      "publisher": "https://www.irishsun.com/",
-      "publishedAt": "2026-12-12T02:38:00Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbHZhdmZRQXNOVU54Y1JUTXAwNVhISFN4T0Jhb1R6WUMycFJ0WlhKWlBYUFppMVpfbzdnVlBYeGJsNGpGWVVKYmJGVGR1QVNmWnpJZnFWUml1eHBtYUZaeTRCampjb05jVW56dWJaZTlMU3JlUmRoVnFlTTM0UVM5SjMwSXp4MGVVYVhFaDlNM1JUMUsxN3RZck1GS2hjWTF1cnM4?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.irishsun.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:30Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:30Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.irishsun.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks"
-      },
-      "id": "3445508ca2c72d89db76"
-    },
-    {
-      "publisher": "The Kyiv Independent",
-      "publishedAt": "2026-12-12T00:51:28Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaS1CWjdJYVVrQnNXMzI3cU5EcTJqdjhFZUI5M1dqNmxmX1lqVjJwajBuT0ttSXM2aTZOQ3c1YWlwaGUxdFNZLUQ2aEFXUkR3RUJDZlBJc1dObVh4S0RSbThFa3h6VXE2SlhNMmRSS3YzNUsyTnRPTGFxbGtfZzI5V19ZTy1DLW53SUxKeDNwbmZNdFFseVNGRXlZTVlzTVg2MGdmcnVtQlMweERORlJkUklsRmJjWkhjRHZIN05ZZw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:31Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:31Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
-      },
-      "id": "657b24b8ec5b649ef17a"
-    },
-    {
-      "publisher": "Ynetnews",
-      "publishedAt": "2026-12-12T00:02:48Z",
-      "publishedOnMoscow": "2026-12-12",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mV0lSejN2dURSVDVqMmo4bXRhLXMtNGlfYUlPNzNRcTJKaHpodHhTaUd3UnEzX3VYN2w1ejZNMXh3Qm9iaXhKNTd6eXprblpxQXBRZXEzaw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.ynetnews.com/article/rksfa115exx",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-12T21:38:32Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-12T21:38:32Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.ynetnews.com/article/rksfa115exx"
-      },
-      "id": "fda9f4b73ed7dd73fcf5"
     }
   ],
   "limitations": [
