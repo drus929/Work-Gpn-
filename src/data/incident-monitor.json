@@ -7,39 +7,39 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-15T00:39:40Z",
-  "finishedAt": "2026-12-15T00:40:05Z",
+  "lastAttemptAt": "2026-12-16T01:56:17Z",
+  "finishedAt": "2026-12-16T01:57:03Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-15T00:40:05Z",
+    "finishedAt": "2026-12-16T01:57:03Z",
     "window": {
-      "from": "2026-12-13T00:39:40Z",
-      "to": "2026-12-15T00:39:40Z",
-      "fromMoscow": "2026-12-13 03:39",
-      "toMoscow": "2026-12-15 03:39"
+      "from": "2026-12-14T01:56:17Z",
+      "to": "2026-12-16T01:56:17Z",
+      "fromMoscow": "2026-12-14 04:56",
+      "toMoscow": "2026-12-16 04:56"
     },
     "counts": {
-      "discovered": 94,
-      "eligible": 94,
+      "discovered": 96,
+      "eligible": 96,
       "excluded": 0,
-      "checked": 16,
-      "available": 12,
-      "unresolved": 0,
-      "omittedByLimit": 78
+      "checked": 15,
+      "available": 9,
+      "unresolved": 1,
+      "omittedByLimit": 80
     }
   },
   "window": {
-    "from": "2026-12-13T00:39:40Z",
-    "to": "2026-12-15T00:39:40Z",
-    "fromMoscow": "2026-12-13 03:39",
-    "toMoscow": "2026-12-15 03:39"
+    "from": "2026-12-14T01:56:17Z",
+    "to": "2026-12-16T01:56:17Z",
+    "fromMoscow": "2026-12-14 04:56",
+    "toMoscow": "2026-12-16 04:56"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-13+before%3A2026-12-16&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-15T00:39:40Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-14+before%3A2026-12-17&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-16T01:56:17Z",
       "status": "ok",
       "httpStatus": 200,
       "count": 52,
@@ -49,446 +49,435 @@
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-13+before%3A2026-12-16&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-15T00:39:41Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-14+before%3A2026-12-17&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-16T01:56:18Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 42,
+      "count": 44,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 94,
-    "eligible": 94,
+    "discovered": 96,
+    "eligible": 96,
     "excluded": 0,
-    "checked": 16,
-    "available": 12,
-    "unresolved": 0,
-    "omittedByLimit": 78
+    "checked": 15,
+    "available": 9,
+    "unresolved": 1,
+    "omittedByLimit": 80
   },
   "items": [
     {
-      "publisher": "NV",
-      "publishedAt": "2026-12-15T00:02:00Z",
-      "publishedOnMoscow": "2026-12-15",
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-16T00:34:27Z",
+      "publishedOnMoscow": "2026-12-16",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSGRLaVc2WjZ3b0hOaU1uMkRHT3NOcVJxU0FsOGJGQ3c3OHc1T2llWldMRmxtazBhRXdwbEtYQjRSZ2lfR1pubHpDc2EtcnI1M1F0S0VHMldXU0RzWGsxSm1XcXJMSndIYjFMOVljLXZVWXJWVlRZbGlOOEdHaHhqdk51bTBZcWVYVUkyYzZzeUZJMlpoRkwyenBVUVIwaUFiaHd6dDRJblNTbjM0ZVM1Z1FQZFk0QThMT2RJ0gGsAUFVX3lxTE9RRXc0UnpJVWtkMVhuU29NY1A3SFp1cUoxWUFJMVlreHhic1B5dWNjR25iT0xoRU5TV3ZNdW1jR09wczNyYXVlUUEwbndsa3paX0t2ZU9iT01XNWZ6dzJhTEEyTnZoTnJNLTZNdTk4VjNMV2tUeVVOQnpxczhDRURpVE5tRVBzSjJJNDR0aV9BSGJuYzk3Y1J3bUxmQ0VxRk1fRlZtWV9CM1hmMGk?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmdfSWV5cXVqV2NUZDdGMzBfR001dE41MDQwREJWUzFRMUctVDFNcWszYkxUX1FXSFRRU2hPYmQyU3c4MXB3ZkV2UG1yTEFxNXpGdWg1VG1Bd1BvZWRlaXlIYjdBaFN3QWlaUS0tWElUeVZjYVZkd0hneWZycU5BUGxVb05QblRxcXdVcmJqdy1TQ1RKX1dpeU83bXpVYlVRdGtaOQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://nv.ua/ukraine/events/kak-ukraina-ostanavlivaet-ataki-ballisticheskih-raket-rf-bez-raket-k-patriot-50668053.html",
+      "url": "https://prospect.com.ru/news/7248707/lenoblast-vystroila-pyat-eshelonov-zaschity-ot-bespilotnikov.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:42Z",
+        "checkedAt": "2026-12-16T01:56:19Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-15T00:39:42Z",
-        "httpStatus": 200,
-        "error": "paywall",
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://nv.ua/ukraine/events/kak-ukraina-ostanavlivaet-ataki-ballisticheskih-raket-rf-bez-raket-k-patriot-50668053.html"
+        "checkedAt": "2026-12-16T01:56:19Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "ebb3de97ac144e52cb2d"
+      "id": "b4de289f2603fa71c80d"
     },
     {
-      "publisher": "Правда.Ру",
-      "publishedAt": "2026-12-14T21:45:01Z",
-      "publishedOnMoscow": "2026-12-15",
+      "publisher": "EnergyNow",
+      "publishedAt": "2026-12-15T23:30:08Z",
+      "publishedOnMoscow": "2026-12-16",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnZqc3dmX2NSTk5WTk1hSmhkVzVJc1lpM0gwQTBVQ2pWSVFLa3BwZlY5M0s0TUtSWXRqNWNZRDNXOTB3WWhCNEJHWDI0ZVV4RGt0dEw0YUhaU2xvN2VwSjNBZ3pCcDJmS3YwcXNvTHkwVDJIUGdtTHY5RmhDT1hoSlB4czVYYmE1NW5OYw?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.pravda.ru/news/economics/2459375-atyrau-refinery-full-capacity-restored/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:43Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:43Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.pravda.ru/news/economics/2459375-atyrau-refinery-full-capacity-restored/"
-      },
-      "id": "6ea869fc33eaccb7174a"
-    },
-    {
-      "publisher": "Middle East Institute",
-      "publishedAt": "2026-12-14T21:37:44Z",
-      "publishedOnMoscow": "2026-12-15",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXN1SmlibkxQWDdHYkRVQzJQaWYycHBtMjMzMEdNdWJieUphLTE1YkZIb19zU3BGUUo5c0ZkaHBCV1FMTjg0cmRZVDRYOGZscXNINE8yZFBjZlNzUnMzNWFRNWZFa2R6cHl5d3AwZUZDckNaa05KSWxpWHpfTy1WN0VKQWlxWWY1dDRJ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVU4Q1p6bXZYZ0lsV3N2NVRyWm1vWG1ielpKcFQ0Qy1XemdzcTY1aF9wMTBrSTZuZkphSG8tVzZYMnJBcUc3b0VZUXBBR0ZPdkNYZjhQZWUxRGdfS0lOLWFOdkQ1UDZkampwSHF2OExlNklraGloVS1KUFlOblBKb3g5MzFRZUJYX2R1VDdSd3RGZw?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://mei.edu/report/mena-energy-recap-q3-2026-the-short-term-becomes-structural/",
+      "url": "https://energynow.ca/2026/08/ukraines-attacks-on-russian-energy-sites-what-has-been-hit/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:44Z",
+        "checkedAt": "2026-12-16T01:56:38Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:44Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://mei.edu/report/mena-energy-recap-q3-2026-the-short-term-becomes-structural/"
+        "status": "blocked",
+        "checkedAt": "2026-12-16T01:56:38Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "2534f40991a42ad0816d"
-    },
-    {
-      "publisher": "BurgasMedia",
-      "publishedAt": "2026-12-14T21:13:37Z",
-      "publishedOnMoscow": "2026-12-15",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRktXVDZlclM2TkZ3ck1oYUN2SFB0OWlsY1pieU11QXNpSDRHMHRSNTRqTGRlRzlEOHIxMTh1cUlaVVNaLWRIMjRMOGVBZmxaUkFLLVlZaVhJWkRpMDAyZHFDbFpvcy01Q0VRbXE5YUFwQUdxLWIzeVd2MjNSOThuWlBqd2R4SF9Sb2NfaVlyaVFrangwYklYM0JrT1QxMlJ1VmhGNUxyb2d3SHUzWWE40gG0AUFVX3lxTE9NRkw0ek9NRFdqalJOcG9ud2U4UkVrRW5ITmZiRXZ4T2ZfWXV1Y0JZTHo5Q19IaGdNeTZaNVktXzB4czQ1MVo0blZxRU03UEFhVlYtM1VveFpPakF6RG1leTJoY3NTdlF4dTZhWnFub0dXaHdSRFNUS0FNWjd4WDB0ZWZEa0dDSGJpX1lwUzZKUHFoeTg5QkdGcGcyS05ZLU9wdTRid0ljYjhMVHpuLXZ3Mlo5Vg?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://burgasmedia.com/news/rusiya-obyavi-tri-koledni-prekratyavaniya-na-oganya-v-ukrayna-po-48-chasa?lang=en",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:45Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:45Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://burgasmedia.com/news/rusiya-obyavi-tri-koledni-prekratyavaniya-na-oganya-v-ukrayna-po-48-chasa?lang=en"
-      },
-      "id": "b2866411650c4d5e9f14"
+      "id": "183d00fbb5d825ba1bb0"
     },
     {
       "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-14T19:43:13Z",
-      "publishedOnMoscow": "2026-12-14",
+      "publishedAt": "2026-12-15T22:52:40Z",
+      "publishedOnMoscow": "2026-12-16",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHVLNTRpUVRRclZOZjZwY2VBTktZYkI5eDhMeTBNTVh6S1F1UjhqT3NWZkxyRTVzQ0VVc0Y4RnhYS1N1WGljQkItV2RXMERoRF9JSlM2b1FqWk50YzMxNmQ3VXpFMldPUUtKNzV1aHFYMUYzNFhoRkozNUdEZU1TSmtrT1pla3FIYjBaYnduYi1BcW5iekhkSVVRVHFiWjFIVmYw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYVFuajVzelh4eGdabXZMRHd1ZEctTDVWSnhMYUo0aVdtTmpqVjFVdFNJcVFZeVpYN0l6VmUzS2FuM0FNWmxCTlI5dVJCY3ZuNG9kNkEtV184TWxmdV83Z2FxRVpUNDZwZWprUWpXamFlN213N3BjNzhJT0kwZHo0WUpxeFY1emx5eEM4VVRNcm1hRllmczdicmFRNnlVd21wV21LXzNKOGYzQTJYakRRaWg2eWR5MkFZWFE?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7245657/opasnost-ataki-bespilotnikov-otmenili-v-voronegskoj-oblasti.html",
+      "url": "https://prospect.com.ru/news/7248497/v-voronege-spustya-dva-dnya-potushili-pogar-na-predpriyatii-posle-ataki-bpla.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:47Z",
+        "checkedAt": "2026-12-16T01:56:39Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-15T00:39:47Z",
+        "checkedAt": "2026-12-16T01:56:39Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "c35a8ef69701e8879a83"
-    },
-    {
-      "publisher": "https://theins.press/en",
-      "publishedAt": "2026-12-14T18:14:57Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10LW9wTERsdmNIamFXQi12ZWxpRFlSRlY2NHk1aS0ydmRWa2tsdF80Q0kwaVI4RWFXTFlCeVozdXpIenllTUYtTHZObw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://theins.press/en/news/300645",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:49Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:49Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://theins.press/en/news/300645"
-      },
-      "id": "a5d8e9236f0981b5dd3c"
-    },
-    {
-      "publisher": "Новая Сибирь",
-      "publishedAt": "2026-12-14T17:13:28Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcERZcWNxdkpBY1BNLUhUMENCOUFCQUtPWWJmejVxV003TDZtUXJPQVJrX3F2R3NKNHgyMHN6VFYyTERJTDNKU0RVbm1pUVFMSWlVV2NXZExmNUJXQ1RTa2hkSVJvUlhQSjlMTkxaemF2RjRGdHRrck1TN1VqS2tYc28ta0R3YlJQOTFDY3JGLVI1Z1l3YmNDS1Fkc1B3NV81OTMxaE5vRTY4dnE2X1E?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://newsib.net/novosti/v-novosibirske-s-15-dekabrya-izmenyatsya-marshruty-obshhestvennogo-transporta.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:50Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:50Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://newsib.net/novosti/v-novosibirske-s-15-dekabrya-izmenyatsya-marshruty-obshhestvennogo-transporta.html"
-      },
-      "id": "d893bc687bb179689f42"
-    },
-    {
-      "publisher": "The World Inform",
-      "publishedAt": "2026-12-14T17:05:23Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeEtFaGJzbVlRWGxOeUtxOFFqX01oN2lseWFLX01iQzR1MzJ3d2pTYllTTXZ0b2o2djBDYkpOM080T3JZVE5SeXRNa3lYeEctUFZVdDQyTWE3SkNwMFROaWpYUnVlNEQ2QWtCd3JHNWhzaDBSZUVhQXBfTHdDZExvTEV6Zy1sNjFCcElPVjBYWlF4Z1NTU3pPdHdxNmtWVjh5dl92SFhRS2U2aG5U?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://worldinform.ru/articles/id-v-novosibirske-muzhchina-ranil-16-letnyuyu-shkolnicu-vozle-ostanovki.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:52Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:52Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://worldinform.ru/articles/id-v-novosibirske-muzhchina-ranil-16-letnyuyu-shkolnicu-vozle-ostanovki.html"
-      },
-      "id": "4d59506ceadcf9d0cd56"
-    },
-    {
-      "publisher": "Internazionale",
-      "publishedAt": "2026-12-14T17:01:13Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNFlDZFZ6Y2lVVWFEWVQ4RzB4STJmUEpPNnRqV0txaWtLaXZ2ODVFTXRaWE1MTlVIaktHLUZSNlhoeGM2M29KenNhOW1ya1IyZTJyTVhMb1lacDBmOWpsZ3hfM1RkUm5ndlIyV3ZFRkNrd2FyREVtT25LUi1PcDNial9WVFJBelAtWGZCUTVqZjVZZ2VCUzF6YklwT2Rkc3RwTGljLTJwd0RaS2pnVUkxYy1yTjVRS2RJV3BJVGpHZlM2aWd4dEZyUXpqQURnS3RmczRybQ?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:54Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:54Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply"
-      },
-      "id": "8ace4e011620622bdeaa"
-    },
-    {
-      "publisher": "Русская служба The Moscow Times",
-      "publishedAt": "2026-12-14T16:16:07Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOelJuV3FJSmtVMU1ZV2NHaGg2dkRWRVdyNVAtQzRBdkNVdU9VdjMzT0h3c1hWREZ3Y054S3Bna1pMRHd1Y1RDc3JJVm5YOXRMLW5WUE41N1R4OVJZcVhuQVJ6R0MwSVNuOUlUNHhzU05LTGMxSXhsdXo1Y3FFb3E0dXUtVkQyOHhuaG9rclZmYllUSFhhNl84Y3RtZTNLcHNMc2o1NWNMZWFXbHlnQXYwZEJYZHVoMndNcEJrRzJCRjR3ZFVLYnc?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ru.themoscowtimes.com/2026/12/14/ssha-razreshat-do-18-iyunya-sdelki-v-ramkah-sahalina-2-i-atomnoy-energetiki-rf-a814291",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:55Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:55Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ru.themoscowtimes.com/2026/12/14/ssha-razreshat-do-18-iyunya-sdelki-v-ramkah-sahalina-2-i-atomnoy-energetiki-rf-a814291"
-      },
-      "id": "4fccdbcda79a5781d88e"
-    },
-    {
-      "publisher": "www.irishsun.com",
-      "publishedAt": "2026-12-14T15:27:00Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLWJZUnY1dEx5czJxVWVMNmVsMDRDVXhoNEtyTzlMNXNMU0tBWFNYMTNSSWNmR3VQMW1qQTFMdVJsWThOVGlxV0VrdVl5MG02cDA2M1prSjBxYUU5UUFYN0ZoekJmbXFsbHVHOXFZNjQtLVZtUGRFUEdOR00xanczLXVMSWJJTllsbG9ESk5DcUpWeWZ1WlpOWG1SckIzME1ZeXpxNjUyd0FnbUhkNjZqZ0l3SGh1Y1ZiRlFPN01zWTd2d01UTUdycElPemNXLXk3TFJaM1hkVQ?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.irishsun.com/news/279503646/european-commission-prez-batters-putin-at-g20-says-he-stands-in-way-of-peace-highlights-india-eu-fta",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:56Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:56Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.irishsun.com/news/279503646/european-commission-prez-batters-putin-at-g20-says-he-stands-in-way-of-peace-highlights-india-eu-fta"
-      },
-      "id": "1ec6d2a25269728c9188"
+      "id": "8fc7949baf3d24c1937d"
     },
     {
       "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-14T15:21:25Z",
-      "publishedOnMoscow": "2026-12-14",
+      "publishedAt": "2026-12-15T22:41:46Z",
+      "publishedOnMoscow": "2026-12-16",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkhSX25HT0U1T3FINVpNcm0wSVdrMXRBSEFSWWRsQnFQRzkzcjBHTUd3QTdLeml1SHFHT3VDLWlxMjZ3RENHNHBnc05XRFVoTHhHVzNKSWdJV2lPSkZsMmR6ZW5hXzBTMEdPcVU3Y2hDNDZidWJYVXZtdlNELVRxUUhyVXNkd1NndkhBZldvUVg0WGtDZFZYY1dyU3g4Um5FRGxiWTR1SGxYYkNPR3RIcw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0RzRERTa1BJMHNmOWJZbllzLWNibnViMzRRRDU5STlvWVR6bHNtdlVkTVd0Vl83NllFRk1rdjJDR3Frckdab2Q3dElpcVIzdVQtRUY1S1lRZUtXd2p0dFhoTzBvNU9ZVXNDQVBpcEVYdU51aG1jUkZYMmZuZEJZNExDV0pwMzEyWkZBd2RZcWhVblBLR2lJdg?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7244934/pogar-na-sklade-v-ekaterinburge-ohvatil-12-tys-kv-m-est-postradavshij.html",
+      "url": "https://prospect.com.ru/news/7248458/pogar-v-gostinitse-sevastopol-v-moskve-likvidirovan.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:57Z",
+        "checkedAt": "2026-12-16T01:56:44Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-15T00:39:57Z",
+        "checkedAt": "2026-12-16T01:56:44Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "72d47fba7f74b4f97f00"
+      "id": "595f60c6dde6a84cd5eb"
     },
     {
-      "publisher": "The Insider",
-      "publishedAt": "2026-12-14T15:05:54Z",
-      "publishedOnMoscow": "2026-12-14",
+      "publisher": "Новости Беларуси | БелТА",
+      "publishedAt": "2026-12-15T20:51:23Z",
+      "publishedOnMoscow": "2026-12-15",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9vS2RkUjM0dzI4d3ZIVFpWU1Y0M3FiZGY1UFFKaktxeTA5bHFwb1l2UDJkNmhNVlAxNERkZDJHLXVyczQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHFFdXdibEtzTi1taWpJRHFBbzk1blZHaVRRYnRPeHNQVXpzdHIwSEVpQm85UkJNeklIS0daeHBYUDRyeUp0VzZJZzFTamgzeVpSakZNQVV0SGl2YXdJV1lOMjhxS1Jib3BFYVBSMkdyaGh6MnoxcE95dGRkU2VPb1lCOWtaZk9BQWNNMnVBTHJjX0p3MVp4NXlqcXA1REZZUGRF?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://theins.ru/news/300639",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHFFdXdibEtzTi1taWpJRHFBbzk1blZHaVRRYnRPeHNQVXpzdHIwSEVpQm85UkJNeklIS0daeHBYUDRyeUp0VzZJZzFTamgzeVpSakZNQVV0SGl2YXdJV1lOMjhxS1Jib3BFYVBSMkdyaGh6MnoxcE95dGRkU2VPb1lCOWtaZk9BQWNNMnVBTHJjX0p3MVp4NXlqcXA1REZZUGRF?oc=5",
       "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:39:59Z",
-        "error": null
+        "status": "failed",
+        "checkedAt": "2026-12-16T01:56:48Z",
+        "httpStatus": null,
+        "error": "resolver_response_unrecognized"
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-15T00:39:59Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://theins.ru/news/300639"
+        "status": "unresolved",
+        "checkedAt": null,
+        "httpStatus": null,
+        "error": "original_url_not_resolved"
       },
-      "id": "1424185a7cfccd85ef24"
+      "id": "d4796cfebb469e6e2916"
     },
     {
-      "publisher": "Вёрстка",
-      "publishedAt": "2026-12-14T14:50:07Z",
-      "publishedOnMoscow": "2026-12-14",
+      "publisher": "UNITED24 Media",
+      "publishedAt": "2026-12-15T20:49:34Z",
+      "publishedOnMoscow": "2026-12-15",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81TmVZeUJBSWdUOHloT09Ibk9VSzNydkV5SmdCSHREZ1UtdzhZM21SLVV3alFHSkh6U2g3ODBuT01nQnYySnFLa2kwQWtxbUJ2UnRvYkp1eTJyOF96dEx2ZjhTeDFqTk9RdzdHS0pCdkhOZWV6Qm0w?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://verstka.media/ukraina-zayavila-ob-udare-po-yaroslavskomu-npz",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-15T00:40:00Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-15T00:40:00Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "f75bf5f335b97f6ff1ae"
-    },
-    {
-      "publisher": "www.irishsun.com",
-      "publishedAt": "2026-12-14T14:32:00Z",
-      "publishedOnMoscow": "2026-12-14",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMEE1dFRBbWc0akNxaVpNYkgwMzRUVjJMdzVGdWoxcnAxS3dNMG1BNnl5cWR1SHA5VV9ZVTVJMUtfb3Q5bVNWMURMVTg5YzI5RlBPcWo0akg0YTliZVUtVmhMWEc0YkhiakVVQTdqOU5ILWZfQmNmUkJ6c3MyMkZqcll2aVBlRXBRa1dmU1FjUUJfS1ZoX1dvbVpSOG50SUxGZktobWxUdGFiYndCOFYzVGFGaEVmY2ZZeFozbGhmelNkTzhpNWNQYUlkUGRmQQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOTdDb3M2Y0Ezd29odW9XY25JM3FSSU00R1lyRjFTWEtxMFVnM2FhOTlwN1NfTTFmbk5meUVUay1CRF9pYzRQVVh2ZTY2RUZ6OUktMGJjWXNhTFlHVldsUzNaQ2xTNVBJZkt2bzkySHI5VjlRMl9JYUpGX2ZLbV9NMlNjWmg2SFdEVWp5X3YwRnlCOEdwdkJVTVFLTG1lZmZSclVxMmp0TkhkZEtPT2FjTFpUN21CeUhEYzhrOGl4VUlYdDU0amlRU09iWFFpd3p6ck5lS3FvYms?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.irishsun.com/news/279503552/trump-announces-proposed-oil-deal-with-china-says-us-could-send-crude-to-beijing-for-refining",
+      "url": "https://united24media.com/war-in-ukraine/russia-ends-two-day-lull-in-kyiv-air-raid-alerts-during-g20-with-ballistic-strike-killing-five-25257",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:40:01Z",
+        "checkedAt": "2026-12-16T01:56:49Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-15T00:40:01Z",
+        "checkedAt": "2026-12-16T01:56:49Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.irishsun.com/news/279503552/trump-announces-proposed-oil-deal-with-china-says-us-could-send-crude-to-beijing-for-refining"
+        "finalUrl": "https://united24media.com/war-in-ukraine/russia-ends-two-day-lull-in-kyiv-air-raid-alerts-during-g20-with-ballistic-strike-killing-five-25257"
       },
-      "id": "d920badf911b133cddd3"
+      "id": "972269b74dcb7e05d3e1"
     },
     {
-      "publisher": "ProFinance",
-      "publishedAt": "2026-12-14T14:18:21Z",
-      "publishedOnMoscow": "2026-12-14",
+      "publisher": "Crude Oil Prices Today | OilPrice.com",
+      "publishedAt": "2026-12-15T20:00:00Z",
+      "publishedOnMoscow": "2026-12-15",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUhLQ3U4bkNPamdpbWREZXpZb0FXa2J5eEdSbk12R3NGOWx1NVlBMkpqSVJSaUd5VW10b1U4UkF5cWlib212RDg2dFZ2OUtjZEdDek9CSFpfTnc0U044VFotdHllUHR2NHRwZFlXeWxHQk91QWxaYUlTLWQ4NWtFY2haZDdNS1VoSEZSMU1KQnpvSFN4NG5j?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHNuWGRIbUIyMGlfSjJ4YjUwMFREVmxBUXlBb2dPVm4zSXJaT0U1UlJCLWdqYW1ZYlZCRkozNG1nLVZGT0RVMFlfY010ZVRLUGxyRC00aDhVVWN4cjNnZTEtajl5NTZtbGRtdjh3dDNOTk1XZTY2dVBfQlhSSHpVaFM0bEhjN0ozLWdtekJPNlFpZHdaSmtVdUdkYTc3YTVHUTdCSzlfUDdxTXNi0gGyAUFVX3lxTE1FZzFYZjlZUV81d1BmYXoyNE9sSmRSY01wUnNsVEhXdHpqbTAtUzRhc3pJeWI1dF9aSzFIdjBISTNXRVN5VkFsR05qWGRwWUtRSk5CQ0JCTFdxRmZiLVNnSVI3TW5ZWV9yMkNNcFV2SnR2eTh0WUV0NTRZMVhMQ2ZZZ3ZMSkFJUjBfVEFFc1F2c0ZUN01PbzZyM2FmTUE0S0gwT3FvZkZwd3ZHMV9Mdko5Nmc?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:50Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:50Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html"
+      },
+      "id": "1f02b98a45ba4eb276a3"
+    },
+    {
+      "publisher": "Life.ru",
+      "publishedAt": "2026-12-15T19:33:44Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVXBRV2IxQWVrWm9seDM2dlFfYWxHbEw4MUlveUNKRkVBSHl0ZkZTcGh5U25KLXl1d2VBUGx4NGhEekdWS2NpY3NkZEkyYm0tWF9nb0RhUWw1anAwMnhWSUdCOGk4aUZpWDJTV2RoZTZmcWxLV0NGZUlNdmdYLXdwamRRcnB3QQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.profinance.ru/live/2026-12-14/1001774-dobycha-nefti-v-rossii-vsyo-bolshe-otstaet",
+      "url": "https://life.ru/p/husity-soobschili-ob-atake-na-neboskreb-feysaliya-v-er-riyade",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-15T00:40:02Z",
+        "checkedAt": "2026-12-16T01:56:51Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-15T00:40:02Z",
+        "checkedAt": "2026-12-16T01:56:51Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.profinance.ru/live/2026-12-14/1001774-dobycha-nefti-v-rossii-vsyo-bolshe-otstaet"
+        "finalUrl": "https://life.ru/p/husity-soobschili-ob-atake-na-neboskreb-feysaliya-v-er-riyade"
       },
-      "id": "a0f2fd06143cc34cb567"
+      "id": "98d378bbcca7a38a624b"
+    },
+    {
+      "publisher": "GlobalInfo.az",
+      "publishedAt": "2026-12-15T18:40:17Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG9lNnIwTE9rRl9NNWFBVGJUeS13czBvbld2cnRnTHNBYXZxRmVqUjJXWkh1ZmlPRzBaeVZscEpzdzlsNTc0aFhjZkdZVm1aLVhhYy1NNXpMLU1lM3d1b1ZBMmFnQUdJZ09yTFdoUDdFbks5S2VwMFowODVhRVRuQg?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://globalinfo.az/en/trump-seeks-agreement-on-refining-us-oil-in-china/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:53Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:53Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://globalinfo.az/en/trump-seeks-agreement-on-refining-us-oil-in-china/"
+      },
+      "id": "3afc8e1881ee6d649846"
+    },
+    {
+      "publisher": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-15T18:19:17Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3NtWEJIVVJna2NmeDlzY0E4LVFDa0loeWFtV3JCT0hPYnMxbjBUQ0l3aHJOUmcwVEdaSlVHLS1mNm1FRjVrMnUwamphbnhzSC03bXNieDdQUEtDd3FlTWhscUZjNnNCTzVOQ0dHTXh0VlE1d2RxS3RjQTFLcmtEdjRlaE40N3lQQ0Q3VkM4TWRIYUloX1BWOGZlSGRHNVRhZ0dBMGt1c2xkRExybWtCT01xMFg0UzZIQlM1QnhBNA?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.newsbreak.com/upi-news-510013/5071869796689-trump-to-meet-with-china-s-xi-at-g20-summit-amid-trade-ai-tensions",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:55Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:55Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": true,
+        "finalUrl": "https://www.newsbreak.com/upi-news-510013/5071869796689-trump-to-meet-with-china-s-xi-at-g20-summit-amid-trade-ai-tensions"
+      },
+      "id": "b76595f9f84bc1146c2a"
+    },
+    {
+      "publisher": "TradingView",
+      "publishedAt": "2026-12-15T16:46:49Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0ZyQi1wNFhaQVdKOVpwTXhGdW1XOXBqTG9wNWZRNzNjTkRUSWhBeHhwOFpnTjlwWXRqTklMbmpIVGp2VktRNVYyTHpPRURsemZIaC0zMUM0bXBxWS1QaVp2ZFc2T0ZXSzFNVUNVNGF5czhMMkd1ZXJYbGhTZl9GTmFOZGVzT3NENFVPbTJ2OUVpZzY2Mkh4bjNKSnR6YmpUQzFtVW5scDhsN1R2U3Q1YmVsZ2F6WUNBM1VyZmg1UEg4Zw?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.tradingview.com/news/barchart:ca4928f33094b:0-crude-prices-pressured-as-oil-flows-still-leaving-the-middle-east/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:56Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:56Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.tradingview.com/news/barchart:ca4928f33094b:0-crude-prices-pressured-as-oil-flows-still-leaving-the-middle-east/"
+      },
+      "id": "f46cf3cea6b780bdbe97"
+    },
+    {
+      "publisher": "The New Voice of Ukraine",
+      "publishedAt": "2026-12-15T16:31:00Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQjRmQVkxdDlkRHpPMlczYnNfR0hXdGhLY0Z4QXdHT1pBdmdhc3FjQjFYRlo5dkRNRGpacGZ2Y05kOFpMeFdrT1diT2U1bXJZZTlqU1NIR3dDQXdySkZ6QzVFSGkwTXlhZzBCaFlHRlFaUjlldmNyaXN0OUVxaWI0M3UwcGNmZ2FValRPM2ZGMUVmTXRsREtZOU5FYnBxV2I3aVhmTDNaRERKUndseEEwclE0RHJ6R0hMbVVBaUxDS1hHcWQ2UEHSAcIBQVVfeXFMTWpUNlFOZ3ZrS0pVRVdIRU9jLTduZnh4VDBNM2QxbFBaVUYyRTdBOUt1dTUta2dySERyY1h4RmNnRE5sU2s5b0xMZkRnMVd1THUwOWxoaUVhaFptQWdxb21MYTk0ako0TmRxcjFrMVJ2emlxUE5DbzFJRUp0QThWX183RWRpdGtISmM5bVY2SVNCdEkyNng0eGpXVkhRMjV5VVhYT2JiOVpMZVZtRHJOaVI0V2N3a3VrNkJYbnZLM3NraVE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://english.nv.ua/nation/unmanned-systems-forces-hit-nikolskoye-oil-pumping-station-in-russia-s-tambov-oblast-50668348.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:57Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:57Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://english.nv.ua/nation/unmanned-systems-forces-hit-nikolskoye-oil-pumping-station-in-russia-s-tambov-oblast-50668348.html"
+      },
+      "id": "5b4136d068a8c0f5a2a6"
+    },
+    {
+      "publisher": "EnergyNow.com",
+      "publishedAt": "2026-12-15T15:55:33Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLU4wZS1pbVV2TEJBbXVTU0MwV3FlSk9zS3phS2FIaFdrUWFVVlN4VDY2aUN3VkxJNmM3NEQ4d0F4RHhBdklMUk5BaFZVdXMzN2dWamZ3MzU2aFVVSVlDSkJCQUpNYlkwMmYyS2dESkVDNDlOQndRVnpVb3ZKdzVQV3lhSWE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://energynow.com/2026/08/diesel-prices-surge-on-tightening-global-supply/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:58Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-16T01:56:58Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "380e023fd08d7b090a47"
+    },
+    {
+      "publisher": "UA.NEWS",
+      "publishedAt": "2026-12-15T15:23:03Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdlYzeEo5Q0ltYjdxbGxwcVVlaWxscHBIbnRnRUJvVVBiblI1eHU4cmlUQ0Y3aVpqVE9uLWwtenlLaGEzVGxpb0RmWXNjTVotMFN1c0l5TDBGUDJzdXFVaW9wZW1HV3hZaGk2VUJwbE9IOWZERFNXLVNrX3F2eGZUejV3R3dkUEpRdU41ag?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://ua.news/en/war-vs-rf/u-naftovii-stolitsi-rf-vinik-defitsit-dizelnogo-palnogo",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:56:59Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:56:59Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://ua.news/en/war-vs-rf/u-naftovii-stolitsi-rf-vinik-defitsit-dizelnogo-palnogo"
+      },
+      "id": "3b0bde93369223c31a3e"
+    },
+    {
+      "publisher": "Українські Національні Новини (УНН)",
+      "publishedAt": "2026-12-15T15:17:50Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2JhRFB2aTgzTEx3dDFod0JmSGJydGFzSjdKcXhBWHFkMlRweVZMeVNmY0h0THpMaDRzNFFlS2xlREF0ckloUjlCRFl2REloRElmNm5INF9lRl9KM3g2Q19Xc1V2WkRid1VnUFZZbkhrWlJVNUx5dHd4OWlTbk92VDNZc0ktQUZfeG5PazN2SGhYMVVTRHV2WGNLLUNFOU5QM2pwQjV3WHFyUzJmVGxscnMwanI3U25OdkQxNXVTd184bEdXNW5nY1RGa0VJcUxxa0dQb3NBQ0plWkZLOVgzRTBsSkJWOG_SAeYBQVVfeXFMUDFGNTU5dnV1MmNaVlVOdnN4MlBIMTh4aXpzaHZvcGhwc1BIR2hRVVRUNHV1RUFFY0ZwWHoyaGpWZWRiUmxlb0c5Uklia2tEN0JzOG4xam14VlI4TVBQMl9PaTdEX0tOamZxRC1jZ1dFSFNJQ1dWYUxBVnlEUHBRNTdMT0RScGNhMGxHWXQ4c0tObUV5OE5oUG1ubGx5ZDBBMVFiMnp6YVFYcDVJZUFsRmVRREFhcjdxZ3FiZVB2elNDOE41MnlfNTcwRmVIbGlSZGRXbDJFbFV1UWVJWW5QUDVpZDdkZFE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://unn.ua/en/news/a-diesel-fuel-shortage-has-emerged-in-the-capital-of-russias-main-oil-producing-region-prices-have-soared-to-125-rubles-per-liter",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:57:00Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-16T01:57:00Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://unn.ua/en/news/a-diesel-fuel-shortage-has-emerged-in-the-capital-of-russias-main-oil-producing-region-prices-have-soared-to-125-rubles-per-liter"
+      },
+      "id": "0143026fa2ab6f584ceb"
+    },
+    {
+      "publisher": "ԱՐՑԱԽ ԼՐԱՏՎԱԿԱՆ",
+      "publishedAt": "2026-12-15T15:13:27Z",
+      "publishedOnMoscow": "2026-12-15",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Jalpmd1RJajRVdk5oR2MwdDhoVG82ZWxsNzRhb0NGdzJiUVZOYlVMc280V0NxVjhYbV9pY0N0Yk9SZzdNZE9MTFdTWQ?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://artsakh.news/ru/news/379098",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-16T01:57:01Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-16T01:57:01Z",
+        "httpStatus": 500,
+        "error": "http_error"
+      },
+      "id": "d2326e0fa9e47db4f6f9"
     }
   ],
   "limitations": [
