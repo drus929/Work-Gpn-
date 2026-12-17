@@ -7,488 +7,488 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-16T16:44:08Z",
-  "finishedAt": "2026-12-16T16:44:34Z",
+  "lastAttemptAt": "2026-12-17T12:27:00Z",
+  "finishedAt": "2026-12-17T12:27:23Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-16T16:44:34Z",
+    "finishedAt": "2026-12-17T12:27:23Z",
     "window": {
-      "from": "2026-12-14T16:44:08Z",
-      "to": "2026-12-16T16:44:08Z",
-      "fromMoscow": "2026-12-14 19:44",
-      "toMoscow": "2026-12-16 19:44"
+      "from": "2026-12-15T12:27:00Z",
+      "to": "2026-12-17T12:27:00Z",
+      "fromMoscow": "2026-12-15 15:27",
+      "toMoscow": "2026-12-17 15:27"
     },
     "counts": {
-      "discovered": 105,
-      "eligible": 80,
-      "excluded": 25,
+      "discovered": 112,
+      "eligible": 106,
+      "excluded": 6,
       "checked": 16,
-      "available": 13,
+      "available": 11,
       "unresolved": 0,
-      "omittedByLimit": 64
+      "omittedByLimit": 90
     }
   },
   "window": {
-    "from": "2026-12-14T16:44:08Z",
-    "to": "2026-12-16T16:44:08Z",
-    "fromMoscow": "2026-12-14 19:44",
-    "toMoscow": "2026-12-16 19:44"
+    "from": "2026-12-15T12:27:00Z",
+    "to": "2026-12-17T12:27:00Z",
+    "fromMoscow": "2026-12-15 15:27",
+    "toMoscow": "2026-12-17 15:27"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-14+before%3A2026-12-17&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-16T16:44:08Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-15+before%3A2026-12-18&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-17T12:27:00Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 50,
+      "count": 55,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-14+before%3A2026-12-17&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-16T16:44:09Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-15+before%3A2026-12-18&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-17T12:27:00Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 55,
+      "count": 57,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 105,
-    "eligible": 80,
-    "excluded": 25,
+    "discovered": 112,
+    "eligible": 106,
+    "excluded": 6,
     "checked": 16,
-    "available": 13,
+    "available": 11,
     "unresolved": 0,
-    "omittedByLimit": 64
+    "omittedByLimit": 90
   },
   "items": [
     {
-      "publisher": "ProFinance",
-      "publishedAt": "2026-12-16T14:27:41Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "LIGA.net",
+      "publishedAt": "2026-12-17T12:18:13Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUNfNDlBNkRNX2VZMXpsZlRCMW9RZWFiV1BTTU1iOGljZGdJYlZiRmVFOGFoQWNkNWd2N3VabExMMkQ0ZVdhMC1SUkE2N1VhNWZVYjhMb3hXdkRpNlBXbS16ZjBkX1VTSkJhNkZ2YVpJYTJJTTFycjRXc1BydHc2Wlc0TmplbXBFVkYzejRkU3hZNDZNMWtvX3JaclJNSkdKN3g5Tm1VUEVnYmNsOGtJZER6ZXY?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU1XeHp0R2ZXRG1UX2xnRWV0M1ZyWWhGMThzTUZ4a0ptcVBRMHJQaTFXYnBCbklKakJWN3FuV2d3aVZvVkZwZHVxZ3pvX0ZxZDRURXZxTlhvRTZxM0tTMTBhUmhjci0ydEZsdVl5eFljWkxIZ245LVd0NTZSLU9rRnhPbUU5dTNmT1dERmZVWDRRRlBMLU0yUHhZNDVhdjlXTjlOaFdSeWxxc0FqLTlWSVNPMmxCZ9IBuwFBVV95cUxNeVZEN29VbVFzTWpyOEo0TDN3UHd1ejBsNHoyeVJDSnRMVEloeHNzaE8wOE04RENBclNKVlNPYmR3Z1BUYWthLTZhREVWRUZCVS1id3ZRLUlWeEFKdUMwSEIzbXRtcDBRWllPM2NRMnhwS0tBRmd0TEl5R0JSczdyeGdIN2ZoRVFyQ3hsc1VDTmhSZmpPREFHeHA0YTFyLUFIaXJDRTRILWpNQ285VVppT2N4Uk1pbzRDY01z?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://news.liga.net/en/war/news/ukraine-struck-the-heart-of-the-ryazan-oil-refinery-oil-processing-units-were-hit",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:01Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-17T12:27:01Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "d372b076b79c406302e4"
+    },
+    {
+      "publisher": "LIGA.net",
+      "publishedAt": "2026-12-17T12:18:13Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2lmTzlWUWVSWWNRTV9FZjZIeGxFNld5YU1iNFNnbG40MFN3NHRYZGFXbHZidmZXZkRuRTFSWk5kQnp1U29SZ0I4YnJhcHhLam9hMHRQeTFDTnBqRW1jSUF3R2RyQklCOFlZQkkyVUgtb0pvZGJoVFZZR01MV0ZZY0Vyd0RNaDhKWFdsYUs3U0pkajF0MzdOaENjc2lKSmZOWGZJbFprd2pNWTVMNldwelpaNNIBuAFBVV95cUxPRUs2ZVpOTG5xWENNOGpVZFpJSl9KWkcxV19EZGU0YV9KZUxTNVh6U1hTalVSU3RBUVFTejBDTkRfN29EZWpVNkVGNXhhQmpjYXFBcFczWDBvTnJyREx2ekg3LV95UzFKY1IySXZubnBoOFhSeVY2Q3Y2SDI5Q3NDbGNxdTJ6V0Y0ajhMM1N0SUVBMjJMWTNSY0lvWml2b0x3MmZRbERvRHlhZzZpTDlHeDhkR3BxMkxK?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.profinance.ru/live/2026-12-16/1001855-bloomberg-rossiyskie-npz-uvelichili-pererabotku-nefti-blagodarya",
+      "url": "https://news.liga.net/war/news/ukraina-udarila-v-serdtse-ryazanskogo-npz-porazheny-ustanovki-po-pererabotke-nefti",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:10Z",
+        "checkedAt": "2026-12-17T12:27:02Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-17T12:27:02Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "2f9a792be36878d60c67"
+    },
+    {
+      "publisher": "UA.NEWS",
+      "publishedAt": "2026-12-17T12:15:43Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmluVXU1aWZ5dFQ5UlRHWnNyY1o1OFAwdmk4STlGeWhaWDhsSHdMUnlENVhPVFZ3YllCTUlEQy1oTmthcXltVEQ5NHFqMkY4UElVTlJlMnZGU1hsampGZ3dEdEJZRHMzMFJnMzYxZl92QWJBU3J1NlY0U1YxRUt6XzExV2pqb2dKNEZpTy1aUzBKdno2TEE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://ua.news/en/war-vs-rf/sili-oboroni-ukrayini-urazili-riazanskii-naftopererobnii-zavod",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:05Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:10Z",
+        "checkedAt": "2026-12-17T12:27:05Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.profinance.ru/live/2026-12-16/1001855-bloomberg-rossiyskie-npz-uvelichili-pererabotku-nefti-blagodarya"
+        "finalUrl": "https://ua.news/en/war-vs-rf/sili-oboroni-ukrayini-urazili-riazanskii-naftopererobnii-zavod"
       },
-      "id": "60dd8fffb7d745ba1776"
+      "id": "f3197b471e02f7cc526f"
     },
     {
       "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-16T12:22:56Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publishedAt": "2026-12-17T12:13:40Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXBtNW82Rk1FOHJNNGo1dm1aU0ZSQWxuVTJ0VlRncXN1OWlZTlRpTDFGaDFPanhRbERGUUllNkVxdGZnUGZQY3hWclpRc0xiMXB3aG5LaEtrRWZKOGNsWmdBYlVRN1NXeGYxZW5JX3FFTEhvWDFydFJmSjdIQ0MtMnJCVEhiSWhZZWdHRC1pTWpNSURSbGhDTHk3TDJIb25XbU1pUkNZWHFDWUYtc2RZX2JmS056U2FSTXpv?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHoxVFlySmR0cWVqcFFGZnZrUU9VTVlySVlRTEdWU3dtWWVXTHU0YVpzY1pBYXJncElnUVhFVUF5dTIxUmwwWXNUUzdJY1N6eGJkWUtkZVY4LVoyX0J6UUdKbkUteklZUURjOXBPQ1FIa1ZXd0VmdmhGWVoySEdOY1NNM2NtREJuOUVxWklOTEo1Z2JYY3V2XzVQSkxLQ2hqcXNhQ3lKQjltdzBnUnRTR1BzX2pUd25vXzI2cEN2R2hOdXd0UkhLT0lXOXR6T2tCSFdHX3BtU1FWUQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7249878/v-krasnodarskom-krae-spustya-nedelyu-potushili-pogar-na-obekte-infrastruktury.html",
+      "url": "https://prospect.com.ru/news/7252735/v-ryazani-pri-atake-bpla-postradali-pyat-chelovek-v-ryazani-pri-atake-bpla-proizoshel-pogar-na-promy.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:12Z",
+        "checkedAt": "2026-12-17T12:27:06Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-16T16:44:12Z",
+        "checkedAt": "2026-12-17T12:27:06Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "ac4f9336354a84e4cbcb"
+      "id": "a558325baee5ac0a26b1"
     },
     {
-      "publisher": "Интерфакс",
-      "publishedAt": "2026-12-16T12:20:00Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "RBC-Ukraine",
+      "publishedAt": "2026-12-17T12:10:24Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2Mkp3N0xGMVBsMVgtdFJjanNzcGl4cHNVRnNST2lVQkxmcjJ0N2xLSjZBeWVQLUxYWXpNM0NESnFXLUxXdU54YkhrTdIBS0FVX3lxTFB2Mkp3N0xGMVBsMVgtdFJjanNzcGl4cHNVRnNST2lVQkxmcjJ0N2xLSjZBeWVQLUxYWXpNM0NESnFXLUxXdU54YkhrTQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEl6Ui1BSTBKeHdDc1Byekx4NTd5YTJDU2c5RXVwdmR1VHhNZHQ4UzNOa05PVFlvejBxTVB1NmdLUmJWbm1seHAteFVDbEYtYV9id2FmNU1QZWhPVW81V1RlRlk0MHNnc1Fvc3FJZE5zWnIxbDl1RkstM01teEd4SWw2TXpMM3Q3UVBJSUZPOThsbHFm?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://newsukraine.rbc.ua/news/ukraine-strikes-key-units-at-one-of-russia-1797508823.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:08Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T12:27:08Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://newsukraine.rbc.ua/news/ukraine-strikes-key-units-at-one-of-russia-1797508823.html"
+      },
+      "id": "e5aa714f1cdfd3c7842f"
+    },
+    {
+      "publisher": "Дзеркало тижня",
+      "publishedAt": "2026-12-17T11:51:00Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0tGX05zaEtDTllNbDBPNUh0ZDBPREhfMlJ0RGhuMDlwY1NUVndQNjM3ZEZYdzdEelkxSUZHVFV5b0ZYZFNmREJHbVF4VUZLOXc2NlpVelBSMFpxeTNrZmI0NTBoSjdmWW16NHViQ3BQQlpTZ3c3alh3LW5ma3ZtYWo0eEoyZGNyc1YwWHpYWkdGNlNVTndRWUN3?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.interfax.ru/amp/1136027",
+      "url": "https://zn.ua/war/ukrainskie-voennye-atakovali-odin-iz-krupnejshikh-rossijskikh-npz-video.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:14Z",
+        "checkedAt": "2026-12-17T12:27:09Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:14Z",
+        "checkedAt": "2026-12-17T12:27:09Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.interfax.ru/amp/1136027"
+        "finalUrl": "https://zn.ua/war/ukrainskie-voennye-atakovali-odin-iz-krupnejshikh-rossijskikh-npz-video.html"
       },
-      "id": "e0788bf89b75e1ec80a2"
+      "id": "8a2c4fbcc54166b0c981"
     },
     {
-      "publisher": "Al Jazeera",
-      "publishedAt": "2026-12-16T12:01:11Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "hvylya.net",
+      "publishedAt": "2026-12-17T11:41:02Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:17Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:17Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
-      },
-      "id": "b40b01e006e783ee6db9"
-    },
-    {
-      "publisher": "Euromaidan Press",
-      "publishedAt": "2026-12-16T11:58:14Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeTk5ZzlqTEpPRl9WV2RYNFMxY1JMSjdmcExlTjcyU3IzRU5GUWZRUGN1SVU3YXhyd3FyT3ZPTjN5clM3VDJQd2FTOTFiR0g2UzR6dTRFX0FUTkdlNlhsUDlWWFRvd0lobGdMTUtITTl6MHJaWGtfTWZtQ04tYlZabXNOR08xMzJVU19CSmNieUw0d3lsQnRIM0JIckNlSE9tMTdNcE9GcWJESG4zVWlhVmF5WlRYc3dYVkhtVUZmdE92ekZpcnppa1l2MkV0c240QS1xaVdnVzVfaXhTQXI1dm5iRmN5MVFieDQ0NA?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://euromaidanpress.com/2026/12/16/a-russian-plant-making-cruise-missile-parts-becomes-the-fourth-missile-linked-factory-reported-hit-since-10-december/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:18Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:18Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://euromaidanpress.com/2026/12/16/a-russian-plant-making-cruise-missile-parts-becomes-the-fourth-missile-linked-factory-reported-hit-since-10-december/"
-      },
-      "id": "e60af6e5d07c7de2c19a"
-    },
-    {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-16T11:41:42Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV3JORUNBNTIzazZOUzVlcUk4bURTWFJRMXU4aGczakw2dmY4YTFXU2Nkclk4dkJsdHVoX1hBWEZ6V1VEVm84d0JWQVBkSXpMZFFLMnFYc2dLdm14cUZuN0JQTW8xRklKVmxyLU1PeEFralFmZnBPcTY5OGFYTG1meHEyUzM?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/war/trump-putin-wants-to-make-a-deal-more-than-zelensky",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:19Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:19Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dagens.com/war/trump-putin-wants-to-make-a-deal-more-than-zelensky"
-      },
-      "id": "af96bf510824059cf39a"
-    },
-    {
-      "publisher": "Сибкрай",
-      "publishedAt": "2026-12-16T11:33:03Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAwcy1uZTlya2JSamY3X3VQaVpSdlVIU1pIcEc3UTA5NHlENTNrbXB2ZmlYcEl2ZXZXU2s2QXA4R1bSAUhBVV95cUxNUlhsRm5PcGlPd29Ga1BRYWlHTzF2anRoaTNGWUlleGQwVEp6RUctQ09aVVRQQmk3V0F3OUxXdWVnNjIyZG1hM1o?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVRhZDUzb3JXZ0lNSE03VDV2WkhERmpDdTlReVA2UnFKY2RrU3R3cEQyeVM2ZVNJbjZzN0ZVRFRiaTF6WGFlZUVHd3lIakRkNHVmVUtsa01Rel9ZT00zcjBEMWgwdTZLal9OcEJRbzBCXzN4T0prZUFOd2djOUN4djF6WEZ1RkFVOW5jb1N2T051cGtMSElJZFppYkNUdVRVYmhKM2dVeGhlMWdiOVZ2N1FtRnVNRk96ekZ0RWtTNlA5R1HSAcgBQVVfeXFMTmxLQkpzOC1mZWF1T2w0R3FBeEZUU2g4cUlpREptTjlZWXRITno3VTBzdWVnWG11N0p1RkNCdV8wSXVJSGUxTVBBbVQzMzlfNWFNQm5GUVB2ZmVrcXpadURvbGcxbWt6QmVUa0Z4MTB1SlNoRU1SRHZqTHFqSmR1TDlsRU9JTmtjVV81Q1FWV3BwanFGa1NTeGY2Q3VHdnJaT2tMZGx1X2xCUG5kbUV2ME5ycmlBLTFweHBoX0NjcDlKZW9RM21Id0o?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://sibkray.ru/1/270254",
+      "url": "https://hvylya.net/news/330108-ryazanskiy-npz-zagorelsya-posle-nochnogo-udara-genshtab-podtverdil-porazhenie-i-zavoda-v-permi",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:20Z",
+        "checkedAt": "2026-12-17T12:27:10Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:20Z",
+        "checkedAt": "2026-12-17T12:27:10Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://sibkray.ru/1/270254"
+        "finalUrl": "https://hvylya.net/news/330108-ryazanskiy-npz-zagorelsya-posle-nochnogo-udara-genshtab-podtverdil-porazhenie-i-zavoda-v-permi"
       },
-      "id": "9e7e587ab22c332d4c59"
+      "id": "71e289b59cd1ee0e22cd"
     },
     {
-      "publisher": "Tribune Online",
-      "publishedAt": "2026-12-16T10:58:42Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "uatv.ua",
+      "publishedAt": "2026-12-17T11:41:00Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFRIUU50cFZXOFd1TTZuWDlGbUI0X2ZrYTRCUUpybFN0aERPbW1oUWlmVjVJYmFCRU1ZemtXVTZpaDk1QmtsYUlRWFI3N3pWSXFlYlc1em5WZlRHc0VMMHZIWElGRXRmdnp3Y1FzQ3RlSUVPeGh3SVR6WW1XZDh4X3N30gHWAkFVX3lxTFA2T0NOUWVOSHJlWkFXUVRldmdRMWxWdENXZHJvbzBWcE10RlI0TXI4UHA1S051VEZJMGxpM3JYcTMxblZ0TjdWdnBuTlFzNEpaN1d1TU5PQmgyX0R2bnhyNkRSQm5IYU1QaUVzODJsbGp5N2c2al82SzF1ZVcyb0l5VEhpRnFqaEZLVHVBUkNFVGFoRldGQkpjX1F0OXBLYVRmblRtS0V0LUw4RmN3dDg3bVhOMk9hSWVJNDlNdjFqYmIySE5kY0NldWlqcUVqaUdJalQ2QzFNcTNtUTE3THZKYUlPQUZ3ZWFhdmRZeElwNERyMzU3bUE1Y2JQdmprRTdZenVyZ2cwTTRGdVNnWjhsU2lZMUZZbGdrV1E0TmpHUnRMbG05U2tLX1JhSHFLblYwbWdNRWRnYWtTOV9mTXc1MkdUZ0hZSGpueDVmcDVJam5MTGRyZw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://tribuneonlineng.com/russia-attacks-ukraine-major-prisoner-swap-3404/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:22Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:22Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://tribuneonlineng.com/russia-attacks-ukraine-major-prisoner-swap-3404/"
-      },
-      "id": "0e048820322d3891bd4a"
-    },
-    {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-16T10:36:56Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS2R2UnpZcTNQelNhS2duTTVZeXdfY2dpMXZ3X3M0MXN3WjdmeGg0dGY1NFFSeUVHNzBvVHVpbWhJZ3VCZkoxNWllY3U4TzgwRVI1dzRKYkxlTGJSa09NWGl2Q25rOUNZd1ZfRENCTVlPUWN0MmJSZGNWZ1NXU2diREppUXNnd3dacjg4SEdLY2hXWVpqWkt6TTZUUnpCMmpUSE1Sek1GVFNUeU9SRDI1bmp1VVRqNTNN?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/war/trumps-envoys-refuse-to-call-russias-attack-an-invasion-senator-says-they-need-to-be-fired",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:23Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:23Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dagens.com/war/trumps-envoys-refuse-to-call-russias-attack-an-invasion-senator-says-they-need-to-be-fired"
-      },
-      "id": "de5c82a9b5deebcecb9a"
-    },
-    {
-      "publisher": "The Moscow Times",
-      "publishedAt": "2026-12-16T09:18:56Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTRoNkNGNGxoT1BGTkVfcm13OTk2N1lJSUllMnBXZkgwZ2t0ZjRFMjFvTkw1ZVJCV090OWJjVG5LcURtd2ZrSlk5OWJaV2Y3M20xSnVZMGllSFFSTEdoa2lxZ3NaNEd2aVhyWTRlQ0EtYzBSZkVpQklBVzk2VXpuMEYyRzhNZ1hGaWhaaTlQOWFkTU9YSjh3X2lReGY5UExjLXB6SkFoblU?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.themoscowtimes.com/2026/12/16/worker-killed-in-ukrainian-rocket-attack-on-perm-region-a812537",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:24Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-16T16:44:24Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.themoscowtimes.com/2026/12/16/worker-killed-in-ukrainian-rocket-attack-on-perm-region-a812537"
-      },
-      "id": "d7bed49edc31ebcb560a"
-    },
-    {
-      "publisher": "Agenzia Nova",
-      "publishedAt": "2026-12-16T08:46:29Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxORDBOR093bVhWbmxGbVhFU3J4TG9iYkdvQlVIc3VKWGd0cktqQzRPQ0RLX1lMN2FjZERwU1BocVJpb09CRmdDeUktWVJIc0NmMjNSWHJnZ3NueHJDSnYwWXR5SmpfR1ByNGh3aGhJVG9pQTVKczVmNVUtM3RrX3RJWW1KQjhwYVVlWEREYnVuNUQ5V2I1dkRuODBsZmxSTnNRSnBwVEZfUnJLTEpLWGlYbnpKVmdEb2p1eFNHdG83UHhqZ096NVd0Ql81T3dvQW9jSnpteTFhVndITDVKcm44TnBHUEdNZmRtZEsyUEJwbDFnV1VXQ3ZneWxSVVp5STJEa2FTOHNYaHFFZlRrMTVvMDZTX0plck45dmMxSExULVgxNHYtR2tNSUc0SUNFUTZDTWJObm5RbHVybkVQd2d5N19McEwwWDZmei0yMF9la21xaDFGRUhqQS1oNThPelA4dUctX3o3R2xIRS0tR1hVREJsbnNobUx6Q1ROcGtUc1B0ZWVDdlFqMTRJVlFQX1p4akc4MVJlaElsWlZncWFKZHlqSDFlS3R6c1JfN3M1YXRxLUpjcHdGNkthN2V1MjJ0UERrYkNQUU12eWE4UnpMNU5VYWV1Ukp3T2t5eVZLOUZQN2xWZVRCeGk3cy0yX2VkZXRHSTZuSXJqV2RBbDE2S2RxNktlWkxkNFg4bHQxeTFRWEZ6dXpRaFdpZkhCOVl2RFJhM2s0SVM2SHF0cWtSY3NaakdFRTlSeHd3OUxoZ3NnaGJPNE1PdkZDWm5vazFTVG9aUU1vdUctWndBZHBUYW1INERzMkI0bE81a1Y3cmhtRUY0V0JhdHo5MUx4aW5fMlFTUUI2QWk2b1NjNHdCSnE5MmZaYl96eEtCSTZLQzdLN3llMnJoUG0zRkNYNVRnZi1uY1AyS1NzQVlqYVN4SVp2ZmRwZmRWMmNwazlOTjRTZkNxS1hoUlhNenhCaVdDNXYzTkYxUzJRb0YwV3d5TG1QNHd0aHJHdkwxTU81MFpfMXl4YXdDSHB2RGcwQVRsbkphY0szT25YTHp6ZkhfOHRRT3dGdXNPY2dSaG9tMVNWeG5oOEdFQ19uc3NTSGo1U2l2bWhzaWZTQXRBVlJoRnJGWlF1Zmxab09yR2lHbTIzd2w5NmVocEc1Q2ROZ1VNRk1rcjJDODdGcEZTckkyTUZtVC0zckY3Tnhqd1NSX2p5aFZoR2l3T09WUlZaVDJRejZ0dThRaEpmZHhjMVd0dm9iTzhMUld6dXNBLTYwYURIUjI3cHYtRC1yS3dCRmlleThfdDhFd0FCblFTcmMxcENDdTgtRUdTeDlhM2JRQW0?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGh2WmJsaENKWHBFRWZEdTgxbHZLWjQ5OVVSYWQ5eHZhbERiM21EUXl5TGZ0bF92Mzg5S2M3M253bzZPS0tLV18tcXFUSUx6SVFjX2oxaE9jRGloeVJaNW1wcW9GRUJ2ZFB3QUxXNWR1QllJR0FEWmpLM2xETEVaWks5SlliRFlVRVFPQ001NnoxakY1c3oxbVA4Q2FsMG5NSFdPOU1LZExZSmJCa3RPTjY3Rm5LZkRCLURoTUt3MkZaUWVLMWc?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.agenzianova.com/ru/news/%D0%A1%D0%B0%D1%83%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F-%D0%90%D1%80%D0%B0%D0%B2%D0%B8%D1%8F%3A-%D1%85%D1%83%D1%81%D0%B8%D1%82%D1%8B-%D0%B2%D0%B7%D1%8F%D0%BB%D0%B8-%D0%BD%D0%B0-%D1%81%D0%B5%D0%B1%D1%8F-%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B7%D0%B0-%D1%88%D0%B5%D1%81%D1%82%D1%8C-%D0%B0%D1%82%D0%B0%D0%BA--%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2-%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2-%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D1%81%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%B0-%D0%B8-%D0%BF%D0%BE%D1%80%D1%82%D0%BE/",
+      "url": "https://uatv.ua/udar-po-ryazanskomu-npz-i-detali-ataki-za-1-500-km-v-permi-genshtab-vsu-soobshhil-o-porazhenii-neftezavodov-rf/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:25Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-16T16:44:25Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "3c22e18f83cb8a624d8c"
-    },
-    {
-      "publisher": "DixiNews",
-      "publishedAt": "2026-12-16T08:33:24Z",
-      "publishedOnMoscow": "2026-12-16",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2ZjWHozSFd5TWJyam9XMjBTMFctc1Vrc0kxa2VCYWFlWnNMekstdWZqNDI2VXg0MGs4UmdRWVlVWlZyS1dlQXJEMFdlSDloV1doMlh1VkdEWXRIYkYxbDRjcDRUcS1HNHRPb29hYWFfbmdrOFNJa3ZtcVVGYmpiZlFtT3QxXzRmd1FMbVhqRXV1cFc2TWlXSThFVQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://nsk.dixinews.ru/news/obshchestvo/v-novosibirske-izmenitsya-mesto-ostanovki-gorbolnitsa/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:26Z",
+        "checkedAt": "2026-12-17T12:27:12Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:26Z",
+        "checkedAt": "2026-12-17T12:27:12Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://nsk.dixinews.ru/news/obshchestvo/v-novosibirske-izmenitsya-mesto-ostanovki-gorbolnitsa/"
+        "finalUrl": "https://uatv.ua/udar-po-ryazanskomu-npz-i-detali-ataki-za-1-500-km-v-permi-genshtab-vsu-soobshhil-o-porazhenii-neftezavodov-rf/"
       },
-      "id": "e54c9ea7a1a21dc88e71"
+      "id": "ef3d9cab41ac947e6ae7"
     },
     {
-      "publisher": "Apa.az",
-      "publishedAt": "2026-12-16T08:07:00Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "РБК-Україна",
+      "publishedAt": "2026-12-17T11:34:06Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSmdhNmVZa2xxbkhRUkM3SHRjVjNrck84d25pWjZWbU5sWnVkUmJOWjBiaTJKTkN3YXdZWFZ4Z2RyOWdmeUpjRDBWdThURDIybTJHUVpjUXBOdEd6Q0txQ09xUzRjbkhLMjBhQTItZTFvUVk1QXdxR0FEc1p6dGpRUkhLNVRPd0FqTWRCSUhfODFwM2lXWDNfN2QwdkFoZExyTnZ6SW5pTUd4ZkY3U1VjS3FZcWw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQampHRTBBUjN3cXFFQk1oNTFmREFoU1QtWEd2MFpqc3JCTlJwTG5HS1VWUnAyVmV5SUkyZmx4WHJ6ZVFBc0FiUktndk11eVgteG4xQUhUMEtIWWVOd2czRW5RbEZNdDFvTnA5amlSUjA3SXpncW5zaERQZExvVHBra1g1Z2FmS1RuMHVfSzJhUHF1eU0wNVHSAZsBQVVfeXFMTkxpdlhMVVFBVXdYUGt2UUZ6M1dDQkMtMGZLMVpvWWpEb05ubW5EV1JObVMzNEZpQWJ5WGlMREQzOE5JSDJia3FWaENyZnJFclJ2Tm1kUHBwRW9QWVJQc1hHQzVUbDNGSmIzRTdvcXFidnJwX2x0VHNEZ0tKTlZrWmNLcXNrSEEwTkphSE45VmhYbFZyZzdnRlRwems?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.rbc.ua/ukr/news/ukrayina-roztroshchila-sertse-odnogo-naybilshih-1797506526.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:13Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T12:27:13Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.rbc.ua/ukr/news/ukrayina-roztroshchila-sertse-odnogo-naybilshih-1797506526.html"
+      },
+      "id": "9803359155520eacb687"
+    },
+    {
+      "publisher": "Operativ Məlumat Mərkəzi",
+      "publishedAt": "2026-12-17T11:27:33Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaTRTajNkTmE3Y2swNXdIVGdheDA1dEowUDdTOFRrUFduVUMxbk1WMXdYbWh5di1GWmtZRVZFT2VNQUNCOUJ5b3BSSTZXRVdZZVdldkVVRDV4UWdXN3RocGgweFd5dUxqU0xZeTZWMHIyXzh2d1lsTGlScnlja2VsbHF5Y0VwTGFrcGlVSlZIY0RjNFU?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://en.apa.az/cis-countries/one-killed-seven-injured-in-ukrainian-attack-on-russias-perm-region-updated-542587",
+      "url": "https://operativmm.az/en/post/ukraine-says-two-units-damaged-at-ryazan-oil-refinery/92780",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:28Z",
+        "checkedAt": "2026-12-17T12:27:14Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:28Z",
+        "checkedAt": "2026-12-17T12:27:14Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://en.apa.az/cis-countries/one-killed-seven-injured-in-ukrainian-attack-on-russias-perm-region-updated-542587"
+        "finalUrl": "https://operativmm.az/en/post/ukraine-says-two-units-damaged-at-ryazan-oil-refinery/92780"
       },
-      "id": "47f01e4c5c26e39161b4"
+      "id": "e2a9443264dd14d37313"
     },
     {
-      "publisher": "https://jurisora.ru/",
-      "publishedAt": "2026-12-16T07:59:31Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "Прямий",
+      "publishedAt": "2026-12-17T11:26:08Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aR3NvMnZYWDdCMGJVOFF4WTdBY2Q2TEJIN19ONlNLa3dhX015MEE2T21IUTAwLW1ER1pxQXpSUTc1MUJsem9KYmhqemM5aFZOWUpCVXRjSVdiOU1NWXVRWWR5VDl2LThKNXZ6a2NpVzJLZw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVNBV010bTZpeTJxRmF0WGRkNUtwQ0xDT2o1U3RHeHhTRVVKa2tJTGYxQW8tcGVYMGJVNVBOdTZqN20tenEzWXZnVTl6a3kxakYtZlp3dTJKSm9zaUNmdFJkdVpmNHpKemxBZGJOQUNFLUpNSHVERUhXVlc4SFVWc21DYlNGWVJxZ0ZQbmVtZDRyRmtZLS1oOTVTb2t6WkNWdTlUVlgzWEtHUVVvOFE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prm.ua/en/defense-forces-hit-two-large-oil-refineries-in-russia-what-is-known-about-the-consequences/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:15Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T12:27:15Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://prm.ua/en/defense-forces-hit-two-large-oil-refineries-in-russia-what-is-known-about-the-consequences/"
+      },
+      "id": "1d1264786a6e268d1ea4"
+    },
+    {
+      "publisher": "5.ua",
+      "publishedAt": "2026-12-17T11:23:22Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2ctNS1ZVW9YVW1Ba1ZTc1NHU2plTlZjOEV5dUtkZURWbVRTTThOaTlINXl5SjRuWmhZdjR0NWZoVkpUUDN3M2ZFZmtzWDFOSDdYSTRQMmhsMndwUjN3OFpFRDZ5Q21LX2syaE9FeTdKSzE3TkJDOXVHVFBrVjQwcVdVU1BLV3AyUU9RbnpNZGFiMk0yMFBab2M0OTlzUTFnU25USkJNNGNnUQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://jurisora.ru/ataki-bpla-na-npz-ne-priznayutsya-2026-12-16",
+      "url": "https://www.5.ua/ru/obshchestvo/syli-oboroni-porazyly-dve-kliuchevie-ustanovky-riazanskoho-npz-387824.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:29Z",
+        "checkedAt": "2026-12-17T12:27:17Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-17T12:27:17Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.5.ua/ru/obshchestvo/syli-oboroni-porazyly-dve-kliuchevie-ustanovky-riazanskoho-npz-387824.html"
+      },
+      "id": "25531a677903197904bd"
+    },
+    {
+      "publisher": "Atas.info",
+      "publishedAt": "2026-12-17T11:17:42Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSmplMC1rdlpzYllLbXFJTnoxMVc0VC03cEZFY19SV3REaDZ3ZUpKNGtqaXUwVERwckhRX0tLVlNzYzZwUE1Fc2l4TkUtbUt4UFZtSl9BYnVPUGFnZi1xbW1KeVlfQ3FyTExOb3RHRkNRczcxV3dJRTlkM2pRY1Y5QW14aGtxaWl1eVlZeHVCOVE1Ny1YMjhSREZTaUZyVlk4TUxkR3VHeDRzdmJuQVFTV0stb25EM192a0JEMVZn?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://atas.info/news/2026-12-17/spasli-lyudey-i-pomogli-pri-pozhare-troih-detey-geroev-nagradili-v-novosibirske-5761172",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:19Z",
         "error": null
       },
       "availability": {
         "status": "unavailable",
-        "checkedAt": "2026-12-16T16:44:29Z",
-        "httpStatus": 503,
-        "error": "http_error"
+        "checkedAt": "2026-12-17T12:27:19Z",
+        "httpStatus": 200,
+        "error": "article_text_not_established",
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://atas.info/news/2026-12-17/spasli-lyudey-i-pomogli-pri-pozhare-troih-detey-geroev-nagradili-v-novosibirske-5761172"
       },
-      "id": "df8fe2eddd8a6ef980b8"
+      "id": "901b51152da2d74dee7a"
     },
     {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-16T07:47:00Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "Breakingthenews.net",
+      "publishedAt": "2026-12-17T11:12:00Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbFVrZWk3WHBXa2cyNV9NTW9leHh3TjlYVVl3TWRCaUwzWFZrSnlqdFd5eTJPWnh4QjdWa1ZZNFVQajE4QXpzVWw1ZUtfOEpsUWxlZUxGZ0MwdWlvRUh2RS1zN0hiaEY2dEhvQjNtVUFlNVhVeS0yS0RuU054Vlh3dTYxdzgxMDdiYUtpMDZmVmhOM0hISWJhN2NHZWVjNEhyd0NQcTQwWjVkSXBjMV83NlQ5dkN2eG8?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVVxTGxhTDFpTXVhY1R5WEZFbGhTZVk3bzNJRUM3MnByQ3VBakt0RFhnWDJ4d2ZPLXR4LVpJWVp1REZfWXNTQTBDUXR3aW9BRGYwWVRMU2lnMW5yWGthdEpaclJqeUMtVmVKT2QwU1Itek40ZEdCc3VJRUUwM3RpZEx5RDFfejNVXzVublkybHFYejBfV0ZFYQ?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/war/tally-up-to-a-fifth-of-russias-deployed-iskander-launchers-hit-in-four-months-reports-say",
+      "url": "https://breakingthenews.net/Article/Ukraine-says-it-hit-Russia's-Ryazan-oil-refinery/67796516",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:32Z",
+        "checkedAt": "2026-12-17T12:27:20Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-17T12:27:20Z",
+        "httpStatus": 200,
+        "error": "article_text_not_established",
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://breakingthenews.net/Article/Ukraine-says-it-hit-Russia's-Ryazan-oil-refinery/67796516"
+      },
+      "id": "a3fc2d25e6028cbd5d2f"
+    },
+    {
+      "publisher": "Цензор.НЕТ",
+      "publishedAt": "2026-12-17T11:10:00Z",
+      "publishedOnMoscow": "2026-12-17",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWl5U1hsTVBuSDJKSjJlTWVHV3lZRllfYktFYXlrSFdHenBIcnAzUFRITENWVmJiLTh4QmstUjhuNm8tc2dxdTFyYWtvMFliNjVONzJKNUtNdVRZdlUtMVVmc1RVY1VkV2lGc3MtUkEyWHdtYlJGamMwZlJQWDFQZXRDNERuVlNRVkpjd09DSzBQUXk0MjRMOWx2bFJocWFFbDVyWUZhalB4dlNhT094TF9HZmZMbGNrUmFNTg?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://censor.net/en/news/4039186/ryazan-oil-refinery-was-struck-by-defence-forces-oil-refining-units-have-been-damaged",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-17T12:27:22Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:32Z",
+        "checkedAt": "2026-12-17T12:27:22Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.dagens.com/war/tally-up-to-a-fifth-of-russias-deployed-iskander-launchers-hit-in-four-months-reports-say"
+        "finalUrl": "https://censor.net/en/news/4039186/ryazan-oil-refinery-was-struck-by-defence-forces-oil-refining-units-have-been-damaged"
       },
-      "id": "fd9ca3300b56ecd03696"
+      "id": "880216af3d3459344ead"
     },
     {
-      "publisher": "Радио Свобода",
-      "publishedAt": "2026-12-16T07:43:06Z",
-      "publishedOnMoscow": "2026-12-16",
+      "publisher": "NV",
+      "publishedAt": "2026-12-17T11:06:00Z",
+      "publishedOnMoscow": "2026-12-17",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWdLeFF6c3hSb2lNeEJLcVhOWVozaHR3RThyNjFRdzV3bzU3UmxXZ2ZxUkJtcm80UzhFRk9SanUxV194eWd2RFlpZ2o0U3Y2YUtzbUEtTzJnR1hVTlVSR0JIak1PRlRCa1lvSzZfbWUwVVZLVXg2TjNPMWpIYTZNRVN1VGZ4bWE1TnRXVGk1UGZuOHpSck0zZjIyT0dWcUnSAaIBQVVfeXFMTjNGaGVhSzRUX09MLS1OaXoxUmlHQnJWQVRKWHB4dTdPWHZqd2EwR05iZGNfRDdmLUhzajlMc2RoTmZEd1liS0hJTzlaX2dPaXMtdklpaUZmaWNEUmdQMExydXFBWkd5TlpHdi1kSjBSd0pKdmlGd095dU1uT0ZYaVRaa2ZjWlVGcWM2QUkzY2kzY0xOMTI1bFM0SmdzN0MtRDNn?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0dvaEE4akhtaXdlTGRRYUFJbE1aUUp0NTNjTVNpWmVwOUQ2LXRVczVXUFhMXzNESXNxeVB2UzZJTDNmcTNyZG53Uml2LUh4dU85ZmRoVHJNNEM5akd3eC1aWWowNkNwODNqWHM5eU5CZHNsWTR5dkxRbWd6MFpLeHJPUkdXUlZHQ0FkcTdieUNRbmNiSkNfaXl3WlZmeDR6MTZpWVdjUUNXTXl4VVpmRTVmZTE3YUhMcEHSAasBQVVfeXFMT3NTZ1B6V01Ed2oxRzBSRGFETE9rV2pGRVRzdGNvaDVHd2FPQmVmMUVUM3lKVm0xRm93d2hCTWV2b1czR1d6bk5mR0wyMXRlMWE3SllLVDMyQTdKOHg3NFZKcE84eXJaUjJpU2JsVVBud3lSeWkzTEVtNk44Q3lmY096TVpSZUVwakZsckVVR0hHcUtoYk1QdjhWVjN1S0VVVWNuQUpiYlVqS3Fz?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.svoboda.org/a/permj-podverglasj-raketnoy-atake-postradali-pyatj-chelovek/33921848.html",
+      "url": "https://nv.ua/ukraine/events/ataka-na-ryazan-genshtab-vsu-podtverdil-udar-po-ryazanskomu-npz-17-dekabrya-50668890.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-16T16:44:33Z",
+        "checkedAt": "2026-12-17T12:27:23Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-16T16:44:33Z",
+        "checkedAt": "2026-12-17T12:27:23Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.svoboda.org/a/permj-podverglasj-raketnoy-atake-postradali-pyatj-chelovek/33921848.html"
+        "finalUrl": "https://nv.ua/ukraine/events/ataka-na-ryazan-genshtab-vsu-podtverdil-udar-po-ryazanskomu-npz-17-dekabrya-50668890.html"
       },
-      "id": "1dda56788b3e1db32fb5"
+      "id": "f1aea360647eb0d6997f"
     }
   ],
   "limitations": [
