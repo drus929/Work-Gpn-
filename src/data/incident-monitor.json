@@ -6,9 +6,9 @@
     "localTime": "09:00",
     "cronUtc": "0 6 * * *"
   },
-  "status": "complete",
-  "lastAttemptAt": "2026-12-20T11:41:29Z",
-  "finishedAt": "2026-12-20T11:41:53Z",
+  "status": "partial",
+  "lastAttemptAt": "2026-12-21T14:20:57Z",
+  "finishedAt": "2026-12-21T14:21:30Z",
   "lastSuccessfulRun": {
     "finishedAt": "2026-12-20T11:41:53Z",
     "window": {
@@ -28,125 +28,309 @@
     }
   },
   "window": {
-    "from": "2026-12-18T11:41:29Z",
-    "to": "2026-12-20T11:41:29Z",
-    "fromMoscow": "2026-12-18 14:41",
-    "toMoscow": "2026-12-20 14:41"
+    "from": "2026-12-19T14:20:57Z",
+    "to": "2026-12-21T14:20:57Z",
+    "fromMoscow": "2026-12-19 17:20",
+    "toMoscow": "2026-12-21 17:20"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-18+before%3A2026-12-21&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-20T11:41:29Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-19+before%3A2026-12-22&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-21T14:20:57Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 80,
+      "count": 56,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-18+before%3A2026-12-21&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-20T11:41:30Z",
-      "status": "ok",
-      "httpStatus": 200,
-      "count": 44,
-      "error": null
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-19+before%3A2026-12-22&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-21T14:20:59Z",
+      "status": "http_error",
+      "httpStatus": 429,
+      "count": 0,
+      "error": "http_error"
     }
   ],
   "counts": {
-    "discovered": 124,
-    "eligible": 121,
-    "excluded": 3,
-    "checked": 16,
-    "available": 15,
-    "unresolved": 0,
-    "omittedByLimit": 105
+    "discovered": 56,
+    "eligible": 21,
+    "excluded": 35,
+    "checked": 14,
+    "available": 12,
+    "unresolved": 2,
+    "omittedByLimit": 5
   },
   "items": [
     {
-      "publisher": "NewsCord",
-      "publishedAt": "2026-12-20T10:24:48Z",
-      "publishedOnMoscow": "2026-12-20",
+      "publisher": "OBOZ.UA",
+      "publishedAt": "2026-12-21T13:57:31Z",
+      "publishedOnMoscow": "2026-12-21",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQLUFBYzRGaG5Fa0pLMmhMeU9CZUNsMk9GRUIyYXZfa0ZEdWl1akZLU0NLb2J2YzlFSG9Fbk1UNUZBNkIyelhJdFdBOTc1RFdKRFc1SzVoLWpPMlV1TkJFWTQyN3BDc2ozYWpUTkRkRi1FNTBWTy1SdXIyMG9qWEItNHdUZkY5TWtTRm9Nd1p0ZnZkYnphazNJTGpRN0YyNDl1b0o4c3BoOWNXRThFMHRDNFRnbkFncVdzcXlyMFNDX1lIMHNWSEhfSTc1cjhqRTR4eHJPaVVWbmU4ZHJW?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVmQ2VlI5b3lCM1lNXzdza2Y4SnJUSVVGR1pHa1RVN2lFQm9Pck82eGYzSDNsOU44azJYN3pNZFctZFFBMTFtMHRNV1FBQl9WeXpMR212MzJrMGJiWVBQNkhIN3lmLWEtbk9UMFNQSWk3RVk3NWROOEQzWUQ0QXNlTHQwWlpnZHBnUFFuTnFNTmtGTE9aOERtR2Q5X0FlS3g3RE9iM0hwa2gxOU5mTlB0Zmhnak9pNG1tamU0ZGZxcTFybUZpaV9lQnQ2cHdKVVg0ckwxQTBlUkw4UGhQeGU0Sk9VSi0waHJyYy1sSVNwUWF2MGZSbEhsXzJ30gH-AUFVX3lxTE1hUWRISmNuTWxpa3NRc2M2di1vbUlBbjhwNUVsR3pSZGl1R0lrbUFDYkVKX09keVIwS1lQMUlmaFNzX0pFbnY3SWRWQU9feHM1S0VXQmRxOFpMSVJvNnBRQldteDNZU1p2dkR5RGpZak9lTEYycjVhQkpXcTJKMjhJRmdkdUx5T0NDY3dLXzZEWE1qYTJ6US1qY2lSbHZOaTJNaUFEOXUwUjRCUUZteXFldmJxY2xLMXJiVXhBV0l6ay1KWHNqVXNtaXBvdnhjYjRMbHozZ3ZKZzJfN2h5LVNwcjk3OC1SMGVCUENxTUd6LUpucGVMS1RUWUVVUzZn?oc=5",
       "feedIds": [
-        "google-news-en"
+        "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://newscord.org/article/ukraines-general-staff-says-forces-struck-ilsky-oil-refinery-in-russia--Story_20261220_UkraineSaysItHitOilRf240e905",
+      "url": "https://war.obozrevatel.com/section-war/news-znyshcheno-shche-dva-rezervuary-z-palyvom-zyavylys-dani-pro-naslidky-ataky-na-ilskyy-npz-suputnykovi-foto-21-12-2026.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:32Z",
+        "checkedAt": "2026-12-21T14:21:02Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:32Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://newscord.org/article/ukraines-general-staff-says-forces-struck-ilsky-oil-refinery-in-russia--Story_20261220_UkraineSaysItHitOilRf240e905"
+        "status": "blocked",
+        "checkedAt": "2026-12-21T14:21:02Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "e9b66ca21c3b05ac9adc"
+      "id": "3773cf288aa2e15e298a"
     },
     {
-      "publisher": "Livemint",
-      "publishedAt": "2026-12-20T08:40:18Z",
-      "publishedOnMoscow": "2026-12-20",
+      "publisher": "NV Бизнес",
+      "publishedAt": "2026-12-21T13:48:00Z",
+      "publishedOnMoscow": "2026-12-21",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWo1ME5EWFhweGpvNW5zdVRfaHJ6bXgyQWhXNWY3dGREWTdCMUxKdzVyWk1ta0lxa3VtTW1PU3Bnem5JdkE5Z3BKcEJPQnN4NUxlb2lSM2NGeUNENU5oZFdDNjl3c1NLRE5ob01FOXlZbVgtUWFQYm1qVTJobUs5REtFRVdaZ0hXTUstZFRQOTZzMEpLTWVoVUdBTkU4WFFxb2ZrdnR3UHpGZ0w2bzdzTzZB0gG3AUFVX3lxTE1ReDJXVmVIZFQwbG5nOG1HTVRPQ1dQZHRpbkJMaHVXZWdyOUZJOVdsb29hck1lVHlfMl9DWWFDUkQ1UzR2OW5KQ3V2SUtNODNqWEx5QmhReEVqNFFDNzZiZTliZGNfck81M2pqdjRycE5xdTA3TEtoNE15czhUYjJUSDhNVVF0WXJ2LUVmS29fcmE4UjdKb3B6aWE1MWRTTzM0MHd6M1UzS0pHMXR4cEg5Skh2NEVjaw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGt6QXpVZEtmbXpTZkNuOHk5dUY1cTRPV0Z1TXBIZTY0TFloN2Zhb1p3aGhvb1hZcU5sUjZpV2tjVE5oWEVXVC1uQjJaTkg5Y2p0bmxCOEFWZWNOMmg2X2tjZTQzWkJBVFB4dklFdWlRQmw1b2UyUllRV2lTb3VTc2RNU3U3VU01YXA5a3pLczVCWld3cjU2QUgta3VuOVNuSzNTelN3UXpBbDlTdWkwTno4dHcycTVnQ0tCZGZCamgtYkZP0gG_AUFVX3lxTE15alRaWG4zYXlTS0ZqdDR6QWdzQjk1eHlLZE9DOVpvQ3ZiVm1PVGtxOWJ5QlpYNF9kTk1GNVFxM0xqckZfRzZ5MEt1aFZIdUJEamliR3BDQUpxVjJGRktKUVV1ZUV5RDMyNnJqQWRZRXFRN3pMM1o4U2t1aHVhVWh6NWJtQi1ka1JObk0xOFlyczBGVWxBTExBSEk1bDNwUTQwbFFkT2p3Y1RfTER3TEE3RlIzaE9CRXpNaHMzVUpR?oc=5",
       "feedIds": [
-        "google-news-en"
+        "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.livemint.com/news/world/ukraine-says-it-struck-ilsky-refinery-in-southern-russia-11797756019103.html",
+      "url": "https://biz.nv.ua/markets/dobycha-nefti-v-rossii-sokratilas-do-minimuma-ukrainskie-ataki-vliyayut-na-pererabotku-50669924.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:33Z",
+        "checkedAt": "2026-12-21T14:21:03Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:33Z",
+        "checkedAt": "2026-12-21T14:21:03Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.livemint.com/news/world/ukraine-says-it-struck-ilsky-refinery-in-southern-russia-11797756019103.html"
+        "finalUrl": "https://biz.nv.ua/markets/dobycha-nefti-v-rossii-sokratilas-do-minimuma-ukrainskie-ataki-vliyayut-na-pererabotku-50669924.html"
       },
-      "id": "71dbd23a647f90114ff7"
+      "id": "cc3943ec7e7e41808824"
     },
     {
-      "publisher": "The Moscow Times",
-      "publishedAt": "2026-12-20T08:39:51Z",
-      "publishedOnMoscow": "2026-12-20",
+      "publisher": "NV",
+      "publishedAt": "2026-12-21T09:59:00Z",
+      "publishedOnMoscow": "2026-12-21",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU0x2VjVjOG9RdEtRSl8tUWRWaTdkNlBkZjBwLTljWWo2Yk93YWRTMFJnZ3hFdDFCY2kxdWxfdWZXeG5GOFNCVGtoNDA5Y1ZkeEx3bWs2UGlnRnZEZG0xeEhubkIxM1UxcC1tQ0xtWFNkRWtHc09GZTczUWZWbm1PNDZfeHNsMXc4WVQ2cWYyVkRyMDVaVnpqb21DeDRPRl9lak84QWdhbldma29hb29aa1NqLWk3TXhUQW9j?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUplVk4yUlctU2hTaUNiTnFyUnExSW5WN3dVY29xbWFkbWx4MmNVcHY0NFhGeC1RQm9ldk15cFF6VDVrNWl5OW9rSHRLMy1oNWJhUjRnWkwxS0lBZVFVZHA5YlV4VFpKNDdJT2RDTno5eVNLR1FqS096amVMSkRVVVdHUm1CN1BFYndDUm84Nm5JYmg3QTBQOTRET1dDZ0RDM3VMcGwzWGNyX1dhdWtNNTA3ZXlGT2xGLTd5d3phQzZHYWRzYXlUMVNUNy1jVmxfaUHSAcIBQVVfeXFMTU9kNzQ2T0VlNEkyLVJqaGtOUHBfeFlNTXpDbUQ4WElaNGVmOGhjVkhnNUVQOW1MdlZWcXZEbGEybm1JLXBhVXk0WU9pWXBMS01IMWJaSlF2cFJLTUo5QzB6VmpOTWFtNnA5V2JpcjBlcnh0dExMdFkxdjlmYmxTSFEwOHBfRHJiZVlDMm1xZURSalJvcllGdjFTSHlwZ0xsUDAtV3dBbzAzNFlCMmlydGxfSnRvWjc5OEx4OEJzS1ZRbnc?oc=5",
       "feedIds": [
-        "google-news-en"
+        "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSUplVk4yUlctU2hTaUNiTnFyUnExSW5WN3dVY29xbWFkbWx4MmNVcHY0NFhGeC1RQm9ldk15cFF6VDVrNWl5OW9rSHRLMy1oNWJhUjRnWkwxS0lBZVFVZHA5YlV4VFpKNDdJT2RDTno5eVNLR1FqS096amVMSkRVVVdHUm1CN1BFYndDUm84Nm5JYmg3QTBQOTRET1dDZ0RDM3VMcGwzWGNyX1dhdWtNNTA3ZXlGT2xGLTd5d3phQzZHYWRzYXlUMVNUNy1jVmxfaUHSAcIBQVVfeXFMTU9kNzQ2T0VlNEkyLVJqaGtOUHBfeFlNTXpDbUQ4WElaNGVmOGhjVkhnNUVQOW1MdlZWcXZEbGEybm1JLXBhVXk0WU9pWXBMS01IMWJaSlF2cFJLTUo5QzB6VmpOTWFtNnA5V2JpcjBlcnh0dExMdFkxdjlmYmxTSFEwOHBfRHJiZVlDMm1xZURSalJvcllGdjFTSHlwZ0xsUDAtV3dBbzAzNFlCMmlydGxfSnRvWjc5OEx4OEJzS1ZRbnc?oc=5",
+      "resolution": {
+        "status": "failed",
+        "checkedAt": "2026-12-21T14:21:06Z",
+        "httpStatus": 429,
+        "error": "http_error"
+      },
+      "availability": {
+        "status": "unresolved",
+        "checkedAt": null,
+        "httpStatus": null,
+        "error": "original_url_not_resolved"
+      },
+      "id": "1d2753c887954a4f89de"
+    },
+    {
+      "publisher": "Радио Свобода",
+      "publishedAt": "2026-12-21T08:51:53Z",
+      "publishedOnMoscow": "2026-12-21",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZzNMNmpjQmJDRDZmdVBGT0cwSW5ZLVJTN2w1MEpJV1ZNRFJoUTdFcHlseE4tcVZ2TDExVmMzdHVfUEpoSUwxVDlITWd5dzZvZzZJWVJqTjBVUnZuOEtrQnVBaFBvY2JGWHZvT0lodnVkRlZlekZsRm5qQVNMUHRxd0lkdEZlU25MWWw1QzJFNTUyQ3VNX0pVaHVEb2NtQXJoOVg2LVc1ZDJQczFQbGp4Sl9KMHNfbEHSAboBQVVfeXFMUEtPRmpibWhVUDlySjNxRFU2UWdfd1pyZjRlSUhfRkpwZ29QQlhfY3JUc0Y2UzVhNkdiYXJEUExIeGc2SHdKZldaMU42a3RlX09BQWx0cmNqdTlITVVaRkM3anFOSmtlNUo4ZmdWT3Z5RC12X2hGZU52YzdVemhIbmJIZEVPMC1iQWRucXpJanNRSU1qNmFMUlZ4dVU0TDRmcTFSUXB3dFJ3T1VNNm1oYmZtMFhWb2dSbGpR?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.svoboda.org/a/foto-so-sputnika-na-iljskom-npz-unichtozheny-esche-dva-rezervuara-s-toplivom/33924896.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:34Z",
+        "checkedAt": "2026-12-21T14:21:06Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:34Z",
+        "checkedAt": "2026-12-21T14:21:06Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578"
+        "finalUrl": "https://www.svoboda.org/a/foto-so-sputnika-na-iljskom-npz-unichtozheny-esche-dva-rezervuara-s-toplivom/33924896.html"
       },
-      "id": "d1136bc9bb8a3ebcf14e"
+      "id": "8edf3c57f5a5b5411ff1"
+    },
+    {
+      "publisher": "Новая газета Европа",
+      "publishedAt": "2026-12-21T08:45:49Z",
+      "publishedOnMoscow": "2026-12-21",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2lMTmI0Z29zdThnSVo0TE9FTFo2YXg3TmNIbWM1LVh6bHhLMEVEX1BDS2k3RHNRYlZ4WF9XQWhnLUs2SEtONTRiMWwwSHVCY1hmRTJkZVk4dUp2MUt0bmJBQUN0YlZNTW5FNnpSbi1NWXdxczNHN05oZVFfc1AtaGFKRjNqTGRuV0pjSERVc29HamdGQkHSAZsBQVVfeXFMTlFYakRUd05SbTF3c2wySWFPY0l2T19pUWFpRi1KTTc3ZXBiUEFVTnVrU0NVTmJVWmsyWGdSNjdwRGtJQUk2SVFvOWNKTS14ZlQ1WmRLajRVZkxodS1taXRpdkM1OF9nVXNvNTAwTXFyamFOY1VzaW43ei1RZVpkZFhCcDM5cTh3aFNxb0tnUWVaLUFjelBkRGRHV2M?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://novayagazeta.eu/articles/2026/12/21/drony-na-iamale-goriashchie-npz-i-pustye-sklady",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:07Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:21:07Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://novayagazeta.eu/articles/2026/12/21/drony-na-iamale-goriashchie-npz-i-pustye-sklady"
+      },
+      "id": "b97ec500909411097493"
+    },
+    {
+      "publisher": "Горсайт",
+      "publishedAt": "2026-12-21T02:18:44Z",
+      "publishedOnMoscow": "2026-12-21",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFF5MXNXOVBLeU1vUEZPUFZKR3JXQTJqNlBkWEMzSGVTZXJ4MU5kanV4TlhSV2FXQzg3aXlWcUNqdi02OTdGUUN1OUNYcllmZUFaaXN3RlFWRmxyeXlSRWxkamdrdWd0Q0FETVZRVlZjZUROeGdPaEV6d3hwY3BfZ1BONUxrb2dMSklmLVpLWHRSNUExd3Nwam5Raw?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://gorsite.ru/news/kultura/ostanovku_v_novosibirske_priznali_obektom_kulturnogo_naslediya/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:08Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:21:08Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://gorsite.ru/news/kultura/ostanovku_v_novosibirske_priznali_obektom_kulturnogo_naslediya/"
+      },
+      "id": "461d59819ce52c399622"
+    },
+    {
+      "publisher": "Сибирское Агентство Новостей",
+      "publishedAt": "2026-12-21T01:42:49Z",
+      "publishedOnMoscow": "2026-12-21",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmdyazVXUFY5Vlg0eEMza1VtcXpmcEFZNlVjTHJwakMwUkVQaFF2TjBqUm54d0VwaVN4VEtDX21WSFc4T2RRUGZGUFhRSDF4aXdBaURfTzJ6amJfWXJYU3pVbllqMGh1V0Q5OXpkc1JScXJjRVFRM1FiN3VUcEI2by1WSEJhbXJfV2d4NFFPQTFmN1RkZWxSMkhsaG1KUVZOUEpKN0RRdEtYRWppdFhJZjBGTmZaOS1IelpEbWIxQVlCT29O?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://sibnovosti.ru/news/mozaichnuyu-ostanovku-priznali-obektom-kulturnogo-naslediya-na-prospekte-stroiteley-v-novosibirske/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:11Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:21:11Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://sibnovosti.ru/news/mozaichnuyu-ostanovku-priznali-obektom-kulturnogo-naslediya-na-prospekte-stroiteley-v-novosibirske/"
+      },
+      "id": "29029944759df44bfef0"
+    },
+    {
+      "publisher": "DW.com",
+      "publishedAt": "2026-12-20T18:55:00Z",
+      "publishedOnMoscow": "2026-12-20",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUxva21pazg1NmdIYkM3UGl3bFJPeUVTWXhvUEZ2WlNPckhDdlpOTnE3WUZFSF91amprT3VoVVZ6MERsTGJZaUR0dkNmY192bmFPdDhBZ3NRV1BybXpZMF9FbFB2R3BxRFNBLU9GVDVmRDBVaUwzbHY0SktMUGM3SWk5UktnZFNidlln?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.dw.com/ru/krupnejsaa-ataka-dronov-na-moskvu-i-ee-posledstvia/g-77623058",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:13Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:21:13Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.dw.com/ru/krupnejsaa-ataka-dronov-na-moskvu-i-ee-posledstvia/g-77623058"
+      },
+      "id": "e3b2f6b5f5c52beef573"
+    },
+    {
+      "publisher": "Atas.info",
+      "publishedAt": "2026-12-20T10:44:00Z",
+      "publishedOnMoscow": "2026-12-20",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanFKNUtIbHU3MVRoOWhtOTUtbEs2YVVqNTVVQ2dFVk11ejF4ZzRaaGJ4aW5SNjQzT1pBMWc4aE5wcmFJb1E1dmxrTXdsQktLR2c1U21JcTRYMGJLR2FHQ0lwZm9UZE9za3BESUppZ2ltWm85c3l5WlZNd2k5QkFwQ1JSdkUtOUtDWm5naEFxaXFfTW1LbUE?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://atas.info/news/2026-12-20/v-novosibirske-zagorelas-kvartira-v-zhk-griboedov-5763360",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:14Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-21T14:21:14Z",
+        "httpStatus": 200,
+        "error": "article_text_not_established",
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://atas.info/news/2026-12-20/v-novosibirske-zagorelas-kvartira-v-zhk-griboedov-5763360"
+      },
+      "id": "00fc3e17c24a2b61eb2c"
+    },
+    {
+      "publisher": "Горсайт",
+      "publishedAt": "2026-12-20T10:33:46Z",
+      "publishedOnMoscow": "2026-12-20",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaW1xU1lTSS13REZncERhbENTZEJ6WFFvSF9zT2EzRVZPSGRqZW12RTRfV2NSa05RemltTW80RV9DRVh4SWZWYmYxdUR0eDlMQnM2cWJNZHhBSTY5R05MYUpJRGQ4MUdSTGpxRS1yakFtbWFKbi1JTG9FUTU1OHk5MEs5RUNLd0tpMzAyLVVLY2pYaTBIQnpZNEx0WW04bEFW?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://gorsite.ru/news/proisshestviia/pozhar_proizoshyel_v_vysotke_v_zhk_griboedov_v_novosibirske/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-21T14:21:16Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-21T14:21:16Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://gorsite.ru/news/proisshestviia/pozhar_proizoshyel_v_vysotke_v_zhk_griboedov_v_novosibirske/"
+      },
+      "id": "d876975691d171b51bb1"
     },
     {
       "publisher": "Inbusiness.kz",
@@ -161,12 +345,12 @@
       "url": "https://inbusiness.kz/ru/last/npz-i-aviazavod-na-yuge-rossii-okazalis-pod-udarom",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:35Z",
+        "checkedAt": "2026-12-21T14:21:18Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:35Z",
+        "checkedAt": "2026-12-21T14:21:18Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -185,22 +369,20 @@
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://vn.ru/news-v-novosibirske-ostanovka-prospekt-stroiteley-priznana-kulturnym-naslediem/",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHZMa1dSOU9pb0FrZ01KemtSRTA2ZW5qUTh3OTJ1TU15X0cwU05TN0pOM1VreWYxdHJEcnRHWlhtOF9xTWRzemctVXc4MkpScXFXcWR2N2ZqRFEza0FsS1ZSV0JXdjhaaFoyU1RtZEltU1JiOE1oczc0Mm1wT1V6clI5Z0lHNUF5dWYwMVBMSl9pajNCYlhEaNIBoAFBVV95cUxPTDJoS1NYdm9TTVh4Nm12T3Jya3ZtU0Z0REhRMHZjNEJadGlNdGYzc0IyOWRva2Jwazc1bUpaQWktQUI1LWJZck5QZ0p0Ni1NejlOZjVHV1doS3dsd3YxNTROSVptVHdLbmRnRi10VUtrdVluOU5HS2k2MG1qbGctbDl1LW9CQ2ZCT0lnbHhSTU5FcnN3dnNLcW5FZTZ3eG9x?oc=5",
       "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:37Z",
-        "error": null
+        "status": "failed",
+        "checkedAt": "2026-12-21T14:21:23Z",
+        "httpStatus": 429,
+        "error": "http_error"
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:37Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://vn.ru/news-v-novosibirske-ostanovka-prospekt-stroiteley-priznana-kulturnym-naslediem/"
+        "status": "unresolved",
+        "checkedAt": null,
+        "httpStatus": null,
+        "error": "original_url_not_resolved"
       },
-      "id": "cfe415dd40b27a1dd082"
+      "id": "30f0f715baf443b13f0c"
     },
     {
       "publisher": "Vietnam.vn",
@@ -215,12 +397,12 @@
       "url": "https://www.vietnam.vn/ru/ukraine-xac-nhan-tan-cong-nha-may-loc-dau-nga-gay-hoa-hoan-lon",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:39Z",
+        "checkedAt": "2026-12-21T14:21:23Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:39Z",
+        "checkedAt": "2026-12-21T14:21:23Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -228,33 +410,6 @@
         "finalUrl": "https://www.vietnam.vn/ru/ukraine-xac-nhan-tan-cong-nha-may-loc-dau-nga-gay-hoa-hoan-lon"
       },
       "id": "7486ef3f274413530705"
-    },
-    {
-      "publisher": "Aktualita.co",
-      "publishedAt": "2026-12-20T04:45:33Z",
-      "publishedOnMoscow": "2026-12-20",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02cnZfTEhlSVN6ZURlVXAyck5RdnF2MlRUbEZHdnpOZ0x4anQyUGw2YnUzZ1E0RTg5a1pZQl9iN0RxRUF2TDhtWlFXTUNEWVZOWWtSYjlFeXk5OVp4dXhvU1Q1dVNQNWp1LVZVdmlxUXBQRkpWTzJpckVn?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://aktualita.co/en/world/ukraine-ilsky-oil-refinery-strike-russia",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:40Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:40Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://aktualita.co/en/world/ukraine-ilsky-oil-refinery-strike-russia"
-      },
-      "id": "ce5825bcef691e01df7b"
     },
     {
       "publisher": "Inkorr",
@@ -269,12 +424,12 @@
       "url": "https://inkorr.com/ru/ukrainski-vijska-urazili-ilskij-npz-u-rosii-vinikla-pozeza-mozlivij-udar-po-rostvertolu-v-rostovi-na-donu-359749",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:42Z",
+        "checkedAt": "2026-12-21T14:21:24Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:42Z",
+        "checkedAt": "2026-12-21T14:21:24Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -296,12 +451,12 @@
       "url": "https://digirpt.com/2026/12/19/ilskiy-npz-gorit-sputnik-nasa-podtverdil-dva-ochaga/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:43Z",
+        "checkedAt": "2026-12-21T14:21:25Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:43Z",
+        "checkedAt": "2026-12-21T14:21:25Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -323,12 +478,12 @@
       "url": "https://www.dialog.ua/russia/ukraina-povtorno-atakovala-odin-iz-krupneyshikh-npz-na-yuge-rossii.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:46Z",
+        "checkedAt": "2026-12-21T14:21:28Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-20T11:41:46Z",
+        "checkedAt": "2026-12-21T14:21:28Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
@@ -336,165 +491,6 @@
         "finalUrl": "https://www.dialog.ua/russia/ukraina-povtorno-atakovala-odin-iz-krupneyshikh-npz-na-yuge-rossii.html"
       },
       "id": "5523f79ada2aaab03c9d"
-    },
-    {
-      "publisher": "DW.com",
-      "publishedAt": "2026-12-19T18:48:25Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLTN2OEVDd003bDEyaUd2X3FuZGRnOE03NkV4bkl2XzVHczNUeHkzSzlsMERGUXFNZXNydDRldmp3Z2VLNjRfaEFCYTBiWVdOcUFSN1pZcmMxcHI5TzRDWkVPRUh2RTVRbXNrNkt2NThxdFdPUDY3dlJTNHNDcXRlb3I0ZXJJVE5JZk5uZFk5V2Q?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.dw.com/ru/ataki-vsu-na-npz-v-rossii-celi-udarov-i-ih-posledstvia/g-77214971",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:47Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:47Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dw.com/ru/ataki-vsu-na-npz-v-rossii-celi-udarov-i-ih-posledstvia/g-77214971"
-      },
-      "id": "1ec74f521a14adcf05f0"
-    },
-    {
-      "publisher": "Radio Free Europe/Radio Liberty",
-      "publishedAt": "2026-12-19T18:26:28Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHk4TXpmcTdGVnB1T3U2ci1rbGtLOTBLWGpGQVFYSE84M193dXVJY182d29fbS10bUZ6N0w5NkRNWUpTdmZCWUpZQjlZV1pDMElEOVh3V1R4ZGt1Skl1QkZPU1RzbjYyLXM1OXdNY1FLc2ZodFpnOVZHWFdzLVdkTXU2b1hwTXPSAYoBQVVfeXFMT1ZNdzlwWVNmOGl6R25xakFPdnY3YnVJSE5KU25OVkZONWRJQjh5R3dWY3MyaTFKRmtubEwxQktQenYtSklYb0xqMlgtT3ZtZFlpc3pSYkZ3ZWpnVlY5RUo4Y0x1VzZHazFBMXd5TFZMS3IwMXRPc2lPTVdiUlFQZVY1bVNwQUVLLUNB?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.rferl.org/a/ukraine-russia-shahed-zaporizhzhya-strikes/33924155.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:48Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:48Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.rferl.org/a/ukraine-russia-shahed-zaporizhzhya-strikes/33924155.html"
-      },
-      "id": "a1cde46f76443f4c20d6"
-    },
-    {
-      "publisher": "frontnews.eu",
-      "publishedAt": "2026-12-19T15:37:00Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zYzBRQXpiaC1WNFB0dmM4bkVnaWxOYjFrQnlRcXVrME5MYXV5Q3NUVDVtNDZaM3ZhZVE2Z0lIQWdHSWN1aF9IRTlJR0ZpM3BfWE50Qw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://frontnews.eu/en/news/details/83150",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:49Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:49Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://frontnews.eu/en/news/details/83150"
-      },
-      "id": "4a9d3c68de904cd798c9"
-    },
-    {
-      "publisher": "The Straits Times",
-      "publishedAt": "2026-12-19T15:33:00Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVU1QVzhpaURZTEwyYlpJQTQ4ckJkZHNoVmtUYlJTNjQ5QVVMUDEtcmxQRHVGVVVmc3VfWjFXWTBlOFBFTnpkVTNBU2Z2Wm9xX0gtWjhxclE0cjhsNEh5cFhneEktQlYwc3FZWlJhdmpkZmpPWmMwY2tqdHpWNzZzaEFKSFgyajlBeFJpdjlrUGlWaDNIXzRQem9EZUNCZ2dDYTdEMk9TQ252aTFTYTNkRlAwelZxSDJsUEhLZkRtRDBlcGU2Y3RxLU5R?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.straitstimes.com/world/europe/ukraine-says-it-hit-oil-refinery-in-southern-russia-while-three-injured-in-drone-attacks",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:51Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:51Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.straitstimes.com/world/europe/ukraine-says-it-hit-oil-refinery-in-southern-russia-while-three-injured-in-drone-attacks"
-      },
-      "id": "16c0b624e09aef52fc8e"
-    },
-    {
-      "publisher": "Голос Америки",
-      "publishedAt": "2026-12-19T15:18:49Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWFN2eElEcklGTVR1S3U0S0NqRTdKRnViWHhwWGM2TmM2aXJNTDlnUWFsdlJycWpLRjFGaWxNSGwtN3BpRmxtX3ExYkZna05tUTBnZVhEc2pPcVVoSUlPTm9vdjd2QWQ0NmlGY0tnQXcxckJKMmNXSzJKMmY1SlNLWFBhcWpVS2ZRUm9YLUpSMU00REkzOHN6bmtzbGdQRjZXRXkwZGR0dXhLei1lSmpHd3pRZTB6TnMyZWdEcTZsTnZ5aExrb2xDd3FZaVJnaTNfR2ZkcFNEV18zbjUyd0RWR3ltRS3SAecBQVVfeXFMTUFwNUVmbTFGb29PT2tweXpXQVp4MEFqSzlKUFlJNVV5MlRHZFUtVUhxSFZCZl92THUzREZBN2xIQkFweEJ1M3diSmh3ODE2RnkxQndkTnZUR2x4V3o2bXVZanp3VlpJMTFoQzhuRW11NTJfdUxfMG5Dc3VveGNKVmV1WU5INFZqT29qaHFMLU80SlFNd0Z3OE5pVU1iSmM4eHpDNlFkWFFnVEtGdnd6QkhkUHVQajE4cFN4akJCS3BoaDV2cDZheldFQnk0TjNXaUt0a181V1dUbkhrRmxSckx3dkRDSHNr?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.golosameriki.com/a/ukrainian-forces-struck-an-oil-refinery-in-krasnodar-krai-and-attacked-a-helicopter-plant-in-rostov-on-don/8237872.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:52Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-20T11:41:52Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.golosameriki.com/a/ukrainian-forces-struck-an-oil-refinery-in-krasnodar-krai-and-attacked-a-helicopter-plant-in-rostov-on-don/8237872.html"
-      },
-      "id": "8d7250e525d0b9585f15"
-    },
-    {
-      "publisher": "pogliad.com",
-      "publishedAt": "2026-12-19T14:38:24Z",
-      "publishedOnMoscow": "2026-12-19",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiWGJKNldBaHdUaW9nYnYxaWZSd1JCRnQzQ25oQU84enlyam9OeGY1SXRzWFVWQWNEbkRiN2dKc2oxOVl1cV81T0YzdVJyeXF0YjRjMWVVeFY1U1ZtTU5YM1kyTHNVTlVEeXdwUXdoVnVfV01yNTZLdg?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://pogliad.com/ru/polytyka/syly-oborony-ukrayny-porazyly-ylskyj/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-20T11:41:53Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-20T11:41:53Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "cd26532e18fee469a594"
     }
   ],
   "limitations": [
