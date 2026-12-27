@@ -7,39 +7,39 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-26T12:29:56Z",
-  "finishedAt": "2026-12-26T12:30:34Z",
+  "lastAttemptAt": "2026-12-27T12:42:57Z",
+  "finishedAt": "2026-12-27T12:43:31Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-26T12:30:34Z",
+    "finishedAt": "2026-12-27T12:43:31Z",
     "window": {
-      "from": "2026-12-24T12:29:56Z",
-      "to": "2026-12-26T12:29:56Z",
-      "fromMoscow": "2026-12-24 15:29",
-      "toMoscow": "2026-12-26 15:29"
+      "from": "2026-12-25T12:42:57Z",
+      "to": "2026-12-27T12:42:57Z",
+      "fromMoscow": "2026-12-25 15:42",
+      "toMoscow": "2026-12-27 15:42"
     },
     "counts": {
-      "discovered": 100,
-      "eligible": 81,
-      "excluded": 19,
+      "discovered": 84,
+      "eligible": 70,
+      "excluded": 14,
       "checked": 16,
-      "available": 14,
+      "available": 11,
       "unresolved": 0,
-      "omittedByLimit": 65
+      "omittedByLimit": 54
     }
   },
   "window": {
-    "from": "2026-12-24T12:29:56Z",
-    "to": "2026-12-26T12:29:56Z",
-    "fromMoscow": "2026-12-24 15:29",
-    "toMoscow": "2026-12-26 15:29"
+    "from": "2026-12-25T12:42:57Z",
+    "to": "2026-12-27T12:42:57Z",
+    "fromMoscow": "2026-12-25 15:42",
+    "toMoscow": "2026-12-27 15:42"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-24+before%3A2026-12-27&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-26T12:29:56Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-25+before%3A2026-12-28&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-27T12:42:57Z",
       "status": "ok",
       "httpStatus": 200,
       "count": 53,
@@ -49,449 +49,449 @@
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-24+before%3A2026-12-27&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-26T12:29:57Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-25+before%3A2026-12-28&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-27T12:42:58Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 47,
+      "count": 31,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 100,
-    "eligible": 81,
-    "excluded": 19,
+    "discovered": 84,
+    "eligible": 70,
+    "excluded": 14,
     "checked": 16,
-    "available": 14,
+    "available": 11,
     "unresolved": 0,
-    "omittedByLimit": 65
+    "omittedByLimit": 54
   },
   "items": [
     {
-      "publisher": "OBOZ.UA",
-      "publishedAt": "2026-12-26T11:33:00Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "Business Upturn",
+      "publishedAt": "2026-12-27T11:47:00Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNX3VjUUY1TDhTNFBsZW1ubWI0cm1sTm8ybUtQNnFsQV8tQzFiVnZIOVBMQmpFV2ZKM3BEZWlaUURfWnRyZFNBV2kyU1VDOHd4V0E1OEVNVXg5d2QwWkw4SjRqUjBnTVN4SHIyTWxoRVZpMzdBajd0NnVRNUlqX09VTmxLcWVFUVJ1VkotQlRDX3E1THMzOHpuSXFfNWNrdkJuWmMwN1Fqako0Sm12aGsxSUZZUnMzS3pYZEFvNWhUUW9PenhLb3poclVFQWEtXzUtWkFMNFhYRUczMWdkLUloOU1NZXA2MUR5bUh1YWJpc9IB8wFBVV95cUxOQWFRX2JwdExQWjNqdGN0VVpRVWRScEg3UVRCWVZrZHZKSG5rSjZrOXNLYXg0U2xLRWVFc2k3bVhxVXZYQ1dfcVJSSlRHa0l6SFB1QkNvWWgwQlhuUDcySVVJNDJOaldGaktLT1NnRGI0aDhkTFNaeERkbjR1WHlLUXk3Z2thM29wdzhFcmxodU9vbHZ5UzUwV08wWmRMakRQLWFoM2JUOXY2NzFqd2JUYVByLXAtclM0NVhhVWdzSzNURFFyaXoxQnpxYkR1VVNaUkphTDFoNDdad20ybzNZWGhLNWJEbzFFYzIteDJZSkRWU2M?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://war.obozrevatel.com/section-war/news-ukrayina-mozhe-dobyty-rosiyski-npz-u-2027-rotsi-the-insider-rozkryv-masshtab-problem-dlya-kremlya-26-12-2026.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-26T12:29:58Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-26T12:29:58Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "105f011bd30e6721d17c"
-    },
-    {
-      "publisher": "The Kyiv Independent",
-      "publishedAt": "2026-12-26T10:40:18Z",
-      "publishedOnMoscow": "2026-12-26",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1pnempsT2M4Nmx4eHdLTjhCMFd2ZnFqT1E5ajhlUS1FVXN5TUxVcHZnQWpMSlNsUGdOYnV6cTRVX1l1bG9DVFdDNjFXS2VkSHJLRXBoelhZcmFYZ1ZMZ0Zvc253TmJCUlF0ajBhZWdBRlZ3N0JLbGZoWDQ0VEJxbW96dUdUZw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3VScW9tbDQwdXFyQ3VpbEZQeGdRcVRCZ1RMcDNOZkxQSVN1UGFmc0pLWlFvLTNWcnNfa1EtSV9HQXN5QTJHOGlxTng2YlB2c29CRmJxR2xLeDI4LWZZNGpfR2tvX0Y3OWJHcW9SVjNERGxtMml0MGpKSjlmdlY4cXBiYmJyUXJ2a3Q3bWFQT2JMYXRwSTNXRlZoZUpZbVpNdk4zSHp3X1JGN1RNQ1lEaXFNZ1NVNnJ5aWxldWRLUkpQT2tSbWZXV1hRdw?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://kyivindependent.com/5-of-ukraines-biggest-military-innovations-of-2026/",
+      "url": "https://www.businessupturn.com/usa/markets/us-diesel-prices-fall-below-5-but-gulf-refinery-damage-keeps-fuel-supply-risks-in-focus/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:29:59Z",
+        "checkedAt": "2026-12-27T12:42:58Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:29:59Z",
+        "checkedAt": "2026-12-27T12:42:58Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://kyivindependent.com/5-of-ukraines-biggest-military-innovations-of-2026/"
+        "finalUrl": "https://businessupturn.com/usa/markets/us-diesel-prices-fall-below-5-but-gulf-refinery-damage-keeps-fuel-supply-risks-in-focus/"
       },
-      "id": "14704c73cce26186d755"
+      "id": "354fdeb86f5ba18f93e2"
+    },
+    {
+      "publisher": "Yahoo",
+      "publishedAt": "2026-12-27T10:51:36Z",
+      "publishedOnMoscow": "2026-12-27",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYjg3SlFCRmVZclo3UGxLQ1ZBLWxsOFI3ZUVlRmVvanZDdDd1SWdTMFA5akd0N2ZremoySXFtemFicHNXQ3JLQ2s3bUV2cWVRel9XMWtoM20wRjdYRkZHLVJjM205T2hYZjhRV0x3cmxkR1pTSWFIQXRHR0ZpMy1pMVBWdHN1WFVlWllQYUtPTGZyUQ?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russia-cuts-105136289.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-27T12:43:00Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-27T12:43:00Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": true,
+        "finalUrl": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russia-cuts-105136289.html"
+      },
+      "id": "daac9e060057f99fe6d2"
     },
     {
       "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-26T10:24:16Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publishedAt": "2026-12-27T10:04:14Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSi1hUnp3MWRxWXZLWjVRN0t2a1BBU3VwWWpDZmhZM2JXajlZMGRnNFdoVWVXVDRiOVJLQzVFQ0YxXzZEVkYzUTl1S2xzdEJ1Wm43VWh5Zlk1X1RLOFNCU1c1cmI3S3d5VzJDMnVZTU5Wek9DY2dfaHFGUlJkQUQzM3RJYmNkSnJ6MTh5OERxZkFYWE90?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV24yZkFMRm5EbUtSelRWMG1Zb1FWbHV2Vl9YV2ZIR1VnZ2JuWm5rZE9ETnpKR3ctV3VNS1VWYU56bzJPQ2xLdWxjRFlBTlhlZ0lXNk1OWWlfdzI1dTl1QTNrVGhLUmhoMTNTWFpTQ04zN2dlckVROUpZTHBidl9ETDFzSl9tWFVYa0R4VkExbjNYZUl1d2ZSNzlUOW04bHRqZUFHeUZfb3pBQQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7275321/raskryto-mesto-zapuska-bpla-dlya-ataki-na-rostov.html",
+      "url": "https://prospect.com.ru/news/7277242/energodar-polnostyu-ostalsya-bez-teplosnabgeniya-posle-ataki-vsu.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:00Z",
+        "checkedAt": "2026-12-27T12:43:02Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2026-12-26T12:30:00Z",
+        "checkedAt": "2026-12-27T12:43:02Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "f8247a0e31c0c5341877"
+      "id": "40cad1c6b38193b3c28f"
     },
     {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-26T09:28:27Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "АБН24",
+      "publishedAt": "2026-12-27T10:04:12Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmo3b0NNd0xDekxFTE9fajNFZEJvZ01sbW1EdFQtTFJ4NGZKak9sZnQ2emZUYVpoMWYweWNDZXJQalU3UDMzeksweXlCUTVaOG5jQ0RYS1FGbU9Dd25TX2dpTEtuczFQY2Vib1BoUG5PYjFlanBYQW96dGtvcl82ZDNqeEh4SzhsY0tfZGpzMVFrZXdZWlpOeW1TQTIwaGNlNWJZZnk3aDdRY29jVkdhS2tR?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVnowQ0llcmRUd2Q5c1BYc3ZZcnRXeHJCZEdMWEZYTVgycG5hUnpGc0hlR0lJYnJBOHhISWJtRGdjTVYzM2UxVXlWTGxZclowcVBOaGUzY1FlbXppRWQxcXlXV01GZTJuNXFDajJ5c05iSlU0LWZQRGZTcGlqWE1nMXRLazJvYzY5ZGVhY01aZWR0QmVwN0tFX29vSnV1aWE0bmJRWFZiN21sRzBKeTdZMjhUb1ROV3lIYUVRb3dTQkdKbF8zYXZNdy0wTFZNWnkxaUtWSGxwd1oxazNtWlE?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://abnews.ru/siberia/news/novosibirsk/2026/12/27/v-novosibirske-pri-pozhare-na-sklade-s-palletami-ogon-ohvatil-24-tysyachi-kvadratnyh-metrov",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-27T12:43:03Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-27T12:43:03Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://abnews.ru/siberia/news/novosibirsk/2026/12/27/v-novosibirske-pri-pozhare-na-sklade-s-palletami-ogon-ohvatil-24-tysyachi-kvadratnyh-metrov"
+      },
+      "id": "affc7a325ecbafb0fc8c"
+    },
+    {
+      "publisher": "Красраб!",
+      "publishedAt": "2026-12-27T08:33:14Z",
+      "publishedOnMoscow": "2026-12-27",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BWXBDSGdDbW1pUkJ5cDhDVEI5WVUxaHczdHpUV3Fza0FWSjE0QkNGaTlabUhjZWFkbng0TzJGYjY0MHBjNXVWNVFuNW9CQnVE0gFWQVVfeXFMTjVHVXlRSTB3ODl3eU1KMEk4Vm1ZLWtIZ1V5SXVjem9KNDBPUERPZ1JGNDBhd3ZxOEFodnVQRy01eXFtZGhoaGxaSkVoUG9mODBiTGhVNXc?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://krasrab.ru/news/incidents/61879",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-27T12:43:06Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-27T12:43:06Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://krasrab.ru/news/incidents/61879"
+      },
+      "id": "856ae1647660e8c958f7"
+    },
+    {
+      "publisher": "airpress.kz",
+      "publishedAt": "2026-12-27T08:31:45Z",
+      "publishedOnMoscow": "2026-12-27",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEbWJ6dlU3MTFEb0lORFQxcUJvNnQ2UG44WU9BUE9YZ1QyQWNFQkFfV1NqOVE4WTJEX3lQakx4UnFyWnBaU19wWW9Pa20tN29tUFNtVm1KWjdGRVdmRmp3Q0ZPY0tsb1NQTDJ2WjUxQno2czkwUkN0NzVGemM?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://airpress.kz/incidents/pozhar-almaty-butiki-rynok-severnoe-kolco/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-27T12:43:09Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-27T12:43:09Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://airpress.kz/incidents/pozhar-almaty-butiki-rynok-severnoe-kolco/"
+      },
+      "id": "cbdc251883f661daea97"
+    },
+    {
+      "publisher": "Diari ARA",
+      "publishedAt": "2026-12-27T07:06:49Z",
+      "publishedOnMoscow": "2026-12-27",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaXJFQVR6YTdsd3ptcTR1R2NqdS1LV3puYkFTV3E3eHVkNkRZQkRoOEtJSW1SNU5hSzhtZFJWOHFtekJxeExObG1VaXl5U3ZPSnlsalFsWUJZc3ZaUWpySW45WGVjUlNYZGVMd2JGTjByd3Ztc3N6YUtRUGFkamlPVnJMV3NEY2NLLUFRQUJkMTNPbFdtOVBCdkVxQk4tazROZmh5aXoxWW1lSnRRY2FMYW1wU0tJVHpMUnphZTZGWnVZQ29KN0R2QS1hY1A3SmxldFJ0am1tUXdUcFpz?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/culture/breaking-dishes-and-drinking-ashes-wild-new-years-eve-traditions-around-the-world",
+      "url": "https://en.ara.cat/international/for-putin-the-donbas-gets-stuck-in-his-throat-in-the-worst-year-for-russia-in-the-war-in-ukraine_1_5954594.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:02Z",
+        "checkedAt": "2026-12-27T12:43:12Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:02Z",
+        "status": "blocked",
+        "checkedAt": "2026-12-27T12:43:12Z",
         "httpStatus": 200,
-        "error": null,
+        "error": "paywall",
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.dagens.com/culture/breaking-dishes-and-drinking-ashes-wild-new-years-eve-traditions-around-the-world"
+        "finalUrl": "https://en.ara.cat/international/for-putin-the-donbas-gets-stuck-in-his-throat-in-the-worst-year-for-russia-in-the-war-in-ukraine_1_5954594.html"
       },
-      "id": "bde827d751b30c40075f"
+      "id": "53836a48dda551873ba2"
     },
     {
-      "publisher": "www1.ru",
-      "publishedAt": "2026-12-26T08:58:00Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-27T06:55:15Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUNhWU1fVjNrUnZtS29zYlZEblpOckRPXzZvVUw3eVJYdGNkczV3T21BOGxKdWxscThvX2ZhU1MwRllJUll0RTdxaDF6U3RjSXRRT1NLZEcybGpBSXdVQWswUi1rT04zSndMNFNfakhwNXdRazRIMjdsWUVkdk5WR0puNXFDbURuTkIxS25qOWE4LVMzcms0d1kzU2FJZ09sNWI5N2RrcWk4WkV4ZkJfcU5UUDRpd9IBuwFBVV95cUxPTHZZWWpEMTBvVFN3akMxeWJwaG5wenpld3RGVkZmSlJsdXlmRmV4c09OS2lDYXBQaVBkNzlDcW5BV0NRYjN0MWxyc1RXLWtvaUlSdUthNzl0Vk1HOC1EYlpjTnpUb2FQN29IS1Mtd01lNklRV2hxb3BVNVVUQzJpcDZ3SlluVHhIOE0xbXEtOWxxMHlWT2NseDkxelNwZEJmRm5Rbm42QkM0T0JTbkx3dWNkdVBYWl90TGE4?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTS1ydjNJWEdjc3RWUzl2X2ZQc0pRNkJqdHBNV003YVR0RmVGQ1NLWjhQZ3YtZ2JzdjhSc2sySE9FNVpOc2JVUk5TOXNqX1VnWHhNeU8yek9YQWw2ejlGOTctNXBWSFFVbjVCM2l2U0laQVhRcURQTU5BS0JYMmJJblYtMXZUYWV4Sm1ZcVhnZmMybVdQOWc?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www1.ru/news/2026/12/26/neftepererabotka-polucila-pribavku-novye-ustanovki-zapustili-na-rossiiskix-npz.html",
+      "url": "https://prospect.com.ru/news/7276785/energodar-ostalsya-bez-otopleniya-posle-ataki-vsu.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:03Z",
+        "checkedAt": "2026-12-27T12:43:13Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:03Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www1.ru/news/2026/12/26/neftepererabotka-polucila-pribavku-novye-ustanovki-zapustili-na-rossiiskix-npz.html"
+        "status": "blocked",
+        "checkedAt": "2026-12-27T12:43:13Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "50aff7b7149c6d391bb3"
+      "id": "831f905fc0df365a1e9f"
     },
     {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-26T08:37:43Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "Atas.info",
+      "publishedAt": "2026-12-27T05:30:22Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IS25FSXVOMDZvMUhjSk1sQ290S1l0ZHFsRnVpSFJ2OEVxYkdRRzhtWEpPWFdGcDdQZXp0aFlBNEplMVNyYXdIUkZMa2JLUDE3eWxXTnZiaVhObklzUF9TY2VMZWs0RXRt?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2M4YlBuNkRRLXJraHA4R2RiaVV3bGVicThfSlAwUEhZTUk5UVNWalpnZGpFQzZTd3haaERKTE80bjVsd0lDbV9mb2wyXy12N19xLUtkNU5XRDNBWHNidjRENjFoZ0lvRkk0dkRtTmZUTlMzblF4R3d5MWpJanpZblNBWUhna0FoaXlPT0NaRldCM3QzS0ZjTG5fSFFTUmk5Y0hILWZRODBDN3JsNzlYTUpxc2I2RDJGaDRZ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/knb-astana-90-kg-marihuany/",
+      "url": "https://atas.info/news/2026-12-27/v-novosibirske-potushili-krupnyy-pozhar-ohvativshiy-2-4-tys-kvadratnyh-metrov-5768952",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:05Z",
+        "checkedAt": "2026-12-27T12:43:15Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:05Z",
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T12:43:15Z",
         "httpStatus": 200,
-        "error": null,
+        "error": "article_text_not_established",
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/knb-astana-90-kg-marihuany/"
+        "finalUrl": "https://atas.info/news/2026-12-27/v-novosibirske-potushili-krupnyy-pozhar-ohvativshiy-2-4-tys-kvadratnyh-metrov-5768952"
       },
-      "id": "e25acd0b05e0877ed16e"
+      "id": "b541b69d5bf054d2d2a4"
     },
     {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-26T08:35:16Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "ТСН",
+      "publishedAt": "2026-12-27T05:25:59Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rQVp3YjA2SS1lMjJNRlE3b2UyaEdJQlBFY3BWRmhSNEU4MVhqZlVTamh3d2RKTE5BMXdBNmJpUXZpRXJWb0tDMWxPb1FHaG9OaWVtMnJvZGxEUUlmM1B2Z21xTWJ5LVJfM1laZkpZR3NDVkF1?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1hIZmFmbzVQOUxIOHlnLUZaUVpIODVlMlNzbnRJWXN1MnZjd181SzZ0cWJWMm9fUFJZOHpDZ2o1MDNyNlV5U0JiU3lNUlBRYlluVDNrdU9GdW16akx5dXpoZVBvcG9Malhuc3VzOFVhSlFVSk41bW9nbjktWXlsR01iMjBhRENNR1d3V01yOWpVcFFmbmd1ekJJbG15eE4t0gGmAUFVX3lxTFAyM3hjeElsWUlERXhHVjJEYlA1SWlNZVRBVlY4ekY0NWZQRGxOVS0wekQySC1wc3hLaF9UcEtLcUt1X3NtUHZkd3pyMVRuWExHMHFIb0dIelNhMmRDV3gwbEZoV3NTLUQzTGc2Nm5wS2ZZMnc2R21uQVFseVNBQVlmUG9acjROR3YyZFZyNVdJQjVBdTVFZ0tMVXdRQ3RYU0RpRTAyeFE?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-zhanaozen-sgoreli-14-butikov/",
+      "url": "https://tsn.ua/ru/svit/vzryvy-v-rossii-po-zavodu-otrabotali-ukrainskie-rakety-monitory-3253703.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:08Z",
+        "checkedAt": "2026-12-27T12:43:17Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:08Z",
+        "checkedAt": "2026-12-27T12:43:17Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-zhanaozen-sgoreli-14-butikov/"
+        "finalUrl": "https://tsn.ua/ru/svit/vzryvy-v-rossii-po-zavodu-otrabotali-ukrainskie-rakety-monitory-3253703.html"
       },
-      "id": "6bb0fe56180613005f80"
+      "id": "715540a3addb3ce9817a"
     },
     {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-26T08:35:14Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "ЧС-ИНФО",
+      "publishedAt": "2026-12-27T05:04:17Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LYlBKVmdhQ1BiOTJ4cFJDYU1OLVdSY2xhVDFyZFhMQllrbEU2bFZVemtXay1fMzluWEpweHN2UWhkYWlRRnhkQlVURWh0cU1Genl6YV9oU1VUZEhxTDV0a1dXeDZzOGFjZmRXSDJraUVseDAyb3A5Q0JSOFpHLXM?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3JldDlzUW9FMWFMV2FhZ1gzajVBMkRSN3ZwQURvMjhfdTRxNjc4STViSG5pNVAxZU5tazNoZ3RiZGVfOV8wNE1iSnE4TWRnelliVnY1Qi1qTmFSWU9paWd3ZzlJYkNUbnFqT0hLTlppc1F6R3VCS01pWEUzRklPeV85T2lJZDY4ZjBQQ1RDQQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-obshchezhitie-almaty-gazovye-ballony/",
+      "url": "https://4s-info.ru/2026/12/27/na-sklade-s-palletami-v-novosibirske-proizoshyol-pozhar/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:12Z",
+        "checkedAt": "2026-12-27T12:43:18Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:12Z",
+        "checkedAt": "2026-12-27T12:43:18Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-obshchezhitie-almaty-gazovye-ballony/"
+        "finalUrl": "https://4s-info.ru/2026/12/27/na-sklade-s-palletami-v-novosibirske-proizoshyol-pozhar/"
       },
-      "id": "c80ef915dd45ebc7ee59"
+      "id": "d015b959a72cb8435763"
     },
     {
-      "publisher": "Men Today",
-      "publishedAt": "2026-12-26T06:35:00Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "Om1 Новосибирск",
+      "publishedAt": "2026-12-27T05:04:00Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQkJuM2VkMHJhYkQtemx6RVFhT1lkcXp5d3o5NVJoRlFpZTh2azBhOEhuOFNlcFVkck5iMVNhdFNuQTMwMzdJZDlGRHRZc3JUM0xQclBhUFdUMVZfRmREcjFXQ09QY0ZIUVVETVRZTV82SzRtaVMxak1Ydkd6TzR2NFNnaG1iMVdBWWNpblVIUTRkWjE2WUp1Nm5XVkJ2bWFvX1lYbDhxYXdpbGM5X3FZRVhHdy1XbExjblVtelBhZUdEYzdQYmlvUjlELW94aDhrbzg4RHBST2pHX1ZhaUx1cTh3?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTFMycGhwc09taVdkR0dCRkNKQUlXN0VGVXBmSjVhQXlhU21wbG1SRFlEVTNLeFMyRjBxOXhtSnp3TVRwVFB6OWdlalJnWkQzc1c2cHpJNXk1WGZRbGthY0Vmdy16U3BXWnVLNXRXZ3JFem9nb0laTy1senZqb3ZtVWEyeW55U3YxdDdiVXFLcFdmZU43OTVlZmNmM1RCODJKWVZzX3NCU0VMVGNIM1hyXzktakxkb0VydFFjMC1MQzZ3T0Q2V09RVzJn?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.mentoday.ru/technics/news/26-12-2026/v-rossii-zapustili-novye-moshchnosti-na-npz-zakonchitsya-li-deficit-benzina-v-novogodnie-prazdniki/",
+      "url": "https://www.nsk.om1.ru/news/society/445568-pozhar_na_sklade_v_novosibirske_tushili_dva_poezda_pojavilis_novye_podrobnosti_i_kadry/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:14Z",
+        "checkedAt": "2026-12-27T12:43:20Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:14Z",
+        "checkedAt": "2026-12-27T12:43:20Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.mentoday.ru/technics/news/26-12-2026/v-rossii-zapustili-novye-moshchnosti-na-npz-zakonchitsya-li-deficit-benzina-v-novogodnie-prazdniki/"
+        "finalUrl": "https://www.nsk.om1.ru/news/society/445568-pozhar_na_sklade_v_novosibirske_tushili_dva_poezda_pojavilis_novye_podrobnosti_i_kadry/"
       },
-      "id": "2015d2c664ad9c6f3059"
+      "id": "df3e007c9bf03beb407d"
     },
     {
-      "publisher": "The News International",
-      "publishedAt": "2026-12-26T06:05:00Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "нгс.новости",
+      "publishedAt": "2026-12-27T04:45:23Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONE9oam1ZNEtGc25HeFNfWjdTV0hwbERWcVkxWXBNVmF0MmpBY2p3VGpTQmhWUktZQ1ItTE5VTno4S3dyVGYxV2w2NE0yOFp5WFFJdWVYX1lkQ29OcFR4dEQ2WnN4WFZzZkJKck50aXNqbGxTQW9VX1RzRnhFdURNN2JraXNkRmI0Ql9oYzhWcVpHeEQxemd3VHdTRHljNm9jd28xYl93b3h4VjhRUmRoeGQ4aGNiNkd6bmdabtIBuAFBVV95cUxQSnFHTnZXeW9qUXVValp1STNqckRieTBhMXFTdVFzb3JLRDNUUmYxWHM4cUt0NTVkWW4wRnJUdnpKVWdQUkU0UENBNkVxMkZ5Z1UxcG1oWm5xT1JtQjg5MEdlRUtZQ2VjaUFCcDd4SEo5aEV5Mjc5SWhvZ1lrVjdIaGpESFc1MEpGQTdfZHROTFJ6VmJaXzc2WFFwam1JeC1TMXlIcm9QVEkyczZaRGpIOURDQUxJUmFw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.thenews.com.pk/latest/1429158-at-least-13-killed-in-brazil-retirement-home-fire-in-porto-belo-santa-catarina",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:18Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:18Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.thenews.com.pk/latest/1429158-at-least-13-killed-in-brazil-retirement-home-fire-in-porto-belo-santa-catarina"
-      },
-      "id": "bfacc626efd1e635057e"
-    },
-    {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-26T05:58:19Z",
-      "publishedOnMoscow": "2026-12-26",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QU0YxWlNjNGhlOEhEeHZ6ZFdYOFJabXlQNEV6dzFIZjdHVHdkd2xvTGRyV09XWC1tYlg0TnlEU2xNa3dxMURxRVRrelNDS1N4VmxPdnhmSkh0WlVZdmN5U1BRVnhsTWxVZ1RvWHBCeE5hRDBWeHhCRXk2MA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBTC12NmpYUko2UjRHUVoxTHVDeEd4VkpGN3FPVFl5THBIMkVwbEJ2U2dsXy1idDE2U1o5WHIzRnNNU1BjQ0dVU1pFMlRaV19ObFdSRWEtWGYxVDJUZ3dmWDgtT29kaUwxSG1Z?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-dom-prestarelyh-braziliya-pogibli/",
+      "url": "https://ngs.ru/text/incidents/2026/12/27/76861640/comments/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:19Z",
+        "checkedAt": "2026-12-27T12:43:22Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:19Z",
+        "checkedAt": "2026-12-27T12:43:22Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-dom-prestarelyh-braziliya-pogibli/"
+        "finalUrl": "https://ngs.ru/text/incidents/2026/12/27/76861640/comments/"
       },
-      "id": "c4a48700a43d5d0d58fa"
+      "id": "e0fdd467fda9197876a0"
     },
     {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-26T05:58:16Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publisher": "РИА Твои Новости",
+      "publishedAt": "2026-12-27T04:28:55Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRWlSNDF0SGtycDBoQjZuLXFEZGo3azRnTU1jdkhBSUdjLTF6cDBkX284c3Y5djdTaldfcXBSa19EMDV5b2F4NzVTS1hRdlV5UmtXNW5hdUYwTXh4Y2xBc2ZEMUUzMVc4ZXdKV245RzEtVXRXY1N5ZU5uQnp2Q0E?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZcHFCYUE1N2szX0xvcXJtZlYxSVNJdzN2YkJwU1FUSE5FNzJRSUhuWk1GY2tibWU0Ukl2OTRuNFlSYzJfLVJ6X1lUejU?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/lesnoj-pozhar-novaya-zelandiya-krajstcherch/",
+      "url": "https://youtvnews.com/incident/53825",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:23Z",
+        "checkedAt": "2026-12-27T12:43:25Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:23Z",
+        "checkedAt": "2026-12-27T12:43:25Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/lesnoj-pozhar-novaya-zelandiya-krajstcherch/"
+        "finalUrl": "https://youtvnews.com/incident/53825"
       },
-      "id": "ad7742e56b425cd63a4a"
+      "id": "e109e084e9dceeef861c"
+    },
+    {
+      "publisher": "Дзен",
+      "publishedAt": "2026-12-27T04:19:23Z",
+      "publishedOnMoscow": "2026-12-27",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pWlpUVXVuQVNGcXB2TWFXNk5RdW1BWDFna09zNDFRS3l0S0FCdjRfVTkzeDdoMnh0THdmY3JfWkR4LUFVWDIxUXNn?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://dzen.ru/a/azB_PRU2Vkj6RCSd",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-27T12:43:27Z",
+        "error": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "checkedAt": "2026-12-27T12:43:27Z",
+        "httpStatus": 200,
+        "error": "article_text_not_established",
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://sso.passport.yandex.ru/push?uuid=fe4ba207-d255-4619-9b16-4eadf2fcf031&retpath=https%3A%2F%2Fdzen.ru%2Fa%2FazB_PRU2Vkj6RCSd%3Fis_autologin_ya%3Dtrue"
+      },
+      "id": "caa1bacce02edf90a043"
     },
     {
       "publisher": "Все новости Новосибирской области",
-      "publishedAt": "2026-12-26T05:13:52Z",
-      "publishedOnMoscow": "2026-12-26",
+      "publishedAt": "2026-12-27T04:00:35Z",
+      "publishedOnMoscow": "2026-12-27",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVR1TWVjSm9hVUxrTzNsSWtXNVZmY3RSOUVUblVYQTIyYVl2ZExwaDk2RmhhVW5YNWRKdDhHd3VOaE9lc0Q2ajFVR21NcG84REZQbEkySkJKUE1WYks2QVdKaDRISFNObUoteThNVEd6SERCajZ0cmZPRUxKQkNONmNwUWtXZ3NwcHAxazNJcmR2V09WZ0FEMEhpd9IBowFBVV95cUxNbjZCV3N3bXdwM0l6U1JMM256TlJRMTQtZmZtdlQtNHVKVk41bVJ5dmFBTE5HNUp5QUlfUF9ZNENSQXltN0U1NmlxZHM3ZkMxclR1aERqYjN0a0YzX0w1a1NicDM4T1JTN20xNVUwUW1fc0N5ZUpsXzhERjB0WUxDUmlieTEwcUtWV1F2SXc4MV92eGt4WUMtSmlFTzVia19YeHFv?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVlWaU5kU0tqeU4yajZZUnk4WFVGWmRXUHA0Q0tSa09iYzJXenQ0clM4eWNUbGpWeDNhQjhoeDg0ejdtM2trWVMxdXd3UGhOc2RXajc2dzdsajFFSFV3Rm02Tmg4MC1fbzB5ZHlsQ0tnaVktdmZQbGN3bnRXRUVnbG53NVA5dkhWQXM4bjhBV3p5UjNMc1p3cVZCVWt4Z3BYdVlF0gGrAUFVX3lxTFBWZUVGZjhLcVRXb3Z0ZXRWRU9kSlVseVd2bGRkQ0tuaVZ1U25LbXM0WG1XUkdFRnpjZ0FGamVJWlJyWDZXaGlUT3VOWmR6czhaOGJPQVVqajk0Um9pbFNrTE1ZeU5Sekl6YWh6MXo2MTFRaHpucExQaGI1RDNCRVkzV2o4eklXQVozWEFqTUhQQklORDRFdDlvS1ZOV3hvVV94Z0hsZ3FVMktzcw?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://vn.ru/news-zhenshchinu-dostali-iz-goryashchey-kvartiry-v-kirovskom-rayone-novosibirska/",
+      "url": "https://vn.ru/news-dva-pozharnykh-poezda-privlekli-dlya-likvidatsii-pozhara-na-sklade-v-novosibirske/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:25Z",
+        "checkedAt": "2026-12-27T12:43:29Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-26T12:30:25Z",
+        "checkedAt": "2026-12-27T12:43:29Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://vn.ru/news-zhenshchinu-dostali-iz-goryashchey-kvartiry-v-kirovskom-rayone-novosibirska/"
+        "finalUrl": "https://vn.ru/news-dva-pozharnykh-poezda-privlekli-dlya-likvidatsii-pozhara-na-sklade-v-novosibirske/"
       },
-      "id": "1794d13a59de03d5a4c8"
-    },
-    {
-      "publisher": "Сиб.фм",
-      "publishedAt": "2026-12-26T05:10:00Z",
-      "publishedOnMoscow": "2026-12-26",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0cwQ2d0QUNmTHRQUkxhU3dnejcxUzhWeFVvbHhhNHVyRVVqNFo2X2lxQWVReno3b0FUcVBIWTAzOUhlZU9SSE5BWlI2NzNhQ2hOaDljOUQwSzRqN1pZRTlVb1RHTHZIVEJSejB0OE5CcklYTkl0bHNJXzQtcjkxSExhaUxKcTE3Qm90QVRVaWZacExv0gGaAUFVX3lxTE93Vy14LVpNX2t1dWd1TkNwQzJVXzFVV2F4MXBvVWIySlJGNGdkZWs4VGs0aTF1N3VsdlktdEdlUnFwMGhmVlIzVDhQZGtTc0Z6RmlHM1o5M1NBa01kN2w0a0EwZGpFeTNKei05RVk2ZF9GbjItMXZhZG5FNDJxdFFHTnlhZmdtSmYydFhlMXp2b0lzQVIxZk5tVHc?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://sib.fm/news/2026/12/26/v-novosibirske-pri-pozhare-v-pyatietazhke-spasli-zhenschinu",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:27Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:27Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://sib.fm/news/2026/12/26/v-novosibirske-pri-pozhare-v-pyatietazhke-spasli-zhenschinu"
-      },
-      "id": "b644fdf400b3fb260004"
-    },
-    {
-      "publisher": "The News International",
-      "publishedAt": "2026-12-26T05:00:00Z",
-      "publishedOnMoscow": "2026-12-26",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWJXVWlFU01wdVpVOXlqdTUtS25nd0lUbC0tamdyQ1dDc2twcnQ4MmZiZzlaNE1tYkhUXzRLTDdqb1h4dnJwTEl4MFhOOUJvUFBKdTZDZEV1RFZBZUUxc3pGRzliOTVvMjQ4VHR6cjVMSWJGekZ2ZFFpZHh3bUp6Q1R6dktxUFI1eG5HSFNiY3ZGdHNzaXhEdFktWmNWcWdXSkpZQzNBWTdYYVU0cGZGRktRNU5CNknSAbMBQVVfeXFMT3VyMXNFM3huMGRtSEZpaXhIS1RYemlvVjdYTFNiOGlCMkFOR2lSY25fZEUxSVM3SVhESmx4MTRRWEFUaVB6UlZ0QnFROG0zV0xET2FtT2pYd3RJN25JRU04ZXVRMTVYWjZEeml5aWxhVXd2ZDZmdTJicUJGeGdGazV2UGJXMEFSUEM0RUtGVk1uUmNyN1RSSUV2cjFRWHc2U0NqRGtwbWRNZnVOdk9pMmhQRFU?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.thenews.com.pk/latest/1429155-ecuador-landslides-triggered-by-heavy-rains-kill-at-least-17-in-esmeraldas",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:32Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:32Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.thenews.com.pk/latest/1429155-ecuador-landslides-triggered-by-heavy-rains-kill-at-least-17-in-esmeraldas"
-      },
-      "id": "13544a3c6f105ce592ec"
-    },
-    {
-      "publisher": "The News International",
-      "publishedAt": "2026-12-26T04:49:00Z",
-      "publishedOnMoscow": "2026-12-26",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEp5anpBZ01sVFRselI4Sl9oNWdJcmxfb1J1SkxZTWZUUTh5RnRieHZPNlFSOTF1NVJjMlk0Y2pUOUhpRlh4X3hPdHgwT3RtRFBwS3ZNazhockFxQmloR3hWRVp3T1NCUXl6dGhUd1ozSWNQSDBSX1h4WFVQVks5Z1NIVm9WVUd2RVQ3T1JOalA4cV9pWllyNnBLbnJ6blJXc3J5aXhESlDSAaQBQVVfeXFMT2ZVSnRMMmNYajdxdWRQUnlqTThUTlE2VzM0RFRzQV9tWlB1M21yUmZnalk0X3dWSDJjQ3JfRmtKTkdRTjZPUkttYTRVN3VaMlE1aEJ3ektHQ2g1RnpPXzNTeDI2MWJFVC1XbjRtRkMtVERNc01EdzJVanVEejNkOU1Md0J0WmI3VkZlN3p0cm84N1dNR0R4Si1lNnpOd2Y2ZG1saUs?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.thenews.com.pk/latest/1429038-russian-says-new-refinery-units-will-boost-domestic-fuel-supply",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-26T12:30:33Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-26T12:30:33Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.thenews.com.pk/latest/1429038-russian-says-new-refinery-units-will-boost-domestic-fuel-supply"
-      },
-      "id": "ec5ab0db1f7d785f65d5"
+      "id": "04621f99952b136bccea"
     }
   ],
   "limitations": [
