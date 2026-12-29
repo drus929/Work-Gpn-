@@ -7,488 +7,492 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-28T15:40:07Z",
-  "finishedAt": "2026-12-28T15:40:34Z",
+  "lastAttemptAt": "2026-12-29T14:37:06Z",
+  "finishedAt": "2026-12-29T14:37:36Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-28T15:40:34Z",
+    "finishedAt": "2026-12-29T14:37:36Z",
     "window": {
-      "from": "2026-12-26T15:40:07Z",
-      "to": "2026-12-28T15:40:07Z",
-      "fromMoscow": "2026-12-26 18:40",
-      "toMoscow": "2026-12-28 18:40"
+      "from": "2026-12-27T14:37:06Z",
+      "to": "2026-12-29T14:37:06Z",
+      "fromMoscow": "2026-12-27 17:37",
+      "toMoscow": "2026-12-29 17:37"
     },
     "counts": {
-      "discovered": 91,
-      "eligible": 81,
-      "excluded": 10,
-      "checked": 16,
-      "available": 11,
-      "unresolved": 0,
-      "omittedByLimit": 65
+      "discovered": 100,
+      "eligible": 92,
+      "excluded": 8,
+      "checked": 15,
+      "available": 14,
+      "unresolved": 1,
+      "omittedByLimit": 76
     }
   },
   "window": {
-    "from": "2026-12-26T15:40:07Z",
-    "to": "2026-12-28T15:40:07Z",
-    "fromMoscow": "2026-12-26 18:40",
-    "toMoscow": "2026-12-28 18:40"
+    "from": "2026-12-27T14:37:06Z",
+    "to": "2026-12-29T14:37:06Z",
+    "fromMoscow": "2026-12-27 17:37",
+    "toMoscow": "2026-12-29 17:37"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-26+before%3A2026-12-29&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-28T15:40:07Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-27+before%3A2026-12-30&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-29T14:37:06Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 55,
+      "count": 53,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-26+before%3A2026-12-29&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-28T15:40:08Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-27+before%3A2026-12-30&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-29T14:37:06Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 36,
+      "count": 47,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 91,
-    "eligible": 81,
-    "excluded": 10,
-    "checked": 16,
-    "available": 11,
-    "unresolved": 0,
-    "omittedByLimit": 65
+    "discovered": 100,
+    "eligible": 92,
+    "excluded": 8,
+    "checked": 15,
+    "available": 14,
+    "unresolved": 1,
+    "omittedByLimit": 76
   },
   "items": [
     {
-      "publisher": "5.ua",
-      "publishedAt": "2026-12-28T15:04:21Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObEFKMC1xRFR2VFh5SkdURzRZUXdTOExjWVliaF9SWEFqQ0FscVRlV0prYmJUMVFsVEZqTEg5cmR6SEJlSy1KZkRNUG9VMi1XMmhTUXFDUW4wcUVPSjg1Ump2WWMxY0F4cU1CWTR1RTlLcUQ1MWEtb0owUDA0Um4tMVotZ1dxd2kyWXRhbnhCSWo3LTRaR05wVHhaR1lucVZ5OV9lV0R1czFHMWJSa0F6QmtJNUc2ekNRZ2hrMjd5aGtHRFkzdnF1eDRRM2JadHk0UXFqaGdPMUpzUEVwVXlaVUhmVVZQT0xRbXZMVlBFdnlCMjN1cXp4RzFLczY5LTRIRFEwdWdyQzk0UQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.5.ua/ru/obshchestvo/syli-oboroni-nanesly-udar-po-smolenskomu-avyazavodu-hde-proyzvodiatsia-raketi-dlia-atak-po-ukrayne-v-henshtabe-soobshchyly-podrobnosty-388342.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:09Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-28T15:40:09Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.5.ua/ru/obshchestvo/syli-oboroni-nanesly-udar-po-smolenskomu-avyazavodu-hde-proyzvodiatsia-raketi-dlia-atak-po-ukrayne-v-henshtabe-soobshchyly-podrobnosty-388342.html"
-      },
-      "id": "b12e8c6932a3e3f409a8"
-    },
-    {
-      "publisher": "The New Voice of Ukraine",
-      "publishedAt": "2026-12-28T15:03:00Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRzFPeGdmTVZfd0daTHpna0Q0NVk4Z0Z3VW1UeGxHbllQMHA1RGVUX2lOZ01PRnFFZGhIZFVqTVd0bUg2TlJob2tscW5sMVVTRDJFbFlab0hWUDFuMFFNazBMdm9zYTFrd0VnWVRGSVJfRUxUSzFHS2hJZjlvREdZcXQ0Q2k3aWE1NHZpQm52WEk0MUZKR2dJaW1ONko5MHF1Wm0zS1o0R1l6QnZ1azRobmp30gGrAUFVX3lxTE5rX2p2ZXlvVl9FX2lTamtYeTRQQm5SSzVuVVhVYko5NDFiSkItbU9DTmMxYXBSbklNTloyc1VlUUhXSXBPVXphdE9IVjMtNEVQeG1saWtuT1dKRDZlbzNsRTlLTVhpY191bHFFZUF1RUExRXVQZXJlcEpPeV9SaENIR3Q3MTVQd1prRUUzdmFxV3NhTHZ2WkU4UE5ZUkxaVUhvNHo5LWMzdjE5dw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://english.nv.ua/business/russia-s-indonesia-oil-plans-fail-as-china-india-take-80-of-exports-50671446.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:12Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-28T15:40:12Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://english.nv.ua/business/russia-s-indonesia-oil-plans-fail-as-china-india-take-80-of-exports-50671446.html"
-      },
-      "id": "6c5298867988bf25b2b1"
-    },
-    {
-      "publisher": "Мойка78.ру",
-      "publishedAt": "2026-12-28T14:56:37Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWhoOE1nc0lpQm0zOFBvdlZkbEt2aXhtQVF1SEJONW1rQW15a3ZPMXE4Vi14bDk4ZXVvR1U4c194N1VBZklGS2htWF96MC1TbHRESEdaZkU0Tl9LMUl4UkZSRGdDTjVxVUNnaFV6Sm9EUFRSOEtFUVZMNUtDd25NYTFJTXdzTjN4dG5oNjlFNzMtYlJBdC02TmxmeHc?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://moika78.ru/news/2026-12-28/1398851-novak-zashhita-rossijskih-npz-vyshla-na-novyj-uroven/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:13Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-28T15:40:13Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://moika78.ru/news/2026-12-28/1398851-novak-zashhita-rossijskih-npz-vyshla-na-novyj-uroven/"
-      },
-      "id": "d2cfd52224b98d252636"
-    },
-    {
       "publisher": "Dagens.com",
-      "publishedAt": "2026-12-28T14:30:00Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publishedAt": "2026-12-29T13:39:05Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXljdHBlMHM1ekt2VEE3bXZTOEZqU1YzenNHOXRsb0VVQUYzZzExNzR2ZWxXaG42aG1XWm9jNVM0cmxleWJyWjlOdUtSQUJwZEYybFhnZWowanNjblRiZWVrVUxtTVBhQzh2Q0p5UUMzLVV6MjJyUEhaU1ZQQkVUMWRMQVV4NGRvVTZ2ZWIzYVM?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGF5eENfWHN4aDhnWGdMX0dpTWl0ZlMzVXFxT1loUlpfbGJOMkMzcHl0S0c4WXRPOUEtS3NyWk1iTTdONTRFUDJkc2t3LU5malQ3MFc5aTFWekxrT2pKY1hvMUl5OHU3VFFpLXFLMEE2YXV3Rkk4S080SFI1YVNubWRwcGxrVTFMQnhpb3NoVlhFb0djZGxoMjRic2g3MnBUUjVF?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/news/former-cia-analyst-warns-trumps-cuba-attack-could-be-a-trap",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGF5eENfWHN4aDhnWGdMX0dpTWl0ZlMzVXFxT1loUlpfbGJOMkMzcHl0S0c4WXRPOUEtS3NyWk1iTTdONTRFUDJkc2t3LU5malQ3MFc5aTFWekxrT2pKY1hvMUl5OHU3VFFpLXFLMEE2YXV3Rkk4S080SFI1YVNubWRwcGxrVTFMQnhpb3NoVlhFb0djZGxoMjRic2g3MnBUUjVF?oc=5",
       "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:15Z",
-        "error": null
+        "status": "failed",
+        "checkedAt": "2026-12-29T14:37:09Z",
+        "httpStatus": 429,
+        "error": "http_error"
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-28T15:40:15Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dagens.com/news/former-cia-analyst-warns-trumps-cuba-attack-could-be-a-trap"
+        "status": "unresolved",
+        "checkedAt": null,
+        "httpStatus": null,
+        "error": "original_url_not_resolved"
       },
-      "id": "e4583607bb3237c0732d"
-    },
-    {
-      "publisher": "rosbalt.ru",
-      "publishedAt": "2026-12-28T13:54:00Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSjM0YzVDTEJRYU9GSjVKNldjX1JZb1Z2MTNwLVo0NExPOVBMNHliX3cxMC1PRU4yWjduUFgzWEZYRENZeHB4UlduUFhWLTQyTEhWT0NPNF9wQUJNS1pySFZZZHFjYzNhY2FFOFJ4dG5hRGJGNFU2MkhDWEV2ZVhBaUdBaHR1WGg1WXI0dnBZQXFWZnI4MG1DUEtjVGExSzZWVEFWMTBWVXFOYkZfb3o4MGFfWUZ2MTg?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.rosbalt.ru/news/2026-12-28/benzin-v-rossii-novak-priznal-defitsit-i-rasskazal-kak-ego-zakryvayut-5770003",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:16Z",
-        "error": null
-      },
-      "availability": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-28T15:40:16Z",
-        "httpStatus": 200,
-        "error": "article_text_not_established",
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.rosbalt.ru/news/2026-12-28/benzin-v-rossii-novak-priznal-defitsit-i-rasskazal-kak-ego-zakryvayut-5770003"
-      },
-      "id": "b549f50bef46edd3aacc"
-    },
-    {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-28T13:48:34Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeVpHWEJacDRBb1JvdU1iNC1VWnBuck1tSnJCMHZCSUZaODlHR2xqdHQ2Y2JFcy00SXFfTHhNZVN2MzY3TG1wUll4a2dfbkp4QjFxS3ExNDdqeU5sVnpaaEdQOEFRWXFzX1NhOURTbEJ1bTlPaW5MUTc4Z3ctakcxMXFOV3BsTXI4UWVHWGNhTEVqNXJVWXBUMg?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/news/russia-slams-trumps-havana-strikes-warns-us-ties-could-take-a-hit",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:18Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-28T15:40:18Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dagens.com/news/russia-slams-trumps-havana-strikes-warns-us-ties-could-take-a-hit"
-      },
-      "id": "d4fcaccb6f944d519e7a"
+      "id": "42aa5418f33d33200a18"
     },
     {
       "publisher": "airpress.kz",
-      "publishedAt": "2026-12-28T13:33:04Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publishedAt": "2026-12-29T13:35:07Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fa3VJblMtMy05b3pLMzkyY0ZFbWFsZ21VUFNyUWhsODBuMVA1Mm9fMTl3dEh0dzE1d3k4RHc5aFhnUk1NYTZ4ekJxb3QwTXpuWXJUdzBXX003MzFrUEt4QmUzS2dUNTJDYUNkVkJqR1pldTZWQnRR?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDgzM1lwbUs1UDVHSW0ybDdTSWJMZzZ0d05kTUFfMXNNZXNiZzlsa0RxVXA1XzdFU3RKX09iSFU2TUhxNFBzRFotMFR3VmF1eExyMU5sUGJWT25aQmlUbmxFSUJ4QkdJSXdjYUhFS2hwUzFQTDFnb2l1VUN1VkFqOQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-zhiloj-dom-sko-bulaevo-pogibli/",
+      "url": "https://airpress.kz/auto/pyanyj-voditel-vrezalsya-tepluyu-ostanovku-astana/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:19Z",
+        "checkedAt": "2026-12-29T14:37:09Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:19Z",
+        "checkedAt": "2026-12-29T14:37:09Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-zhiloj-dom-sko-bulaevo-pogibli/"
+        "finalUrl": "https://airpress.kz/auto/pyanyj-voditel-vrezalsya-tepluyu-ostanovku-astana/"
       },
-      "id": "a439f8075acd33e02aef"
+      "id": "80876393366d55863437"
     },
     {
       "publisher": "UNITED24 Media",
-      "publishedAt": "2026-12-28T12:40:18Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publishedAt": "2026-12-29T13:33:19Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmYydjNBT0NxbS1najBWTktSbW54Ui1icU9GY1hSZzA0b19hVWJpWTZEaWtpOTltT3VWYlpCeFBHUHk4ZWpJY0hQY1VmQUZqelhKUlJ4TG9hY2lWSkM4OWxRcmQ2WkdKUXlxV25GbUdrTkxJZ1V3cWZscm1WajVxX1Fra3B1Vk5CWjNnRU11MVJ2Xy1VRC1ublVLY2l3TVJBRG9PSGZQaGc4SVJzMGpMMU0xNk9oLVJBZlBsNzVkTGExZw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWGVYVUJyQjQxWW9MdUFHVzFXSWtmOGVYRWlZeGFiOW9Cajh2a1plVjYzZ0lTVFRtU3otd1BqQ3E4T0R1SGNyTDNnMC1PQ1dHZkpXWElrZkRLUkFQbTIwVTdxZXZ6V3FtYUtIWXBjV2ZfLWd0ZXNacXVZX2YzaGlUWUxBM3dTSlhIZGJKN25pS25idTlqYXVkTDNQMUNuUlczRENRRDUyUVl5ZDJsMnROcnRfdC1JTDF2bE42S3EycmRSZGdzNURxbURn?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://united24media.com/world/russia-struggles-to-find-new-oil-buyers-as-china-and-india-take-80-of-its-seaborne-oil-25617",
+      "url": "https://united24media.com/world/russian-oil-discounts-hit-highest-level-since-2022-as-urals-falls-below-49-at-black-sea-port-25658",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:22Z",
+        "checkedAt": "2026-12-29T14:37:12Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:22Z",
+        "checkedAt": "2026-12-29T14:37:12Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://united24media.com/world/russia-struggles-to-find-new-oil-buyers-as-china-and-india-take-80-of-its-seaborne-oil-25617"
+        "finalUrl": "https://united24media.com/world/russian-oil-discounts-hit-highest-level-since-2022-as-urals-falls-below-49-at-black-sea-port-25658"
       },
-      "id": "fd979ddcc94a34c5a3c6"
+      "id": "839b142843d752646593"
     },
     {
-      "publisher": "prospect.com.ru",
-      "publishedAt": "2026-12-28T12:33:55Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publisher": "Meduza",
+      "publishedAt": "2026-12-29T13:33:00Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVgzMFVSel9xQUJadmVlaEdWWkRxQmd6OTBhVE42dERONHQxZVprMzNpREVna1ZLdmF1dkhTclV4d2FlYjlvRmo0VFczUFQtZDFQZzRSTjAwQmk4dFNCWFFfZVU4VWtYQ0FIUWllWmJYT1ptYjgxWWQtQWdDcVJqckVpd081ZFJnZUxVMjVMM3QyU196Sml1amlyNG1VSWc5dlB3?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7279251/ekspert-nazval-napravleniya-ataki-bespilotnikov-na-smolensk.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:24Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-28T15:40:24Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "8bcefe30b48d953c0e1a"
-    },
-    {
-      "publisher": "EnergyNow.com",
-      "publishedAt": "2026-12-28T11:57:04Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXNHNEd5QUlhbFFuNHpKTTRXcU5TUTJOTzNZVW96UldNcVFHWlpjTVRiOW9XRmQwSmFqclVYdktJU1U4cV9oWlB3ZHJwaWFONENkOGtQN1BvTTF0cUVUYlNzR3ZkSnJZcU1MbkVRZHF6UkVnSUFFazE1aGhzbVdSVnN5bC1tOE5zYVpaSTM4Y3FZY21EZmlJZk9ZVzE5Nzd6SjQyTkZR?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNYNWpRWXRIdnBPcGd5dlBJUkt5UXRoRm5ZSTIyYTFHTVMwY1FpdWI0M0t0SHIyVVhsamk1SkliSmNrUTBUZzNIUUtTMl9RQk9STnZvMEVJOVM5VXpwX3NwUHoxNHRjdm9Wa3k4WGQ4U3NkTzlWZDMtZF90OGZ6R0FUaHdlenBnU0g3MENqRkt6OGhEUGdfYVJ0dG9kWmVQbF95QzhjUF92RURjbTdSZ1pkVURoV3VCUU5wU3k2ZzgwWXJjcy1yQzZvMC1zdjFQMUUxTUNaS2M3RlRhbjdYQl9CUWF5NzlKSk5NYk5zX2VyalMwTV9ZR2dfOWl3Y3NoV0dYbGlPbEpydm92U01pOHhWbzJ0d9IBmwJBVV95cUxPTWdJMkE4eUNqMzB3SWp4QVZBNFpCRk5uTlNqV1VpYTZzOV94WFdwSW5KcXQ5UUt4UjkxOXplNkJ4ank2RnFHdmhJb2NKVDd6czJBZWJWSzFmZUFPamdkOHVibWFRa3VVZFZockhVelZNN3YtNEhVTFRyc3lzSy1Hdl9TYzQtdmV1SXo0ei0ySkNqemd6VkFUNDJBZXJXYThvQUt2WGhSbWJfRzh0UU1JNzRCLXJEY3JheGxSTjJYVXZ0RldTYzI1NVlTV3pJUWZOa2NwUVd5b1NzTUNCRWdtRUlHM0NNTGpvZm45SS05X3l4dnplQ2tOVEJTMW1CVEtGclpnbUItOEx3ZWw5Zl96VGdzUW5VcnI3YTQ4?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://energynow.com/2026/11/saudi-crude-oil-exports-rise-to-seven-month-high-in-september-data-shows/",
+      "url": "https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:26Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-28T15:40:26Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "c6913f41d71a2d56a0c5"
-    },
-    {
-      "publisher": "Neftegaz.RU",
-      "publishedAt": "2026-12-28T11:30:46Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNm83X256YzN0dGU3cC1iUmphRU9NZ0NCREhIMTBPWFY5ZGNaZWdrTXRTVUpCMGxWaTd0YUVrOHJJcklPR1IzNVFWTWdyUWlBQTJZZFdwanZWZUpIUEt6ODhMa2ozNmFIVHlmNVNTNWtXRlAxV0c0SVZtQ3BpWkh0SzBFSXlGT1gzN0xnaTBTa1BtYWxQcm01MlIzYlRScVJZTVBQazgwbnlZNktINmZFYXdweDlMSi0waWE1cUVXa1hfVjhfbVFqUEpZZ25rU3h6anpNeEx1TlB3UQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://neftegaz.ru/news/incidental/946213-petroecuador-vozobnovila-eksport-nefti-i-postavki-topliva-posle-avariynoy-ostanovki-npz-esmeraldas/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:27Z",
-        "error": null
-      },
-      "availability": {
-        "status": "unavailable",
-        "checkedAt": "2026-12-28T15:40:27Z",
-        "httpStatus": 200,
-        "error": "article_text_not_established",
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://neftegaz.ru/news/incidental/946213-petroecuador-vozobnovila-eksport-nefti-i-postavki-topliva-posle-avariynoy-ostanovki-npz-esmeraldas/"
-      },
-      "id": "c3cf540e676c58b00483"
-    },
-    {
-      "publisher": "Internazionale",
-      "publishedAt": "2026-12-28T10:58:47Z",
-      "publishedOnMoscow": "2026-12-28",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkIwM2tXRmtueFMwR0dSU2ZmX2J2UHpOWm9fQXBiNlR5MXdYQ1doTjdpSDNNblZkazZOc0MzZGpIcldONHRicy1ZTkRPdGI3NDhXSFlaekRYd3Y2anRwWURud1FoM01jU1VlN29jRldsbWhoUWM1X2lETjJPWHQ0N2oyUTJ2Y3FEbUpEYUdNamtCT2JGODdJdGdyX1pOWXhnSXRQZXdTRDB6ZUdGdkJF?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/factbox-us-strikes-on-cuba-what-we-know-so-far",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:28Z",
+        "checkedAt": "2026-12-29T14:37:14Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:28Z",
+        "checkedAt": "2026-12-29T14:37:14Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/factbox-us-strikes-on-cuba-what-we-know-so-far"
+        "finalUrl": "https://meduza.io/en/news/2026/12/29/russia-fines-satirical-blogger-for-posts-about-ukrainian-drone-attacks-on-moscow-and-st-petersburg-even-though-one-contained-no-footage-of-the-strikes"
       },
-      "id": "d65a3e30cb36dd9901e2"
+      "id": "177bf8d7edaff25a3996"
     },
     {
-      "publisher": "Metro News Central",
-      "publishedAt": "2026-12-28T10:46:26Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publisher": "NEWS.ru",
+      "publishedAt": "2026-12-29T13:19:00Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81RGQ4a0xPYlVrdlV5TmpTVUhuUlVIQ2lyQVdJcjV1VzdYa05VY3pWaWsxWVhiTjdJNDdyelB1bTZBaE1tVWdpMTNDaTQyMUc5M1J5WEl1bHBjVU5VYzNBVTJDeE1LdXJJVlFQbDFLQzd1bkJ3b21nQnBOcw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjE3UkJ3UjRYNmhlNHVaT3ZSMWZ3TDJrTWE4TzRpbEo4UFpHNmppSFpBU1JfbU00OGlVVXZqTVlmQi13OHRtTWl5elFoLWlkSE51THUzVl9VdXhLMWRMZnJkZkljaXZqeHF3VXotcFlUc0F0dm14M3FiQ09ER3NTM3ZhNW3SAYoBQVVfeXFMUFp3YUhpY0lLQVMwNFZkRVZXaEItM1NSTUw1TTUxbjBWLW5RRzRGSGFKeWJ0eFhqUExCV3ZpaUlNYjZwMUI5YnY1S213RFdxanlEZ2ZWa25ESXdodFBwYWxDN3pkQVpjdEV0Wk42eGxvN3pXNk94WUotcy1ZMGk5cWE5YUppVGw3MlBB?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://news.ru/europe/raskryt-veroyatnyj-plan-atak-vsu-na-rossiyu-v-2027-godu",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:15Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:15Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://news.ru/europe/raskryt-veroyatnyj-plan-atak-vsu-na-rossiyu-v-2027-godu"
+      },
+      "id": "17314838f110af5b915c"
+    },
+    {
+      "publisher": "Українські Національні Новини (УНН)",
+      "publishedAt": "2026-12-29T13:14:38Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUW9EZzU5c3R5YWE3TFNFN05BNkZBcm9KSm95OEhnVnl0RHBxeS1SNnduSkRmakRzUlZ3enRmbktucENTMjg3SWlxeU1aaDhDMDJ3cHl6ODVUSFk2Ym5ONTYzSXlHYkctdnhmeHBiVlktNmRhQXQ3SHZtTWpQNGJUY3ZoNlZJb2JnM3I1UG14UjkyNkVPal95SXNxQV9OMV8xanhNeGdzQ0pGbnRkVTRZNEg1S1Jod09xMDF2US1hYWpFSmdMMmZ5dHJPUmRuR3Z3NUVSZm1Md9IB1gFBVV95cUxOM1lmLVNFT1FwdllINGlRSUNDRlBNdUo0SDRuUHdRYmEwUWhaNVY5YldVeEhJb3NjYjFweGpNaGN6SHpPSzQzc0Z3TXJPRUNlVHQ1MVdaNUVrWkVYRXA5STdtM3lQNnN3cG5aaXRoZVpLVFNXSXZ3dllFWHlEdDdBeVlRWGRGVjQ2dVY2OEZNWVp4QkdhR1NYdzVFR28zdjM1QTI1LUhXUzFaeTRzNW1ibTYxSVF0LW42NTV2Tk1nLWtwUTY5eVZrQWU2WjFWSnFudTRaTDVn?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://metronewscentral.net/metro-business/gasoline-diesel-prices-rise",
+      "url": "https://unn.ua/en/news/ukraines-strikes-on-russian-oil-refineries-caused-the-biggest-rise-in-gasoline-prices-in-russia-in-more-than-20-years",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:29Z",
+        "checkedAt": "2026-12-29T14:37:17Z",
         "error": null
       },
       "availability": {
-        "status": "blocked",
-        "checkedAt": "2026-12-28T15:40:29Z",
-        "httpStatus": 403,
-        "error": "http_error"
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:17Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://unn.ua/en/news/ukraines-strikes-on-russian-oil-refineries-caused-the-biggest-rise-in-gasoline-prices-in-russia-in-more-than-20-years"
       },
-      "id": "d5931656e7d15d441d61"
+      "id": "95d55a75864862f8ae1d"
     },
     {
       "publisher": "Dagens.com",
-      "publishedAt": "2026-12-28T10:38:35Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publishedAt": "2026-12-29T13:08:35Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR24ydnVUSVRBWkhMb3hYVndqdGtpUnJnUkh0Nzl0alhRSkJsbGNCM3NhQ1dGaVl3WjJzS1U0SjRrZGR1OHUzWDhmcEV6eUFyb1YxOU9aQzlVWVF1aUJXaGRoOHhva2h6Wm94VzhKbHdBQmZpNjVPcklobDRXN2NFY1ZhdWpzSGROZzBqZE9BaEZYTVBmZm5SeXdtNA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOEU5bVVPWklGU0dCcklibmZUTWdRdlYzN2FldzJfeTFCMTEyTGpoRWF0N0YxVnlvelMtdVJCR216a1ltbW1QN0U5TnNjOHJHbzctYVJHRld2U1hiLVVJa2E0X2NfM1dvemE3eURMbW9PUDFvMWpEV3pjeWVTQjdKVlViVW5PTWJOZTl3Z2RaRWVhTEx3QTZNRUFSRlY0SGlHRXNCZmRRZ2hBU2Y1OXhPT0V5NHU0U2RXbVQ2aEdB?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/war/russia-hits-red-cross-warehouse-hours-after-christmas-ceasefire-ends",
+      "url": "https://www.dagens.com/news/caller-offers-a-sinister-theory-about-trumps-decision-to-attack-cuba-involving-his-old-friend",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:30Z",
+        "checkedAt": "2026-12-29T14:37:18Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:30Z",
+        "checkedAt": "2026-12-29T14:37:18Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.dagens.com/war/russia-hits-red-cross-warehouse-hours-after-christmas-ceasefire-ends"
+        "finalUrl": "https://www.dagens.com/news/caller-offers-a-sinister-theory-about-trumps-decision-to-attack-cuba-involving-his-old-friend"
       },
-      "id": "e5b67b92fd5ee750d9f2"
+      "id": "d170151139509cfdd320"
     },
     {
-      "publisher": "Marketpower.pro",
-      "publishedAt": "2026-12-28T09:38:00Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publisher": "Kyiv Post",
+      "publishedAt": "2026-12-29T12:14:08Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnV5VWhfUmV1V3c2VC1uMDNaUktXbER3R1NwNnNlMWRXQUpMOFk1THdoU0RzY0VUMWlGNllNLWcxSFlOWk1hZ2tFQURyT1RBWkJyemZvcXRIWVR6dWxWVlowbk1va1k4ZTQwV0tzQldPcWw4dDh0aU9pV2xoYXd2ZDNRY2tSaHhfaVFMUnRpRUJ0ODFXVTJxMGFUbnJRTnhYT1J2V1ZFTTZ2OXN1WS14Skttbw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
       "feedIds": [
-        "google-news-ru"
+        "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://marketpower.pro/publications/transneft-sokhraniaet-postavki-nefti-na-npz-i-eksport-v-zaiavlennykh-obemakh",
+      "url": "https://www.kyivpost.com/analysis/93100",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:32Z",
+        "checkedAt": "2026-12-29T14:37:19Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:32Z",
+        "checkedAt": "2026-12-29T14:37:19Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.kyivpost.com/analysis/93100"
+      },
+      "id": "90ce38db93d6be09ba5e"
+    },
+    {
+      "publisher": "Meduza",
+      "publishedAt": "2026-12-29T12:12:00Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTDJqSlQ5aW5DeUNpd3V3NFlIWjB5S1k2ZHhhQXJTQm5aWGtjenVncF94UXY0VGRPamZrMGJ6R3ZoUExIQmNEcFQwUTU4MnVxUzNmdk0xZHhpRlJnLUJYaWFVaDZncE92ZndFcHI4TmR2cXJpaGl4bkJhV1hCNEY4R1ZkNjB6enl6S1FUak9YRGxqeGJnYzFrZHZNbFB4VFktR0c5QmlMV3Q2Y2dZOVh6LXdpYVdvTnNldjVHTVRmSkhhR0w3cVl4UVEzM1NPZFI2SnJUcHM3cUszSlhYOHc4Vmx1WklkQVRUY2ZEVzZyR0hXSk42N3p2TWJ30gH_AUFVX3lxTFBoRW5ZNUw5RV9sbUxCYUoyQlNxdWxPVVNrYzQxS3hVVkZqc2h3WmZtQVRPc1llaElwa052WDdfa3R4amlZZ0VNZ1pIUk1UeFNXRURUQ3A5ZW9JSTBPQWdseWxrMkFWX1A2MklCUW1ycUpwRlM1R25Sa1h6RVQyaXJfY1hGeDNVcWJVaE1ZR09od0JOVUZkTUxXMlc0S0FjdllqbENSNHlVY2Vra19EN2g1MHFQb0d4S3YtUkRZXzFOdEI2bXhDd3Q4WFRoc1EyYmp3aFVVZXZlVjlYaTVUa2xHdnNBUnRWSnV2a3RhWk1MUUZlNFpMTXVXZnl3YTBXdw?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:22Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:22Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": true,
-        "finalUrl": "https://marketpower.pro/publications/transneft-sokhraniaet-postavki-nefti-na-npz-i-eksport-v-zaiavlennykh-obemakh"
+        "finalUrl": "https://meduza.io/en/feature/2026/12/29/in-2026-russia-s-war-came-home-a-year-of-air-raid-alerts-and-ukrainian-strikes-from-moscow-to-siberia-and-the-arctic-in-photos"
       },
-      "id": "554c2b283fabae09caba"
+      "id": "07db12b3dd1e9dfaa0ee"
     },
     {
-      "publisher": "gCaptain",
-      "publishedAt": "2026-12-28T09:37:21Z",
-      "publishedOnMoscow": "2026-12-28",
+      "publisher": "Dagens.com",
+      "publishedAt": "2026-12-29T12:08:47Z",
+      "publishedOnMoscow": "2026-12-29",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUDNHQTNVZzNQdTVsbHB3Z0o2UUdtUldjZnI0UFZFbHdGRnFMSnJMWWJlenRtWDg3WnV3Mk9nLU1wd1JTZGRzaGJFNExjbUxzNXF1dC1fQ0hnTHY5cmtSZ0J5enZpWDQyTW1fbkxoTTZKYk9TUVAtNC1nWkk2TjlnRXp2U0JTYVNnVXV1NHd4XzctdDA5ZVhvV2NYczNoTXMwUXM0MVVB?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNblhNOGpUOGJIVjNWcV9TLTQ5eTltS0MtU0ZsdGg4UkViX0pGaFc3ejhyazFBbWVOdGttdWNBV093TmhmYmFWNnJaWFctVGl2Q2g5TTFYNHVuZXpyd3oxS19VNHJkWXg0SEFMZGpUT1AtYndiNHRzMTdjYzN1R1ZycEs0RURxbUN0OHVaNzlFZTd2LWxnOXVWMkZCN0JFQy1kMnN4YnVBOXc3SEJyTHNRTkVCNDluSzNZZFpN?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/",
+      "url": "https://www.dagens.com/news/clinically-insane-trumps-respnse-to-female-reporter-about-cuba-attack-keaves-people-furious",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-28T15:40:34Z",
+        "checkedAt": "2026-12-29T14:37:23Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-28T15:40:34Z",
+        "checkedAt": "2026-12-29T14:37:23Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
+        "finalUrl": "https://www.dagens.com/news/clinically-insane-trumps-respnse-to-female-reporter-about-cuba-attack-keaves-people-furious"
       },
-      "id": "53ddaa90457720c6ce8b"
+      "id": "8d745e4a04eacc586a75"
+    },
+    {
+      "publisher": "Сибкрай",
+      "publishedAt": "2026-12-29T10:49:49Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE83WHFPaERXM2g4S0RNcUc3WDd1d3VoVHJTU1JTMXk3OUk0dzBXcG80ZVo4SUU1WVQ3bEF0QVd3dnrSAUhBVV95cUxQdHJKa0doZjMyZm85YWtlWXlGRVRDZXRxWmxFLVI5Q1gxSkFIbkJGUU1oR3JQT0c4V3FFS0RHS2V5R3ViNmJZUm0?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://sibkray.ru/8/272495",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:24Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:24Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://sibkray.ru/8/272495"
+      },
+      "id": "eeb2b69ec13e32a9b1ac"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-29T09:11:41Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa25vQlJPMTZuejRueXF3Vkh4c1I3YVRSSnA1UnBUQXhkMS1hYmVwRjlOc2ZXQTJVZWk5UEttZGIwV0QzbElndk95WC16TDF4NW03YTdHbGpiWmVrdUdjTEZURkE1Tmo5LWMyWXZBai1CVFROcTI5aG9zZm5zcEFBTnAxWjk3NVV4UWR2UW1MR29FQ1dQOE5Z?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7281707/soyuzniki-otvernulis-ot-trampa-posle-ataki-na-kubu.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:26Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-29T14:37:26Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "09a2d2dd44bc22391af8"
+    },
+    {
+      "publisher": "Yahoo",
+      "publishedAt": "2026-12-29T09:06:21Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDhMaFRtcXl0LWpTMzIzRjhqV0w0Wl9lMWpQMExaS29zX2tDMUZuUGtPWWlYaXNOQkNjb3dfYjVacXZMbmZPVnBndU5jNFZEOGNrMGRGVHBiLVNoTGlCYW5JM01WN2plWURLSXZ1cXBlMVBWLUpybVpZRGEtRkxndXpiN25HMWhJVXVXcTdxdGk0a2l2LUE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russian-drones-090621256.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:27Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:27Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": true,
+        "finalUrl": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russian-drones-090621256.html"
+      },
+      "id": "57df86e1c1efc556e2d8"
+    },
+    {
+      "publisher": "airpress.kz",
+      "publishedAt": "2026-12-29T08:36:46Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDhqbkk5Zm9iMHpZeF9mbmc3OGhfSHV0RExJbzFWSUdlaU1tWjdYWjlxRnlyVDQ0Z3hXWmJzVzU2aFpmNk1JUmRjWGoxNmRnQVREQ1d4M0tuQXUzMG9FVDNsTDNDMFlHLUdhME5NWTctV2I4dHh2WUoxUXowNjhOV0lXOUxFZFBy?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://airpress.kz/incidents/pozhar-zavod-avtofiltrov-ust-kamenogorsk-potushili/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:29Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:29Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://airpress.kz/incidents/pozhar-zavod-avtofiltrov-ust-kamenogorsk-potushili/"
+      },
+      "id": "1f96f0dc13dd79ed066f"
+    },
+    {
+      "publisher": "Dagens.com",
+      "publishedAt": "2026-12-29T08:18:34Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGV6ME1Jd045b0IxbXBRQzl6WEhPNnpKeXpOUV9teF9FSkV6T1BYRkFBZUdiRW1UdkNiUTdha2hTN2tsbm9FV0x0NmFoVE9KX0FEMlFiNHR4b0ZsWG9ZLUlOWktOZzNpX3AtUGZ1T1BBeFo4dU0yNktlNkFVdEV1dnRPQmlMMGZhQ1FDVnVOdjBIZzhhRkE?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.dagens.com/news/trump-threatens-another-country-we-wont-limit-ourselves-to-cuba",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:31Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:31Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.dagens.com/news/trump-threatens-another-country-we-wont-limit-ourselves-to-cuba"
+      },
+      "id": "e440a5bfbf1afc4190e5"
+    },
+    {
+      "publisher": "Men Today",
+      "publishedAt": "2026-12-29T07:18:00Z",
+      "publishedOnMoscow": "2026-12-29",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU0Z2cDlKRDZ1R2FxNkZaQzhha2hFcE1Pa0lpX3JTamliWXBTV2NMSE0wOHhHa3ZNdG04S1BOdTRIcHZCcTROdkFCMlZSTGpyT0xtU0lXQ1dwaWEtdGpxVHhKSjlIRzlKR3ZxdnB6b25XV3dmczFmMkJyeUN1WnZJeHZQbE1yZjNXWVRqODBEVlZvQkduUEkxX0hKakRIaHJVcjBraURWd1dzR1hsa18yQ2xHc2l2VjEwclk4bS1aaDJobzZRQ3VIWE00eFJ6emZjemktQzczSUxPYXBRLWJVUFZrcDRpUQ?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.mentoday.ru/technics/news/29-12-2026/ataki-na-npz-ne-prekrashchayutsya-v-pravitelstve-rasskazali-kak-vosstanavlivayutsya-zavody-posle-atak/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-29T14:37:32Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-29T14:37:32Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.mentoday.ru/technics/news/29-12-2026/ataki-na-npz-ne-prekrashchayutsya-v-pravitelstve-rasskazali-kak-vosstanavlivayutsya-zavody-posle-atak/"
+      },
+      "id": "222832a8acf07db731a0"
     }
   ],
   "limitations": [
