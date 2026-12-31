@@ -7,497 +7,482 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2026-12-30T13:43:28Z",
-  "finishedAt": "2026-12-30T13:43:53Z",
+  "lastAttemptAt": "2026-12-31T13:56:32Z",
+  "finishedAt": "2026-12-31T13:56:55Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2026-12-30T13:43:53Z",
+    "finishedAt": "2026-12-31T13:56:55Z",
     "window": {
-      "from": "2026-12-28T13:43:28Z",
-      "to": "2026-12-30T13:43:28Z",
-      "fromMoscow": "2026-12-28 16:43",
-      "toMoscow": "2026-12-30 16:43"
+      "from": "2026-12-29T13:56:32Z",
+      "to": "2026-12-31T13:56:32Z",
+      "fromMoscow": "2026-12-29 16:56",
+      "toMoscow": "2026-12-31 16:56"
     },
     "counts": {
-      "discovered": 114,
-      "eligible": 100,
-      "excluded": 14,
+      "discovered": 108,
+      "eligible": 91,
+      "excluded": 17,
       "checked": 16,
-      "available": 16,
+      "available": 11,
       "unresolved": 0,
-      "omittedByLimit": 84
+      "omittedByLimit": 75
     }
   },
   "window": {
-    "from": "2026-12-28T13:43:28Z",
-    "to": "2026-12-30T13:43:28Z",
-    "fromMoscow": "2026-12-28 16:43",
-    "toMoscow": "2026-12-30 16:43"
+    "from": "2026-12-29T13:56:32Z",
+    "to": "2026-12-31T13:56:32Z",
+    "fromMoscow": "2026-12-29 16:56",
+    "toMoscow": "2026-12-31 16:56"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-28+before%3A2026-12-31&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2026-12-30T13:43:28Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-29+before%3A2027-01-01&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2026-12-31T13:56:32Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 55,
+      "count": 50,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-28+before%3A2026-12-31&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-30T13:43:28Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-29+before%3A2027-01-01&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2026-12-31T13:56:33Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 59,
+      "count": 58,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 114,
-    "eligible": 100,
-    "excluded": 14,
+    "discovered": 108,
+    "eligible": 91,
+    "excluded": 17,
     "checked": 16,
-    "available": 16,
+    "available": 11,
     "unresolved": 0,
-    "omittedByLimit": 84
+    "omittedByLimit": 75
   },
   "items": [
     {
-      "publisher": "airpress.kz",
-      "publishedAt": "2026-12-30T13:33:05Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Цензор.НЕТ",
+      "publishedAt": "2026-12-31T13:29:00Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fS1A0bUpQOGVwV0NiUnU5LTlPRHdpN1BfV3kzSTJHUjNuVXBTSDltSGVJUnBaZHdPMS00NlNjd1dURF9QSnBCVzROZ3JQVkY5cnNxM18tQnhXZ0JNRjg4Z183dklfdFplYTU4UTI2TkswWkVSOThlT1BTMA?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-pyatietazhka-balhash-pogibli-dvoe/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:29Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:29Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-pyatietazhka-balhash-pogibli-dvoe/"
-      },
-      "id": "094f1d36ca657fa9ea58"
-    },
-    {
-      "publisher": "Macau Business",
-      "publishedAt": "2026-12-30T13:24:00Z",
-      "publishedOnMoscow": "2026-12-30",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGdzVDI1dVNLZ1F0ZzMtYWJkYzZDSTdFQUVhTVRBb0p0NGdyMTBpVktCc2tnN2pqZXBnVkVkLWp2SkZEMlhHcE5HMDlGaTdJTVFjZXVxTW9FV0FuNkxSekVNamJqVlRkWVZzNzhUdGpNbUg3OHN5QUFfSl9laDNEaFZvTUtxOUZKSnow?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORHQ3SFpSaWhWb2UyS2dydExRMWZiajFNRXh4SDFuTTgySndOTFBESFBiMV9zRFVldUtTYjVtbUNiM2prazhuendOV1RaUEY2YW0yU1JtTG1xVktjZFNGWjd3aWhuQXRjY3l3b2JHRkRFTXFURzVvaktwOV9UazdILTBJb0lkTzBGc0VGTkJLLVkxdEZvZlhoNTU4S1NhZUVIMmxvYmJOOXdLU283RFlNMDF0UFkzRC02a2J5d1VtbjVuVGpPT18xX2hyWFh6UmM?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://macaubusiness.com/tanker-at-saudi-refinery-hit-by-drones-maritime-agencies/",
+      "url": "https://censor.net/en/news/4041582/over-30-russian-defense-plants-40-aircraft-and-45-of-oil-refining-capacity-general-staff-on-strikes",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:31Z",
+        "checkedAt": "2026-12-31T13:56:34Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:31Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://macaubusiness.com/tanker-at-saudi-refinery-hit-by-drones-maritime-agencies/"
+        "status": "blocked",
+        "checkedAt": "2026-12-31T13:56:34Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "1a7e2abd71e0da2ec26f"
+      "id": "e1e27b73f62c0bd9ac87"
     },
     {
-      "publisher": "Anadolu Ajansı",
-      "publishedAt": "2026-12-30T12:50:32Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Українські Національні Новини (УНН)",
+      "publishedAt": "2026-12-31T13:14:48Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1NZalVRMzI1Rzc0cDhmX2xzYVpCZHYtcjk3c0VrUkNBTzZ2a245WWJKWGxCdUd2MWtwYlBCeFdxNDM2djlnVU1GRHNUUUZxM1RCV0RqVUJQZXNEa0UtZUtBU0gwVzl1MzhvVm5BdnZUZ0pZZ2otWDBUd3VxT3hpaGhZYVRLS3RtMzRzM2V1MklUTjVwM1dlTFV3WFN0QXV2MllZQ01ueGRsZnh4a280ejRLVU1nblkwM0lYSg?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDAzTEljMXFFTFdMaTlqZW1Pd3BkSHVfSDRVSy1nOFYzTHZ2bTJkbzNuVkhZVktHellBVWVpY0VPNldDM1Rwc1FvV05fNVF5UjJocEZvSmt2Z29sNVRvWnQxRGJfSUlaRjNQaFVZaVhuS1ZUa0JxaFd4RzBNTTltTU9JUTc1WDNFSFdUeW9hWGRuaHJpRnZB0gGWAUFVX3lxTE5tLV9ISV9PYm5qb3p4ZXBWX0lvYk9wR3pCeV8tOGxqNUNfcTlGYlczRHluVnVQb3dJbktOYWltX25CUnNNR0Q1eFRESjFMNkptazZwR3FUM00xRGdfZHdRWkU4RmNWdXgxSkFtRXZ6dVJNNFJNNUx6OXlBVVBpZmYzZ0pXTU9rNlp4VmY4YU5jUVlCS05TZw?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://aa.com.tr/en/russia-ukraine-war/year-ender-how-ukrainian-strikes-affected-russia-s-energy-sector-in-2026/4175830",
+      "url": "https://unn.ua/en/news/against-the-backdrop-of-global-chaos-how-ukraine-made-it-through-2026",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:35Z",
+        "checkedAt": "2026-12-31T13:56:35Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:35Z",
+        "checkedAt": "2026-12-31T13:56:35Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://aa.com.tr/en/russia-ukraine-war/year-ender-how-ukrainian-strikes-affected-russia-s-energy-sector-in-2026/4175830"
+        "finalUrl": "https://unn.ua/en/news/against-the-backdrop-of-global-chaos-how-ukraine-made-it-through-2026"
       },
-      "id": "74732de7847247f8e05f"
+      "id": "d8559c4e18ad41fd30a9"
     },
     {
-      "publisher": "Yahoo",
-      "publishedAt": "2026-12-30T12:21:20Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "IntelliNews",
+      "publishedAt": "2026-12-31T13:14:23Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXVyR0JIZDZYWG9YYi1ld0RfMk5lSk9ndGQxdmk0WTBsUW81Z3BmOXdCTHJUZllTZGJ1WjdKYmQ5SnJiN2FrckI2Q01ObDNlRlUtT0Rzem95TE5KU1FhMnYwd0l3OHZtdFlGV25qRzBxQlh3ZTdialJENjZWTWJaTnp2V3cyXzBqZkgzbmkxbElpNE1BeXNxWA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNlNsTmQxM3RuTlhpX3ExaWlCaWp1ZWQ3a3NsTGg0R3JDSVJYb2luSksxOTlEMlpxN2l2b3l6RkhiZVRfUnpZTnFzeVd6ZFdYSy1mQk92X2s4NzB5QldVWGdPSkNkMXc0U3kwU1ppWVZlbW1VTzREQnE3YXlTNUJ5eWtNa2NqSC1VVWlkLTRSZ1FoY2ZZbEYxMTBsSFk5WVA0TFE?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russian-missiles-122120289.html",
+      "url": "https://www.intellinews.com/russias-battered-refineries-can-no-longer-cover-their-own-petrol-demand/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:38Z",
+        "checkedAt": "2026-12-31T13:56:36Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:38Z",
+        "checkedAt": "2026-12-31T13:56:36Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": true,
-        "finalUrl": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russian-missiles-122120289.html"
+        "finalUrl": "https://www.intellinews.com/russias-battered-refineries-can-no-longer-cover-their-own-petrol-demand/"
       },
-      "id": "050d2ca8950b2a596153"
+      "id": "5cca1947cdb2346d0882"
     },
     {
-      "publisher": "ProFinance",
-      "publishedAt": "2026-12-30T12:11:09Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "УНИАН",
+      "publishedAt": "2026-12-31T12:30:18Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQS1DUDdqdlFfai0yQVR0TlA5TlJJdm9leVljTEczM3NBR2FJQkg0TUMxZEtDV3N3WW5TMUpnOHE3TE5XMFppVi1tc2F3eWE2QTRsNFM2RXIxNkJIZVM0YWx6VHZOT2RibnIteXgzaVRCNGdLLUhydGZCY1Ixbnoxb1BRXzNzSnh1S19WMXpXSVZPSjc2Nnl4eTVKd2hXTXNEVW1xZmNYdFF1Vklv?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeTFVOGdxU1VQMmQ4dmo4UGNKVTVqZGFXTVVlMy05OW9KT0poaFdmejJaZTMyM184RE1hRmFQTHZ1TDA0eDdyN0ZieEJZNVBDZ1plSldPQTdLajYzbUQ3cTFlMUZKM1NZdFk4WUdNYVU5clhtZUhpNVVjQzFVWmpXRWlMMU9FekVNdEIwYXRRZUMyWWYyQzZjUnFqSlNMaV9TRmkwb0ZPQjBUSFM4aDA1RFBpcV9XUnRkQnZialFzSHdLdnJDSXh6WVlJWdIB5wFBVV95cUxNQnFTczg4T1FIdnBsUnJkX1NKdzdOUkF4bDdFVjJSd3RZdHo1V3M5S2xwRE02dUhmR2VMZDFlMGNsVk1rbnpiLW42RHVqTURPX1ktaWE0aHNjanVQdXI4dWQ5aDVsQnE5eHRkS1Q2N0YwdF9KTW1PZ3BfREF1VUFDWHV3YU5iSlZwZEs1LUtaYThtZmxsTFdjanQ2NnUteVI4Z3BjcVNGdUZCZ0loczBGczJZbHg3SlFTMFZpT3k1OVBrVWhHWDlBdEFmNkNkZ29idHMwRndRY0VMMEtjdndfZVIwZzBtME0?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.profinance.ru/live/2026-12-30/1002439-rossiyskie-avtomobilisty-rasplachivayutsya-za-udary-po-npz",
+      "url": "https://www.unian.net/economics/energetics/npz-rossii-pod-udarami-ukrainy-strana-benzokolonka-prevratilas-v-nishchego-13608396.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:39Z",
+        "checkedAt": "2026-12-31T13:56:37Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:39Z",
+        "checkedAt": "2026-12-31T13:56:37Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.profinance.ru/live/2026-12-30/1002439-rossiyskie-avtomobilisty-rasplachivayutsya-za-udary-po-npz"
+        "finalUrl": "https://www.unian.net/economics/energetics/npz-rossii-pod-udarami-ukrainy-strana-benzokolonka-prevratilas-v-nishchego-13608396.html"
       },
-      "id": "90da2565442fcba69a0a"
+      "id": "94e74294a66635dd29ac"
     },
     {
-      "publisher": "Howl.Link",
-      "publishedAt": "2026-12-30T11:45:00Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Bloomberg",
+      "publishedAt": "2026-12-31T10:46:28Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzbjJiNVZEbzFDRFpoRHhDbGFWbU5CSVpjVnlzclNlZm9ocjF3TEFSV3hLMk8zWjRhNlFB?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmlxSlB2TVRMSTdvWTZMTUhubS1JclVHSWFjYmFZZHZPaHg0R0VnSjFxR2gzcU9IcnNyUmRLeG9wVXA5MkE1dkc5X0hubHBVa1NrbHlJWWpPUm1rTXlOR3AxWW9EWThZd3A2bXRvaUlUUXY5NDFiMGxJaUQyRE04aGhpZE9rcjhTdTNqeXJzSVdtZlhfU3lQOS1PQUxiTm9JN28xVFZ2MldWMGQyOVItQ2NVTE0?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://t.co/hh0Oz203UH",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:41Z",
+        "checkedAt": "2026-12-31T13:56:38Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:41Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://radiogeneration.co.ke/over-420000-families-without-power-after-massive-russian-attack-on-ukraine-51259"
+        "status": "blocked",
+        "checkedAt": "2026-12-31T13:56:38Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "3ed3ac06e507e1e01c80"
+      "id": "8326b4a16c11d8d09c4d"
     },
     {
-      "publisher": "Dagens.com",
-      "publishedAt": "2026-12-30T11:39:47Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Bol News",
+      "publishedAt": "2026-12-31T10:04:22Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2hURC00a0NYRDZEbEFDV1oxZzRTU0hlRldfSHdYd1JOZWQxUWgzT1pRbkMtNDhVUDFrWHBnVlVQYXlhaGkwREQwVl9MV21mLWdfRkNSZ2VoaTNxcWItVUVyQ2xZQldmSV9zZ21tdUF6WFVEOXJXOW5CbE5Zd2J1WTlEdGg0VW9QN2ZBYW9LNnVweVdXU1U2aGpvOEhWZkFFSl9v?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTndPdmlWLUdZeVhOTzJ0MmZoXzUwSkxteDVKdWladndzNFc4blVTM2NyMk1NTkdNT0dFdUVvdkRaVGtTRG1TTU10Z2oxd1dIb0V4RDhiOU02eXVrYkpzbUd3OEpnYzJyRE9xaFI0aHNtdUNQZDIwaXVjc3VyamtoWm5VVDBCSDJ1bHozOWl1UQ?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.dagens.com/war/well-destroy-them-everywhere-how-ukraine-is-fighting-russia-in-a-world-war",
+      "url": "https://www.bolnews.com/world/drone-strike-hits-tanker-at-saudi-arabias-jazan-refinery",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:42Z",
+        "checkedAt": "2026-12-31T13:56:39Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:42Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.dagens.com/war/well-destroy-them-everywhere-how-ukraine-is-fighting-russia-in-a-world-war"
+        "status": "blocked",
+        "checkedAt": "2026-12-31T13:56:39Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "eb38cf1cac9988182acf"
+      "id": "b7c6208d18c3a4035eae"
     },
     {
-      "publisher": "Naharnet",
-      "publishedAt": "2026-12-30T11:39:00Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "The Defense Post",
+      "publishedAt": "2026-12-31T10:01:51Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3pjcGJHV1hEMkllTV93N0lkV2g4N0FqNnRSZlY4RFp0WXlMeHpUanREaHpMdU5TN1d4YXFSVk9MR0RucUtud1VxMGpabGtiTmVJZWZHVl9kelQzV0tpX2NWN011OTl0TXdxVjlIOU1ka0NyZjBYS2FfaGtzZ21yQUwxblk1NENB?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUmJTYjk1M3U5VS16YnhLVDlONkg3TmNrSFgwWXpnSVB2SU9TdmhoRHVzV3YzT0lkcXcwT29OQlhkWTBrM0pXcnlldmNObWYzaXBGUnUtU1Nyazc5S0RGQXFPS1JJYzVmV1NTMXVVNF9BN2Y0eDJfWFdtbVBCRkxoQUo5R0FBWlRGVEE?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.naharnet.com/stories/en/324746-tanker-at-saudi-refinery-hit-by-drones",
+      "url": "https://thedefensepost.com/2026/12/31/ukraine-sbu-russian-handlers-dnipro-bombing/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:43Z",
+        "checkedAt": "2026-12-31T13:56:40Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:43Z",
+        "checkedAt": "2026-12-31T13:56:40Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.naharnet.com/stories/en/324746-tanker-at-saudi-refinery-hit-by-drones"
+        "finalUrl": "https://thedefensepost.com/2026/12/31/ukraine-sbu-russian-handlers-dnipro-bombing/"
       },
-      "id": "4be6f8abd5bc012fe00d"
+      "id": "a2fd7d14e9f961907e3d"
     },
     {
-      "publisher": "The Irish Sun",
-      "publishedAt": "2026-12-30T11:32:33Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "The Defense Post",
+      "publishedAt": "2026-12-31T10:01:29Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Oblg0TXVtV25GSF9ZRXF0RDBZdGZLRTJCZ3ZWWFFaeE9wSWh2aU9KZW5DVnd2Sm4xYThsSndfV2NETUQ4a1h1OFdkTmxWVFpmQ0ktSjlBMG0zUG1iS0JHczhlekZsYUJJcUFiYjF5VjllNmNZYURKdm93?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWFdaaG9zdkg5OEo0Y2VCZFYySkJIWGRaQU9ZbFctdE8zN3VUX2Rua1FSUHJjSG1NOUpqRjhnbEZqTGp2SWpOSkFFdlpISEZrUThyNmFhOURyQzJtSURjcEFBSXk4dThQMWFoMlJyekN5cXN0?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.thesun.ie/news/18134624/ukraine-drone-queen-blasts-russia/",
+      "url": "https://thedefensepost.com/2026/12/31/pentagon-china-taiwan-force/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:44Z",
+        "checkedAt": "2026-12-31T13:56:41Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:44Z",
+        "checkedAt": "2026-12-31T13:56:41Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.thesun.ie/news/18134624/ukraine-drone-queen-blasts-russia/"
+        "finalUrl": "https://thedefensepost.com/2026/12/31/pentagon-china-taiwan-force/"
       },
-      "id": "2b958b5fabcba81c5d4c"
+      "id": "b8f37941126373e6e041"
     },
     {
-      "publisher": "Global Banking & Finance Review",
-      "publishedAt": "2026-12-30T11:30:45Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Українська правда",
+      "publishedAt": "2026-12-31T08:47:00Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0RDRl9JcExRWXRfS1Rvc29RclBvaTdvU2hscHM2QmpCTEt2WUtMMDFaT1k5eG5zZG9UdU5vdlNlbU1XVjc2SV9rdXBuQjRLVmlzanlhZWJlR3RNT3BfX1ZOV1hvQlE1LXdJa0dpSHc4V2lVRVNMLUNGdzRXcDZ2ckZqcDdtcDlZMUVlR2FpdmFWdkk?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42UHRuWHVrUXg2bTQ2amo2QWMyNk1VMGZ5LWtuRmJwaVlSYWV5c3NEZ3pQRkxQUWxzVFVjbHFUdGYyeE44Z0N2SFJDVkE1djVHSEN1ajZQMkgtNlR0RnlJUUpoMzXSAXBBVV95cUxON0J4bXNZZEVrWlpTQ3k4TmRndklMNnpmcE5IWVFTNVVkbDkzMmZqNWFLcWt2YTQ3RzhiQ0RKME9Wb2xKcE9IZFFzTlF5cElSelBSS055UWQybC1ocS0tQlJCN0E5VmlhN21EZTgxNXBr?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://www.globalbankingandfinance.com/russian-drivers-face-price-ukraine-drone-strikes/",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070209/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:45Z",
+        "checkedAt": "2026-12-31T13:56:42Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:45Z",
+        "checkedAt": "2026-12-31T13:56:42Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://www.globalbankingandfinance.com/russian-drivers-face-price-ukraine-drone-strikes/"
+        "finalUrl": "https://www.pravda.com.ua/eng/news/2026/12/31/8070209/"
       },
-      "id": "269612a57875e2f3dd30"
+      "id": "e005fb7109efb8795e2e"
     },
     {
-      "publisher": "Antigua News",
-      "publishedAt": "2026-12-30T11:05:31Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "Головне в Україні",
+      "publishedAt": "2026-12-31T07:02:00Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTnBIQmlsY1BNZWNtSEdvc0xGWUpaT0lkYUxyMTZHeGlrZHF1MjlhbzB3UUllZWhtaDZ0dkdFSjNHSEhGZUVjSmZUeUZONGhPYmYwSUpIemFXYzdzbUlwWWl5NlNpLWpYellZNUp3Z3NLWnVWTGdyV2laUzJSbXcwWXJEQVh3MDJRSkM3Sk1EY2FRZjA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXBxSjNwZUpDZ3l2eGFCVnVjbHNMRXpCOGtTTzlUaHd3d2Y5andyVnFvUEd4Y0tNUTFueXZzNVVzVFhnZkI1U2ozQXNLaTgzblE3S0dla285UG1iSGZTRk03eEd3NjVFMm9XLVFzZEVHd2FQYkRjSmhScUJhcVRSMlNINDBIMURTQlRja1N0R0tuZFdsODhzM3kyMzIwYTBlTjBodU1PbFpqSE3SAbABQVVfeXFMTzlhMFpnNUh2cDV6a053cHlFRzdJOHloSmk1NXlON21MNmFoMS1iX3ZMVU95Rno1S0gtbjdqNmM3TDhHRXd5Si1JNmxTY1M3VnJQaXZtRlE3QmlpY01zaW42cWlncXliQ0NDOXJQQWFHTDM5RENLT25VUFl1dk9wenJRRGh4eWtEV0pnanVxT0l0ZHNfRFl1Y0pwT2Q2SzNEYVcxVjZXbHRHb25CcFp1bXg?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://antigua.news/2026/12/30/saudi-jazan-refinery-tanker-fujairah-vehicle-carrier-fire",
+      "url": "https://glavnoe.in.ua/en/news-en/a-year-of-major-shifts-what-ukraine-achieved-in-2026-and-the-threats-ahead",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:46Z",
+        "checkedAt": "2026-12-31T13:56:43Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:46Z",
+        "checkedAt": "2026-12-31T13:56:43Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://antigua.news/2026/12/30/saudi-jazan-refinery-tanker-fujairah-vehicle-carrier-fire"
+        "finalUrl": "https://glavnoe.in.ua/en/news-en/a-year-of-major-shifts-what-ukraine-achieved-in-2026-and-the-threats-ahead"
       },
-      "id": "6550185476f8f7651c0f"
+      "id": "5150a6d495b8180d40c0"
     },
     {
-      "publisher": "https://theins.press/en",
-      "publishedAt": "2026-12-30T10:59:37Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "The New Voice of Ukraine",
+      "publishedAt": "2026-12-31T06:45:00Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zS3pYUFVMTWI0QklYYWVXV0dUbXVSbVd5Z1VfUnRRZGxpTUxqZ016NTRweTUtQVlqdGMzR3JnRy1TUkktOUEwTUFtXzVZanQtTnc?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVmdHYWFka0RvaGxNbVNTWlNpcks4cG9TWmxDNkZYOEVGS0oxTF9Fa1E5dms1SFFSczRJM0hrSFRXdjZJT2Radl9DZS1Sc2N4V1psQjRjY0piVGJGUkVDX1JMTUxGSWkwVzFjdzlvUkl5WVVEVUZtQzY4OUJjNm9tQnJjZHF1UFlGVi1vS25uTVJMQU53cVd0R1FDVk44RncyU1p5S3VUV0IwSDA0YlJqS3BRdWVPVkhXSWVpX1BHS07SAbwBQVVfeXFMUFRDVjJNREVPWE5IN1M3U1VvcFoyZVQ3eUxXRy1JZThET0M5eVBUUXhBQmpuN1NOb0tRMEdlbUlDVjgyZ0Jvdkg5NXJGLUpCODNLVTk4NWJ6YVBMMEVNRExMVExjWHVNR3BZTlMxRDFlaGNOckpxRW1YSHAxM29WUTBMajFwcXlBcmhKNmQwNC1PY0dXQlpzOVExckxOVEMyd3RxQ2I5dWxnbC1tYm1aWFVZMXotRmtQbnhMZ0w?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://theins.press/en/economics/301029",
+      "url": "https://english.nv.ua/nation/ukrainian-drone-attacks-on-russia-have-grown-10-000-times-since-2023-expert-says-50672233.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:47Z",
+        "checkedAt": "2026-12-31T13:56:44Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:47Z",
+        "checkedAt": "2026-12-31T13:56:44Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://theins.press/en/economics/301029"
+        "finalUrl": "https://english.nv.ua/nation/ukrainian-drone-attacks-on-russia-have-grown-10-000-times-since-2023-expert-says-50672233.html"
       },
-      "id": "f533a9b5b582d515b80b"
+      "id": "fba42a8c742169b3f6aa"
     },
     {
-      "publisher": "Cecil Daily",
-      "publishedAt": "2026-12-30T10:12:16Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "infohub.kz",
+      "publishedAt": "2026-12-31T06:18:12Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNU3llMXoyOWhWczZKWGJfWmZSQmJvUldaTmhGOFN4S05rcjBnSmF0dmd6aE1Sc3VSOXlVcHBUWWRtam5PemhrRlJyV1RqNk5DZ3gyOERyQXRWNmgwa21RX0lkSEdTX09MemxhaXljOWs0NnMzNDdVMEVUc3pZSGVacnF1X0FvUmxkdUktVGlBeHl6ZGlCNW9zeDNqVmhOb05STU9DTi1sanlJWWY2aEJtVHFtLXM3WVI4WUFfRFBjWURMUC1lcDNlWm1tdHNINVZQR2xuMWxjTWVRcVl0YmxrU2FwSnRBRHZlU1k5Z1hyUHN5UQ?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.cecildaily.com/ap/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast/article_1b9805c0-0941-5290-a7af-86a3382d889d.html",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:48Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:48Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.cecildaily.com/ap/a-vessel-is-ablaze-after-a-projectile-strike-off-the-uae-coast-and-other-mideast/article_1b9805c0-0941-5290-a7af-86a3382d889d.html"
-      },
-      "id": "5211f3352653a157cff7"
-    },
-    {
-      "publisher": "LSM",
-      "publishedAt": "2026-12-30T09:51:02Z",
-      "publishedOnMoscow": "2026-12-30",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGgxYllyMDJjc1dYYkM5d0NvY2NVZW14RzRKM0wwVWhZWFdGZ3hwb3UxejRQWm94SkFQeVFwWGtsV3NOaElTVE1DZFc3YU0wVkJ0eGp0Y1EtUVZNQV9RLThuZ3lhb0RkM0U5Q1lxY3NyOXA0emRjVVh6ZHUzc0dOakhVNTB5U3dZZVd0d1JtRFRTeHU2cjdTcS1MNGttVlk3cGJmVWVsdjZqRXk4UXdqNWRKdWNEUUhZWXZDSXdrbGZnMVJhQ3d1MHItMnkyNzIwRmNmakxTODdDano3VkZ2aWhhSQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXduSHhScHN5XzQ4UUlBTGVPTUxIMGpYTnRvRlpoZDhVRTY3WUI3RjRKWlJITERJWFB5UlFUVHpjS3lkMzRmTUN2RW1kTVItVjhia3NoeU02MzNrV1EwRkFtZDFhWEZpaURpdjkxTlNnUUFaRUZGejl6T3dZN0RHZkZwYw?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://rus.lsm.lv/statja/novosti/mir/29.07.2026-napadenie-rf-na-ukrainu-xorosaya-vstreca-zelenskogo-i-trampa-ataka-na-npz-v-ryazani-i-permi.a656727/",
+      "url": "https://infohub.kz/ru/article/yemen-houthis-saudi-arabia-attack-ports-airport",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:49Z",
+        "checkedAt": "2026-12-31T13:56:45Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:49Z",
+        "checkedAt": "2026-12-31T13:56:45Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://rus.lsm.lv/statja/novosti/mir/29.07.2026-napadenie-rf-na-ukrainu-xorosaya-vstreca-zelenskogo-i-trampa-ataka-na-npz-v-ryazani-i-permi.a656727/"
+        "finalUrl": "https://infohub.kz/ru/article/yemen-houthis-saudi-arabia-attack-ports-airport"
       },
-      "id": "3cf76bf8845d3a45c732"
+      "id": "bb17f620c6e90b9f6351"
     },
     {
-      "publisher": "Русская служба The Moscow Times",
-      "publishedAt": "2026-12-30T09:40:18Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-31T05:44:42Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXd0OUd1bWJ3WWpHZWVXNjVRZjlMRFJISFRYNDJac1hib0p2cXlBcU4ycl9uYm1Zdi05dEVMbG1DaUxOUlk4MHlBZ2NHbkE1UXF3Y2prdngxWTl2VG8yQ1dJaXJSb1FYMHJoN3RuR3FPbVRHYm80REswZ2luZ09HVkpRRGFJV1R0MW44X0VNcWNNTVRWQjZ5NUVOQU16a3FWb04wb2E0cVhOQzRTclI5OGxsZWVNOW9COTFnVVJfVGF2ODBkUzg0?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVdTWk9weDBwQ2F0d0JkR3l4Y1dVeHlBZHQ2UWFQTWFSU0xEWmtyVE9FTDM2WU5SN3RYdnR2aFhvTExieWJ2QU9DUGhWc1BZTVdsaDlMUXFrUkRBQVRYU2ZfZlhkTnNrbzZXM0VqLWd1WWNad2ZFZnNlSm4tUkJTWVl3eVM2QUp5R0FUZXRpMENHQ3NWUldRR1B3T2Via3hRSU5ValI4RlM0NE5vWk1QQ0xVWWg1dHE5Q2c?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://ru.themoscowtimes.com/2026/12/30/rf-mozhet-sokratit-eksport-nefti-iz-zapadnyh-portov-na-10-v-yanv-dek-istochniki-a815233",
+      "url": "https://prospect.com.ru/news/7286252/v-nevinnomysske-posle-ataki-bpla-zagorelas-krysha-mkd-postradal-chastnyj-dom.html",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:51Z",
+        "checkedAt": "2026-12-31T13:56:48Z",
         "error": null
       },
       "availability": {
-        "status": "available",
-        "checkedAt": "2026-12-30T13:43:51Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ru.themoscowtimes.com/2026/12/30/rf-mozhet-sokratit-eksport-nefti-iz-zapadnyh-portov-na-10-v-yanv-dek-istochniki-a815233"
+        "status": "blocked",
+        "checkedAt": "2026-12-31T13:56:48Z",
+        "httpStatus": 403,
+        "error": "http_error"
       },
-      "id": "fc421b5325b3e28d9dd6"
+      "id": "c4eb7103507cc5ef298b"
     },
     {
-      "publisher": "Business Upturn",
-      "publishedAt": "2026-12-30T09:36:12Z",
-      "publishedOnMoscow": "2026-12-30",
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2026-12-31T04:44:42Z",
+      "publishedOnMoscow": "2026-12-31",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmlpUXJKeU1nOHdkcWZBd1RZSTZac2xDb3RYVEh2V3l6Q2JmYXV0cElFZ3VoNF9fRUEwbGNubUtmeGJwcnc3T3VmOWFmT1hBMzRYLV8wTFZCSVRBdmhxV0pnYXFhYVhQclp6d2FLUGVEdU8wZ205QkhqM2RFOWZYcDVjZlZhU3c5bHkyVmFfb2lCRjcwOGZsMFVIX1llY1BocUxzOHZhOGZwd1dTSGNIb1JLbTZseS03OThIVm9XS0ZDdEtWYTh6T1ByeFdpTmRSMXNyenR3?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjJSSHA0Qi1HdngtSERzTTV1NGp3LWJNOVZGNGVhTG1waWg5Vmd6N0xXN2lDaTczWHJPX0F6eUNCRlE2eXRTRldwN1A4Y0pVTVVOTHN0MnZKTkhXZVZvX1JQQ3lmdkVoUFdiTGdYdlIzS0ZLWUtFT3lFTWdTMkREcHBEZkYwZlExMklTNWVMeU55WGZ0bnhVbGVyMVgxOU0?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7286282/lantratova-gotovit-obraschenie-v-oon-posle-ataki-na-lgov.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-31T13:56:50Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2026-12-31T13:56:50Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "998a91d4c18277079881"
+    },
+    {
+      "publisher": "Social News XYZ",
+      "publishedAt": "2026-12-31T04:37:40Z",
+      "publishedOnMoscow": "2026-12-31",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWl90bThsUTZ5ME84NUJfaXZ5SUdSZW51Wm9aYUx3U3Y5X0d1UlpmLWh5bzctUC1KWjZLek5NZUViWWtWZS1hVDNCT21fdkh5a3AzRkVsRkxsLWZqT09DNWlTS0ZlUzN2dldjYVZsaXMwbHB3YUszR29iVlhBdy1zMXgwazJwZUhkNXV6TU5CTXhpSDc5cEo0eEh0TVR1X3lLX3pGR2gyTWxWeW5ZYnpub2cwcVVJWENCZ2JxRUhXU3lmRjJrdU1jMk03clZVQdIBzgFBVV95cUxNWl90bThsUTZ5ME84NUJfaXZ5SUdSZW51Wm9aYUx3U3Y5X0d1UlpmLWh5bzctUC1KWjZLek5NZUViWWtWZS1hVDNCT21fdkh5a3AzRkVsRkxsLWZqT09DNWlTS0ZlUzN2dldjYVZsaXMwbHB3YUszR29iVlhBdy1zMXgwazJwZUhkNXV6TU5CTXhpSDc5cEo0eEh0TVR1X3lLX3pGR2gyTWxWeW5ZYnpub2cwcVVJWENCZ2JxRUhXU3lmRjJrdU1jMk03clZVQQ?oc=5",
       "feedIds": [
         "google-news-en"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://businessupturn.com/asia/northern-asia/russia/kursk-reports-3-dead-11-injured-in-separate-ukrainian-attacks-as-civilian-toll-mounts/",
+      "url": "https://www.socialnews.xyz/2026/12/30/ukraine-says-it-struck-su-34-bombers-at-russias-khanskaya-air-base-hours-before-new-year-truce/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2026-12-30T13:43:52Z",
+        "checkedAt": "2026-12-31T13:56:51Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2026-12-30T13:43:52Z",
+        "checkedAt": "2026-12-31T13:56:51Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://businessupturn.com/asia/northern-asia/russia/kursk-reports-3-dead-11-injured-in-separate-ukrainian-attacks-as-civilian-toll-mounts/"
+        "finalUrl": "https://www.socialnews.xyz/2026/12/30/ukraine-says-it-struck-su-34-bombers-at-russias-khanskaya-air-base-hours-before-new-year-truce/"
       },
-      "id": "1970206a58aef218b092"
+      "id": "bb9123ca9da87f048e4c"
+    },
+    {
+      "publisher": "airpress.kz",
+      "publishedAt": "2026-12-31T03:35:15Z",
+      "publishedOnMoscow": "2026-12-31",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xSk1jejZBckViQnoyd0EzTFhmbmgzQWZKZGs1UVZPUUU4VWk2NjZFZXdMZDlxTlVqX0hHV2NsQl9oaWgxX1A3VXprSmc4WFY3UFJiSDZkckpiblNJZFg2N1IxWEhVVEJyZjJCdFhVbmNKU0dYV1VmeTd0VjNiMkE?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://airpress.kz/incidents/shest-postradali-vzryv-gaza-pozhar-shymkent/",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2026-12-31T13:56:52Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2026-12-31T13:56:52Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://airpress.kz/incidents/shest-postradali-vzryv-gaza-pozhar-shymkent/"
+      },
+      "id": "b0ef9c23234ba7a814e3"
     }
   ],
   "limitations": [
