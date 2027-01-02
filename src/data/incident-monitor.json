@@ -7,488 +7,485 @@
     "cronUtc": "0 6 * * *"
   },
   "status": "complete",
-  "lastAttemptAt": "2027-01-01T14:33:46Z",
-  "finishedAt": "2027-01-01T14:34:17Z",
+  "lastAttemptAt": "2027-01-02T13:04:42Z",
+  "finishedAt": "2027-01-02T13:05:32Z",
   "lastSuccessfulRun": {
-    "finishedAt": "2027-01-01T14:34:17Z",
+    "finishedAt": "2027-01-02T13:05:32Z",
     "window": {
-      "from": "2026-12-30T14:33:46Z",
-      "to": "2027-01-01T14:33:46Z",
-      "fromMoscow": "2026-12-30 17:33",
-      "toMoscow": "2027-01-01 17:33"
+      "from": "2026-12-31T13:04:42Z",
+      "to": "2027-01-02T13:04:42Z",
+      "fromMoscow": "2026-12-31 16:04",
+      "toMoscow": "2027-01-02 16:04"
     },
     "counts": {
-      "discovered": 114,
-      "eligible": 84,
-      "excluded": 30,
+      "discovered": 105,
+      "eligible": 94,
+      "excluded": 11,
       "checked": 16,
-      "available": 12,
+      "available": 11,
       "unresolved": 0,
-      "omittedByLimit": 68
+      "omittedByLimit": 78
     }
   },
   "window": {
-    "from": "2026-12-30T14:33:46Z",
-    "to": "2027-01-01T14:33:46Z",
-    "fromMoscow": "2026-12-30 17:33",
-    "toMoscow": "2027-01-01 17:33"
+    "from": "2026-12-31T13:04:42Z",
+    "to": "2027-01-02T13:04:42Z",
+    "fromMoscow": "2026-12-31 16:04",
+    "toMoscow": "2027-01-02 16:04"
   },
   "feeds": [
     {
       "id": "google-news-ru",
       "label": "Google News RSS · ru",
       "language": "ru",
-      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-30+before%3A2027-01-02&hl=ru&gl=RU&ceid=RU%3Aru",
-      "checkedAt": "2027-01-01T14:33:46Z",
+      "url": "https://news.google.com/rss/search?q=%D0%9D%D0%9F%D0%97+%28%D0%BF%D0%BE%D0%B6%D0%B0%D1%80+OR+%D0%B0%D1%82%D0%B0%D0%BA%D0%B0+OR+%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%29+after%3A2026-12-31+before%3A2027-01-03&hl=ru&gl=RU&ceid=RU%3Aru",
+      "checkedAt": "2027-01-02T13:04:42Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 57,
+      "count": 55,
       "error": null
     },
     {
       "id": "google-news-en",
       "label": "Google News RSS · en",
       "language": "en",
-      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-30+before%3A2027-01-02&hl=en&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-01T14:33:47Z",
+      "url": "https://news.google.com/rss/search?q=Russia+refinery+%28fire+OR+attack+OR+disruption%29+after%3A2026-12-31+before%3A2027-01-03&hl=en&gl=US&ceid=US%3Aen",
+      "checkedAt": "2027-01-02T13:04:42Z",
       "status": "ok",
       "httpStatus": 200,
-      "count": 57,
+      "count": 50,
       "error": null
     }
   ],
   "counts": {
-    "discovered": 114,
-    "eligible": 84,
-    "excluded": 30,
+    "discovered": 105,
+    "eligible": 94,
+    "excluded": 11,
     "checked": 16,
-    "available": 12,
+    "available": 11,
     "unresolved": 0,
-    "omittedByLimit": 68
+    "omittedByLimit": 78
   },
   "items": [
     {
+      "publisher": "Главред",
+      "publishedAt": "2027-01-02T12:49:00Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnlkRXVqSHg4NlprbjcxeXFfVDlOMEIzVmRUZzJwVDdWRVNVVGRxM080aHl5RGVWVDl1Y2MxVXgzdnBUWXhTYkhfMHZZZjhRZnVhd01ScXZDRkgtOTdLekZ4V3ltWmktTUw2SnVxa1Jrd1FleTB2YTRGVExnNmRUVW04ZlVaaE9pbTlzT2ZR0gGTAUFVX3lxTFAxLXRlVVZzUElqZGdPMng0eXUxQUljZUxFYnZfVW93M0FndlV5d0doWnRoeGRHc05TN050WDdvalhMeXdrU2VFUlV1Tll3ZVN4TW0xdWJxTmhfcUFfTjExVGxocDJRWF9xX2lCZzR6aG9qaVNrLWJQV1Y4S2hRRENNZGZXUG51NzNvektLb2tFZGJXOA?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://glavred.info/war/ilskiy-npz-v-rossii-polnostyu-ostanovil-rabotu-10826483.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:04:43Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T13:04:43Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://glavred.info/war/ilskiy-npz-v-rossii-polnostyu-ostanovil-rabotu-10826483.html"
+      },
+      "id": "cda5809535e67b4b6a68"
+    },
+    {
+      "publisher": "УНИАН",
+      "publishedAt": "2027-01-02T12:48:00Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNek0yYUJWaGRKNS1qWWNEaElIdzRSUWVMNDMwbTNBbV9jMkZwRjdQc3RyLVE5MWY2ZUhqNDh5eXlJSmRQaVdWTjI2cTlhNTdxdTF2TWItSHRoX1BtRGpXd1ZNNnFlaFVZclZ6VnhKSGNwSVpkV2pRZ3FpWF83QlRzWVIxZkZNT0t0X2ZuWkR3ZVotZXV0bVpwMUJ5SUVyV3RsYmNXeHdYZVVpTW_SAccBQVVfeXFMT1JqV21VSGN3SHFscEo3Wk9wSVk3NHVON0ltMlBZanFEWkFDOEN5T3hIZEhDSUY1OW8tRm9LaUZ2M2lGb2VpemR0aUM1bGlhbXI1bTZrSDI5a01sRkstRkNUaThDR3NHdXBpc1pTX2lBOHhTRWtzMG9TREE2SzVzRnJKaEt1d1RoclB0QUpNZlZOMXZURlBkVnN4MzcwN0EyNmlyWi1FZm9odzB3Vk02WjVxWkI1WjJCNmRteUk2RVZmNV9lRGY5Yw?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.unian.net/economics/energetics/ilskiy-npz-v-rossii-polnostyu-ostanovil-rabotu-smi-13609713.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:04:44Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T13:04:44Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.unian.net/economics/energetics/ilskiy-npz-v-rossii-polnostyu-ostanovil-rabotu-smi-13609713.html"
+      },
+      "id": "58ba57ac9a1e0b407408"
+    },
+    {
+      "publisher": "Интерфакс",
+      "publishedAt": "2027-01-02T12:23:00Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxaXc0a09TZkpjcUEtcG8xSWhoZ183SG9fYms5RWtCc1ZyZE9wRkM2WUlzSVhLZGx4YjUtM3JNMXZIZkFfZDJGSkY0ZGhhQdIBS0FVX3lxTE5abURTa2xWRDRDb2wxYjUyQXBMMnFrSVVzb2VITGVldVBBcnJnOGQ0d0NXX2c5aXJMNk1ZMkpSamM2LWxMQ3N3bWJpQQ?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://www.interfax.ru/world/1140190",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:04:45Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T13:04:45Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://www.interfax.ru/world/1140190"
+      },
+      "id": "27baba486e0c7e57b18f"
+    },
+    {
+      "publisher": "АБН24",
+      "publishedAt": "2027-01-02T12:13:21Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUZISmZwS1YwcGU1ZXc5eEo0MW5fWFJKcDBsbkIxcWVYWUk1eE82Ni1GMnJIajJIdTdlRER0ZTBqLUlSUHBnOEpGd28wQmlXckZ6Nk9hVkVxVHVfNnROV0xiMUoxOF9jSnVFVm1keFRpNE1kS0piRW5LT1h1b2hpWUQ4YjRhTGlsZXhhTHVVUHNGMk5yalV0UG9aZVhXdmc5RUp2U1FZNnE0QzdyaThzdjNUcEdSbDV1a204MEFIYVZmNFdC?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://abnews.ru/siberia/news/novosibirsk/2027/1/2/v-novosibirske-troe-muzhchin-postradali-pri-pozhare-v-podvale-zhilogo-doma",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:04:48Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T13:04:48Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://abnews.ru/siberia/news/novosibirsk/2027/1/2/v-novosibirske-troe-muzhchin-postradali-pri-pozhare-v-podvale-zhilogo-doma"
+      },
+      "id": "744da43394ed405a3da8"
+    },
+    {
+      "publisher": "Портал РЕПОСТ",
+      "publishedAt": "2027-01-02T12:12:52Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1hzMW01d0xDY29hRkRxR1VjU1lUSlpKTlZYU0NYSDhieWNYSC1hbHVPV1RFVjctOWJwa05kZEl5M3JEOFNocTVYMXdIZEVUT01iY0FNU1VmcnZKbVJBQWxfT1d1OGRRTVdjUUh4eS1ERVNWYm9yYnRESEFUR3FKQW4tZ21zM3Z6c2cyR2lDSGV3eElQaENLWlVYbURPN1hMdmU0aTJtUnBja2UtWERUTi1SZ1FDaU14R2hlWA?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://repost.news/news/152734-ssha_i_izrailj_udarili_po_neftehimicheskomu_kompleksu_v_iranskom_shazende_estj_pogibshie",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:05:03Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2027-01-02T13:05:03Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "2f984673e893a7370d20"
+    },
+    {
       "publisher": "RuMafia",
-      "publishedAt": "2027-01-01T14:13:35Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publishedAt": "2027-01-02T12:10:41Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEo2dVU1NTFTeTcxbldGM2VSLXRWYXZZdlA3TE4tdTY0MnJqT0M1ZzdIX3BGbWNJeUJ4QXoxZmZRMzNFM29zRlZlUjRUdlBrbXlwRzZORVMzQjhWZ2Z4ZWRBYU9vOXNTVWpPYmJpTjg3MXNoTEE4VnZDZFVxZUJLVTh1azhzd0V4WXVncjJMLUtGeDJZV3o4UWdja0NlSlR0OGlLeV91REJ4Vi1kejF5R0xWbmtBZk13Y3hNa2NubDB5VzdnNDhqTGlLLTNFT2kzTmIxSw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbE5qSkx5cllQZEZYNEx0bnVIX3NDNHNaaGJUZ25lMVlYcDQ4S0tjbXpyTldIUU9YanowTTRnTjNYTkJ1VzZVaFd6VEIzemxYeVhOeTRCY01PLVVBVmpxZkxLSWMzWmFYUHNiSXJBMF9paVg3QktaZGtudDN2UFcwZ0lGQ2R6MTRKTTdhREU2LXNiZzFPdjRXUDZ2SkpLU2w4ZGhBMjFDalowekJ5U1FDUkl6eW1ibzIwUzhR?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://rumafia.io/news/112403-v_kyzyle_proizoshel_krupnyj_pohar_v_zdanii_s_podrazdelenijami_gorodskoj_administratsii_i_kommunaljnyh_sluhb",
+      "url": "https://rumafia.io/news/112493-ssha_i_izrailj_udarili_po_neftehimicheskomu_kompleksu_v_iranskom_shazende_estj_pogibshie",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:48Z",
+        "checkedAt": "2027-01-02T13:05:04Z",
         "error": null
       },
       "availability": {
         "status": "blocked",
-        "checkedAt": "2027-01-01T14:33:48Z",
+        "checkedAt": "2027-01-02T13:05:04Z",
         "httpStatus": 403,
         "error": "http_error"
       },
-      "id": "c60b032b237b99c9213b"
+      "id": "e0e236c5ec31f3bdc9f3"
     },
     {
-      "publisher": "prospect.com.ru",
-      "publishedAt": "2027-01-01T14:02:41Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publisher": "Израиль на ладони - israelinfo",
+      "publishedAt": "2027-01-02T11:37:43Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGxBYW1YbVJNeHJzd0xydHNUTjNsZlNyRnFLUjluQ3RzMGsxRW1Yakc2MWNKbTd6b25CNGZ2UnhCVko2TDl3Zno2LUxRMDRNNHh0eVhEOU1FSnBiNHZpODRaV09uNjFSLW9pci1kWWk4VEY4OFl3ZndlcHV4b3IxekE1WFJRNHliVlVhZ3BENHVuU0s1eU05NURXYW9SOXFHTEJLcndkaw?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EbnNVTVh1NEpvZ1dFcmQwbl9JMmltbExFakktTGhEb25ZQkVtUm96RG0yeDF2UEtQVTJhMGkzLW9TZHhsRlRKdl9EclI?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://prospect.com.ru/news/7289038/postradavshim-ot-ataki-bpla-v-nevinnomysske-uvelicheny-vyplaty.html",
+      "url": "https://news.israelinfo.co.il/151620",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:49Z",
-        "error": null
-      },
-      "availability": {
-        "status": "blocked",
-        "checkedAt": "2027-01-01T14:33:49Z",
-        "httpStatus": 403,
-        "error": "http_error"
-      },
-      "id": "956d5a0390c4645b8090"
-    },
-    {
-      "publisher": "24 Канал",
-      "publishedAt": "2027-01-01T13:05:00Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHNxMWtiQUo4RFZIU2hZSDhxUk01VnBkM3pBdGpvdEpuSW94dGpwM2NHMHdlQW94TFQwd29RSkhKVm1SbnhIajN0NWtZYUxDUmlwT0haTzhXRVNoVmlzNzdrbGduYTJNZGt2b1YyRjFfM3psNzB3Zk9jWVplWjJZeHBWaHAxX01TaGlFSFBLSU8xWWZzM3hOOTk0LXl1N0JPMU13REZrYnZzVll6bmxTaGJuUnZCT1BDOVh5alByTF9MNG9objBDYtIBzgFBVV95cUxOUXRmcFA3b0pJbzNybXdVQktUY3M3YzZ2YVR3ZlAwakxaRm9BOVNXd280MFJKRUh5LUFWM0ViS3F1a01sT1ZrRHhtQnBwaFB4S1piRE5tb3pYLTNzVFFnX0oyajVGR0NaUkFPaGNyOGVFSWFBaHd5dXFCeWZvalo1LWE0bEcwT0dpbzJFdlVENHRidXFGdnRIWllzcFk5bkFXbnVCanZWR2Z3YUxkWUNpYXF4eUZpZy1pc2NGTG5taEJmUW5vMDFvY3pIOVRvQQ?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://24tv.ua/ru/udary-po-rossii-i-rakety-dalnego-dejstvija-sharp-objasnil-pochemu-ukraine-ne-hvataet-togo-chto-nuzhno_n3237152",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:51Z",
+        "checkedAt": "2027-01-02T13:05:05Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2027-01-01T14:33:51Z",
+        "checkedAt": "2027-01-02T13:05:05Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://24tv.ua/ru/udary-po-rossii-i-rakety-dalnego-dejstvija-sharp-objasnil-pochemu-ukraine-ne-hvataet-togo-chto-nuzhno_n3237152"
+        "finalUrl": "https://news.israelinfo.co.il/151620"
       },
-      "id": "71705e0177ebf4746105"
-    },
-    {
-      "publisher": "ArmyInform",
-      "publishedAt": "2027-01-01T13:00:05Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSFZyZVVCN3MxVjZPa3h4YWRPRUNMM0xBdTRJUEJ3bUl1M1RuZFdzbnRCVW5TZ21LTG5VT3k1M01LeHdsZk9MYWZwajU5eVVpY0JYdFlzTHBHdmI2R3ZycTlKY1hCaXhSTVhZbHJ1SUNFRmJqa2RlMHZyZ0dBUGdqLWx4d19lTHBVckpSajFxXzQ5Tkcyam5tT01Lb1l1akFZM01lYmhIWDVfS0ZPQ0pQWjEtVDROejRZV1JZa0FGYWxNVlFUV08wcUlNOFhpR3NIQWROOXdR?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://armyinform.com.ua/en/2027/01/01/general-staff-publishes-results-of-ukraines-long-range-strikes-on-russian-military-targets-in-2026/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:52Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:33:52Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://armyinform.com.ua/en/2027/01/01/general-staff-publishes-results-of-ukraines-long-range-strikes-on-russian-military-targets-in-2026/"
-      },
-      "id": "5eca85d4ec93db27a244"
-    },
-    {
-      "publisher": "adi19.ru",
-      "publishedAt": "2027-01-01T11:52:11Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaE9rOGZjT3BLdTFwSWkzck1hZjF6NF9mR0Z5ZTl2Z0h4X0szWFpoc05rd2ZhaXFrN2VzSkY1eGVrRW16X1prWGxHWUwyTXA0bC1mVGdsbjJpSEV5TmNhbU9XenFOZ2UtVmdxWEt4TUlhMkZvSmpoUXVUbm9zb01kRXhIUVRlTkdWNFE?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://adi19.ru/news/150201-v-novosibirske-pri-pozare-v-mnogoetazke-pogib-muzcina",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:53Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:33:53Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://adi19.ru/news/150201-v-novosibirske-pri-pozare-v-mnogoetazke-pogib-muzcina"
-      },
-      "id": "7319e56bcd7871a92421"
-    },
-    {
-      "publisher": "НДН.Инфо",
-      "publishedAt": "2027-01-01T08:34:57Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGJ3eGJ3WXpvendxcU55b3hsWXlTd2VnU3hBWUxtYWZGWFE1ZDNiTWNXSGZ2Nmtrazl2d25CaG5ZOGxSMTdtNEJZR3pJUnVLeFJPakh0R1k1SF9VUnZaQ3g4eFJCM0I2NTZmaTB3cTUyRHBkWHh6WVlSYW5SRjBMVFFUV3JnUmFCckx4eW0tTWJGNzVYYnR6XzA1Y2dpcEMwRkk2YXJKX3lIR1RZWTNvSmJUZDZFbXNnWnVpb2130gHGAUFVX3lxTE4zaFNMOWtyWV9NczhXTmVtd1BJZ3hETlFFdGV5cWFLWWFJZFVWZGRUYzlKVUlocTI5TzNqcnZSRllWdk1rOVMwbklHcnl1Y29HUEhyU2haQ0JHenVQUk96cUdlejZTcTR4dk1QV1VaNXQxTTB1S19idEVvLUlzYmowQ3ZuRU9MUnBNMWFXRkFtZElOOWpBOXdsTTJqd3AxYXNyV0lDSVU4R3dOY1lFZVo2bzBDcS1xMUlqckhHQk4wcllsR0xydw?oc=5",
-      "feedIds": [
-        "google-news-ru"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://ndn.info/novosti/633868-iz-goryashhej-kvartiry-v-novosibirske-evakuirovali-pyateryh-zhilczov-odin-chelovek-pogib/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:56Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:33:56Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://ndn.info/novosti/633868-iz-goryashhej-kvartiry-v-novosibirske-evakuirovali-pyateryh-zhilczov-odin-chelovek-pogib/"
-      },
-      "id": "d0a02e653420055fc753"
+      "id": "8e66e3b918a4c3d534b3"
     },
     {
       "publisher": "airpress.kz",
-      "publishedAt": "2027-01-01T08:34:08Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publishedAt": "2027-01-02T11:30:53Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85RE5tOUQxZTlEQ0c3NTdYZUk5QmZOaGFGYmxKVmhfbW1VbDNSYkdRUG0zQ3JNaVR1YnpZRFNBMm83M1FEcHB5NkZHZVZHTlpzMFlvejZNV0pHX3ZjZkRrVnc0SU1uVmV1VlA2TVNHXzQyVlAtZFY0ZA?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QelFJelo2ZGVUZnpCRGx5ZTVPUmM3NVh4VEhwMTdkQVl0LXdTaFo5VHpDMDA3NTAyOXg0S05nVi1LUERsMFdyX1B0amp4TEVCcG9ZVkQwSjBSRHg4Zy1GSmlGUFpiUVhKXzF2WGpnZlFkXzZRNkY4eA?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/pozhar-torgovyj-centr-aktobe-potushili/",
+      "url": "https://airpress.kz/incidents/izrail-udar-yadernyj-obekt-iran-natanz/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:33:58Z",
+        "checkedAt": "2027-01-02T13:05:08Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2027-01-01T14:33:58Z",
+        "checkedAt": "2027-01-02T13:05:08Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/pozhar-torgovyj-centr-aktobe-potushili/"
+        "finalUrl": "https://airpress.kz/incidents/izrail-udar-yadernyj-obekt-iran-natanz/"
       },
-      "id": "5e93b5121116cee2a02f"
+      "id": "50dca3ba93b45bbb33b3"
     },
     {
       "publisher": "airpress.kz",
-      "publishedAt": "2027-01-01T08:34:04Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publishedAt": "2027-01-02T11:21:39Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV0dpTTU5dEQzOV9NLXVqQnVYYlhaTmwyLXU0N0kxNU41WlJRbkNrN1RLVUd1V0swVVppVUdoanYxYzhkcllRLWlZeGxiVnMyb3FOTnVGdmdrdW5tM2hGZWkxSWQ2NWJVYjh5YzFpQmk0SWE3NUsxSHRyV1hSOUx4M3JmemlkUQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04VUxPYkFKNEZYM3B0bzZRcGw0R05HdHVjSjVERWpUX0oxeGRBaEFWanJDTUhTZkk1ZmFXTFJwTzcwSzdNcmRtV1Z5ejJhd2hWcnpTenVjeS1NSnE1cXAzYWowQU5KTG1QVGttbQ?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://airpress.kz/incidents/cheloveka-spasli-pozhar-almaty-novogodnyaya-noch/",
+      "url": "https://airpress.kz/sport/endrik-real-konec-sezona-mourinyu/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:02Z",
+        "checkedAt": "2027-01-02T13:05:12Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2027-01-01T14:34:02Z",
+        "checkedAt": "2027-01-02T13:05:12Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://airpress.kz/incidents/cheloveka-spasli-pozhar-almaty-novogodnyaya-noch/"
+        "finalUrl": "https://airpress.kz/sport/endrik-real-konec-sezona-mourinyu/"
       },
-      "id": "5ea7ebe87034310a9ab5"
+      "id": "18d8008026556f554094"
     },
     {
-      "publisher": "NEWS.ru",
-      "publishedAt": "2027-01-01T08:20:00Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publisher": "Интерфакс",
+      "publishedAt": "2027-01-02T11:08:00Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzeUtmbmdrblprZUY3NTJEZ1NidUJkd0l4aGoxcWlTYzlzZ3EyVnNVenFiNTBJZXR5UG9EWG9EcUlLbVRBelRES2ZqbDY5aGJucGszWk1laDFCalFBTEg5dnFkU0ZzcW5Ta2U0SE9KZTdhLXN6X05QQy1fc9IBgAFBVV95cUxQWXBGXzBvSzVPdnBhTW1fbmFORXVQZGEzb0ZNQ21MLU9jZEg5ajJMSllDSFQwZ3dQRU5uUFI0UjI4M3pJS2pqTjd6ZTViSVQxVkN6eXM5V1NRWUhJeUZJTnotYy1ER0tVVmlnYVhGMzlXY0tvS2VuTkxZM191QmFSWQ?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01M1dFWjRmNDNyYmdPVEJueTBfUThHLW9KQlBtUUhnMUZyVE0zOGk5QnF1WEpUSkVCajRSWVNqR05CWDZsQVhsczZfMlhWd9IBS0FVX3lxTE90bW83Y0s4aERyamJGUUctYlNFS2VMdzBZZjFyTU14RmZzZzFySnpqaWFiTlZKLTRNeDhiQ2E4aGIwdVc0NHJEU3hrMA?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://news.ru/regions/muzhchina-pogib-pri-pozhare-v-novogodnyuyu-noch",
+      "url": "https://www.interfax.ru/world/1140173",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:05Z",
+        "checkedAt": "2027-01-02T13:05:16Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2027-01-01T14:34:05Z",
+        "checkedAt": "2027-01-02T13:05:16Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://news.ru/regions/muzhchina-pogib-pri-pozhare-v-novogodnyuyu-noch"
+        "finalUrl": "https://www.interfax.ru/world/1140173"
       },
-      "id": "39ac17ea9988ddfe529b"
+      "id": "b9e195341f6e74d6108e"
     },
     {
-      "publisher": "Kyiv Post",
-      "publishedAt": "2027-01-01T08:12:11Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publisher": "airpress.kz",
+      "publishedAt": "2027-01-02T10:47:06Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MVm9XSjRhazQxNnNTVFZUc0hLQ1ZtUi1DbUpwYnd3dUFaWVRmMXFIRWtoaC1sTXF6bmdXcWt1TkRielh3MG4xdjlSbw?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.kyivpost.com/post/94322",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:07Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:34:07Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.kyivpost.com/post/94322"
-      },
-      "id": "4a1f96fafe97e6a3cfe6"
-    },
-    {
-      "publisher": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2027-01-01T08:08:32Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id=137358203",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:08Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:34:08Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id=137358203"
-      },
-      "id": "156ded4b775db6bef435"
-    },
-    {
-      "publisher": "Internazionale",
-      "publishedAt": "2027-01-01T08:01:29Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdW9teXgzY3ZGc2t1RDZSbnF1UDFlclZWNnNYaTNGZzBaX2dYUFNqeG9VenJQSWxNaGZkeEJSbXpKOEZuV3FvTEVVOExUa2FYMGp5Y09uWWpYcHYzSkY1c3RGbC10WmwxY1dWS29feEcwTElSanpXN0FvMmh4ajRKY3dRTFVwdjlVbzg4UlhwdUhiaVdjV1M4cHpaYWlTY3I5RmZKUVh6RG1tek9zaHdQOU9WQTBORWhYcXBv?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:09Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:34:09Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": false,
-        "finalUrl": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
-      },
-      "id": "a725833f476e1ff28c16"
-    },
-    {
-      "publisher": "IntelliNews",
-      "publishedAt": "2027-01-01T07:59:01Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmZIcU1ITGYwU2dYWkxtTms5V3pFOTRCVlhudU5yLURuMVBhUFlGeUgtT2x0VktVRl9SLWl4REx5eDYzTTA2Y0Q2Z0xMLVVWSFNoSWwwX1Bqb2Z2c1FBM0VDQzNZeXVaY0ctY3dFNXZ3OTVJa09kU1JpcXc5c0UxLUQ2RURMcTBabVNOOHFab2dPb0RBREdrWEtpTjFqbGMwUTVDMVlGN3FmOHE4NHZpZUN1RURJUDZiYmxaMEtqOEdvVXREODhLOUZuRmpxQWc?oc=5",
-      "feedIds": [
-        "google-news-en"
-      ],
-      "reviewStatus": "unreviewed",
-      "url": "https://www.intellinews.com/missile-war-monitor-russian-drone-kills-a-child-in-kharkiv-as-the-new-year-truce-halts-long-range-strikes/",
-      "resolution": {
-        "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:11Z",
-        "error": null
-      },
-      "availability": {
-        "status": "available",
-        "checkedAt": "2027-01-01T14:34:11Z",
-        "httpStatus": 200,
-        "error": null,
-        "contentType": "text/html",
-        "truncated": true,
-        "finalUrl": "https://www.intellinews.com/missile-war-monitor-russian-drone-kills-a-child-in-kharkiv-as-the-new-year-truce-halts-long-range-strikes/"
-      },
-      "id": "c6f1f60f92ee2987e7d0"
-    },
-    {
-      "publisher": "нгс.новости",
-      "publishedAt": "2027-01-01T05:55:00Z",
-      "publishedOnMoscow": "2027-01-01",
-      "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84ZUVlZDRJaWc1TGdBbmdEX0NNUW9Vd0tybjJzOURWMjdRamE2Z24yMUdXSHFPWnRvT3J2M2VtejRUS1h1clcxd2ZBdWFKUzh2cGFrYmZuNHlvNzc0WUh3?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Wk5PTTY4ZFA4MXN0WjZ4cWc1MFpTdmpEbmRkRzBNTURTVl9seDBmdWdhQm9WanNaTG42U1hvbVpROHZiM3BURVp5X3I2OFdjaFVuaDZtWWpfUV83QnVfWGh3eTlRU2NjalhkVmwtWmZCUWtLMmc?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://ngs.ru/text/incidents/2027/01/01/76873504/",
+      "url": "https://airpress.kz/incidents/drony-posolstvo-ssha-er-riyad-pozhar/",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:12Z",
+        "checkedAt": "2027-01-02T13:05:17Z",
         "error": null
       },
       "availability": {
-        "status": "blocked",
-        "checkedAt": "2027-01-01T14:34:12Z",
-        "httpStatus": 403,
-        "error": "http_error"
+        "status": "available",
+        "checkedAt": "2027-01-02T13:05:17Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://airpress.kz/incidents/drony-posolstvo-ssha-er-riyad-pozhar/"
       },
-      "id": "a6df16c82dfba5b82ed0"
+      "id": "75d83c7a287672e88545"
+    },
+    {
+      "publisher": "Avi-Go",
+      "publishedAt": "2027-01-02T10:41:23Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dkNPYjZpeXZ6QkIyeUFCTENrZWFGLTV2a2xQeUJ1UXQ4UmJEcjZZYTlDX3g4TU5aZVJBMTB4NHU5eTRvd20xZFRnaXdMZk80aWRHWFQ0ZFVrLXJaV3IxRjcyb2Q4NE1DdXItbXJienktcjA?oc=5",
+      "feedIds": [
+        "google-news-en"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://avi-go.com/news/articles/fa98f15b2845878c47d78bce536059ef",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:05:21Z",
+        "error": null
+      },
+      "availability": {
+        "status": "available",
+        "checkedAt": "2027-01-02T13:05:21Z",
+        "httpStatus": 200,
+        "error": null,
+        "contentType": "text/html",
+        "truncated": false,
+        "finalUrl": "https://avi-go.com/news/articles/fa98f15b2845878c47d78bce536059ef"
+      },
+      "id": "fc6a3bb8e7bf8c50a253"
     },
     {
       "publisher": "Atas.info",
-      "publishedAt": "2027-01-01T05:51:00Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publishedAt": "2027-01-02T10:31:35Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRUtrUFlBRzF6Q05IZk9JQWNKY1hCMEhJQy1OS3FRQXR5dmlsZTFybXlPN3JJYzlYVmJ3UHQ1dW5Eejk4UG5JLU9CZmxLd29YNVl0c1JJUlZieFVfTkUyMnI3MXlmLVptXzFnd09jUFk1UllOdVpIWTlzLTVuNWg4MmN3cmVsMjhfb2tDUjZuSW84UFZtb1oxdDhGRGtldmRrSTlYSzFBMXg?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb056MEkzSnVLWUJFdWl1TU8tSDJ3VF9TMGZwcVV0VlVYTGYxb3phSExkVlF4ZFdtVGdwVlBWN01XWm01aU1HWUJneG9JdHk3X256cmczODR1QzJCczBXZFZfRUNSSktzbGhvSFR1YW5tbnd3dlFYcy1ob1c2am51d3NCT0s3Z2lrc2t3RW1pbmNNTi1MeVFoU1VEWG5DWEhfelh5OVlNU2oxNlpfeW1ubHVlOXhUcUU?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://atas.info/news/2027-01-01/smertelnyy-pozhar-sluchilsya-v-novosibirske-v-novogodnyuyu-noch-5772669",
+      "url": "https://atas.info/news/2027-01-02/turistka-iz-novosibirska-rasskazala-o-situatsii-v-oae-na-fone-atak-na-irak-5773069",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:14Z",
+        "checkedAt": "2027-01-02T13:05:22Z",
         "error": null
       },
       "availability": {
         "status": "unavailable",
-        "checkedAt": "2027-01-01T14:34:14Z",
+        "checkedAt": "2027-01-02T13:05:22Z",
         "httpStatus": 200,
         "error": "article_text_not_established",
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://atas.info/news/2027-01-01/smertelnyy-pozhar-sluchilsya-v-novosibirske-v-novogodnyuyu-noch-5772669"
+        "finalUrl": "https://atas.info/news/2027-01-02/turistka-iz-novosibirska-rasskazala-o-situatsii-v-oae-na-fone-atak-na-irak-5773069"
       },
-      "id": "f884af944a0af4e91dd9"
+      "id": "44c1d60b01d8285eb10f"
     },
     {
-      "publisher": "Горсайт",
-      "publishedAt": "2027-01-01T05:23:00Z",
-      "publishedOnMoscow": "2027-01-01",
+      "publisher": "adi19.ru",
+      "publishedAt": "2027-01-02T09:08:47Z",
+      "publishedOnMoscow": "2027-01-02",
       "publicationDateBasis": "rss_unverified",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYlFUckx1Q1R0VVRucGtpTDVXQVBfT3RxM3BGTTdXZ3hGYkFLcGJldnhqUjRUNXhGRXhvSC1pWVBMeUlJVi13UWRzNElMSUhLVFJYNkV6YTdoQXJiQXJfUXhUYVZvS2FqeHVvRWJ2UHdnNjBsZUNrNTFfN0JDOW9NTnpDYkFlM0U5YjNyQkFHS3RJU1VveWFDVEQtZC15VlZsakZSQjBFMjVjQVE?oc=5",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWktHMWpRZDhkaGNEcVU0MmxvOTF3YlRMbkI4cFdOd2Vaci1SZVNoTHpkY3VWeTE0QVRTVG14UldNejdCX1lUT1Q1RzNydFVNZEhPNHBrZGdrYktFdDVOclBVdzk5VnhTQnRJamNhSm43YnNELWU2bGhGTi1ybmtOUUZUSVpxXzZJMDFFdDlqekNzRkU?oc=5",
       "feedIds": [
         "google-news-ru"
       ],
       "reviewStatus": "unreviewed",
-      "url": "https://gorsite.ru/news/proisshestviia/v_novosibirske_pri_pozhare_v_mnogoetazhke_pogib_68_letniy_muzhchina/",
+      "url": "https://adi19.ru/news/150252-tri-celoveka-postradali-v-pozare-v-patietazke-v-novosibirske",
       "resolution": {
         "status": "resolved",
-        "checkedAt": "2027-01-01T14:34:15Z",
+        "checkedAt": "2027-01-02T13:05:24Z",
         "error": null
       },
       "availability": {
         "status": "available",
-        "checkedAt": "2027-01-01T14:34:15Z",
+        "checkedAt": "2027-01-02T13:05:24Z",
         "httpStatus": 200,
         "error": null,
         "contentType": "text/html",
         "truncated": false,
-        "finalUrl": "https://gorsite.ru/news/proisshestviia/v_novosibirske_pri_pozhare_v_mnogoetazhke_pogib_68_letniy_muzhchina/"
+        "finalUrl": "https://adi19.ru/news/150252-tri-celoveka-postradali-v-pozare-v-patietazke-v-novosibirske"
       },
-      "id": "97ab4d69aedd14ff102c"
+      "id": "93e81355e845a8be4417"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2027-01-02T08:44:43Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUtfR01KN1A4VHFoNGlPdFFNR1lWbkhDRTNrYXZ3YUpNMm5iYzNuMHpma2tvbGxDdGlKQ3VLWFFEQm9HMlhSSXVTNnJvbG9jMEtmb05xYTJGQjFmdTRWZlJMYUlwM2pjVFhSa29KdzVUUDgydGcyUDJ3N003ZmI5UFFqQVJna09XckF2SEMzazlHY1lFSTgzMDdaVWJCUVlkclBmX2pBRWJsSnBzY1BZaVZYOHp0d2RqNm1B?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7290266/a-byl-li-samolet-eksministr-usomnilsya-v-ofitsialnoj-versii-ataki-na-pentagon.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:05:27Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2027-01-02T13:05:27Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "2af532b05886d3ab5ef0"
+    },
+    {
+      "publisher": "prospect.com.ru",
+      "publishedAt": "2027-01-02T08:44:43Z",
+      "publishedOnMoscow": "2027-01-02",
+      "publicationDateBasis": "rss_unverified",
+      "discoveryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzZMeFFnZUpNbWVUZG1VaXA3TjRTV3dKRVprMnhQOUNUWlBjVTVxci04NHZOblNsc2JPVDhRMTcwV3owOE91OWt1T0tYcEVuemt2YjhlX3NiUWx2enBWenR4cUMzVWYtX3QyWF9DUGstcFAyd1ZETWFvQlBkLVF5TTBudHMtRWg5M3ZSSFpXLUw5NG42Y0dBckFVaGxEbkVyeWFDOTBsWktBckN0c2E1c2FGSVo?oc=5",
+      "feedIds": [
+        "google-news-ru"
+      ],
+      "reviewStatus": "unreviewed",
+      "url": "https://prospect.com.ru/news/7290252/gubernator-rasskazal-o-posledstviyah-ataki-dronov-vsu-na-tulskuyu-oblast.html",
+      "resolution": {
+        "status": "resolved",
+        "checkedAt": "2027-01-02T13:05:30Z",
+        "error": null
+      },
+      "availability": {
+        "status": "blocked",
+        "checkedAt": "2027-01-02T13:05:30Z",
+        "httpStatus": 403,
+        "error": "http_error"
+      },
+      "id": "6cca55e601cc2a21c4ff"
     }
   ],
   "limitations": [
